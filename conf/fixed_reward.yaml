@@ -1,0 +1,132 @@
+defaults:
+  - env: hopper
+  - _self_
+  - override hydra/job_logging: disabled
+  - override hydra/hydra_logging: disabled
+
+seed: 0
+device: auto
+torch_threads: 8
+torch_interop_threads: 2
+output_dir: runs/${env.id}/${stage}/${reward.kind}/${algo}/seed_${seed}
+stage: rl
+algo: ppo
+gamma: 0.99
+demos:
+  path: experts/${env.id}.npz
+  count: 1
+  seed: 0
+  episode_ids: null
+  allow_smoke: false
+model:
+  hidden_dim: 256
+  hidden_depth: 2
+  feature_dim: 50
+  bc_hidden_dim: 1024
+  log_std_bounds: [-5.0, 2.0]
+  normalize_obs: true
+  # Use the same squashed-Gaussian action measure for BC initialization and IQ.
+  bc_distribution: squashed
+pretrain:
+  steps: 2000
+  epochs: null  # Positive value selects complete shuffled passes and derives steps.
+  batch_size: 256
+  lr: 0.0003
+  log_interval: 100
+  save_interval: 5000
+  resume: null
+  bc_pre_mse_coef: 0.1
+  bc_objective: copt
+  fixed_std: null
+  startup_steps: 30
+  startup_fraction: null
+  diagnostic_steps: []
+  # Opt-in BC variants. Existing checkpoints retain legacy method signatures.
+  regularization: none
+  # Native discriminator GP on normalized (state, action); 0 keeps baseline exact.
+  gradient_penalty: 0.0
+  sampling: null
+  stop_file: null
+iq:
+  temperature: 0.1
+  # Optional fixed_reward BC checkpoint used to initialize the IQ actor.
+  bc_init_checkpoint: null
+  chi2_alpha: 0.5
+  tau: 0.005
+  # Offline IQ-Learn: value_expert + chi2; no environment interaction.
+  value_loss: value_expert
+reward:
+  kind: bc
+  bc_variant: raw
+  # Optional static density width; only C1 + fixed-std BC, mean remains frozen.
+  bc_density_std: null
+  support:
+    exclusion: 20
+    quantile: 0.9
+    multiplier: 2.0
+  checkpoint: null
+  scale: 1.0
+  clip: null
+  mc_samples: 8
+  mc_seed: 2718
+  # Fixed Gaussian noise bank makes the approximate reward a fixed function.
+  mc_mode: fixed
+rl:
+  steps: 1000000
+  policy_kwargs: {}
+  # Optional launcher signal: finish evaluation/checkpoint saving when present.
+  stop_file: null
+  diagnostics:
+    enabled: false
+  screening:
+    enabled: false
+    after_steps: 50000
+    evaluations: 3
+    return_below: 50.0
+    length_below: 30.0
+  # 4-8 is a good starting point on a 32-vCPU host; keep 1 for exact baselines.
+  n_envs: 1
+  vec_env: dummy  # subproc: parallel simulators, batched frozen reward in parent
+  learning_rate: 0.0003
+  # Use 512-1024 on a 5090 after measuring throughput and VRAM.
+  batch_size: 256
+  resume: null
+  checkpoint_interval: 50000
+  ppo:
+    n_steps: 2048
+    n_epochs: 10
+    ent_coef: 0.0
+    clip_range: 0.2
+  sac:
+    stable_log_prob: true  # CoPT pre-tanh Jacobian adapter; stored in run signatures
+    buffer_size: 1000000
+    learning_starts: 10000
+    train_freq: 1
+    gradient_steps: -1  # one update per newly collected transition, including vector envs
+    tau: 0.005
+    ent_coef: 0.1
+    target_entropy: auto
+  td3:
+    buffer_size: 1000000
+    learning_starts: 10000
+    train_freq: 1
+    gradient_steps: -1
+    noise_std: 0.1
+eval:
+  episodes: 10
+  interval: 10000
+  seed: 10000
+  support_max_points: 4096
+  support_max_queries: 1024
+collect:
+  checkpoint: null
+  episodes: 1
+  seed: 20000
+  output: experts/${env.id}.npz
+  smoke_random: false
+hydra:
+  run:
+    dir: .
+  job:
+    chdir: false
+  output_subdir: null

@@ -1,0 +1,645 @@
+{
+  "branches": {
+    "primary_0.25m": {
+      "pairs": 559,
+      "reset_seeds": 12,
+      "models": {
+        "bc400": {
+          "short": {
+            "agreement": 0.33146437661549005,
+            "regret_m": 0.26136427179890515,
+            "difference_vs_4000_agreement_ci95": [
+              -0.6986470956634828,
+              -0.6292686183429654
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.2328584658779496,
+              0.28857021251365744
+            ]
+          },
+          "full": {
+            "agreement": 0.48845442436574465,
+            "regret_m": 0.30697980180309054,
+            "difference_vs_4000_agreement_ci95": [
+              -0.5142013559559622,
+              -0.2964754265736669
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.19940144710319294,
+              0.35500380745903515
+            ]
+          }
+        },
+        "bc800": {
+          "short": {
+            "agreement": 0.5064583551341241,
+            "regret_m": 0.1957674070007385,
+            "difference_vs_4000_agreement_ci95": [
+              -0.5321627770880488,
+              -0.4477482805699268
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.17120012141195692,
+              0.21847256935746567
+            ]
+          },
+          "full": {
+            "agreement": 0.5709802450848315,
+            "regret_m": 0.2618326472452706,
+            "difference_vs_4000_agreement_ci95": [
+              -0.4309087212612365,
+              -0.21724830031080036
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.15349041318165912,
+              0.3127456818095768
+            ]
+          }
+        },
+        "bc1200": {
+          "short": {
+            "agreement": 0.966272338772339,
+            "regret_m": 0.015287985843838595,
+            "difference_vs_4000_agreement_ci95": [
+              -0.05520590520590521,
+              -0.009242424242424246
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0037272500369775036,
+              0.02709917913521979
+            ]
+          },
+          "full": {
+            "agreement": 0.5091027184246961,
+            "regret_m": 0.2827435360266087,
+            "difference_vs_4000_agreement_ci95": [
+              -0.4989690162915077,
+              -0.2734695081482428
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.1724548110380009,
+              0.33737998243096223
+            ]
+          }
+        },
+        "bc1600": {
+          "short": {
+            "agreement": 0.9963480963480963,
+            "regret_m": 0.0009849823185044345,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.7150623948927235,
+            "regret_m": 0.16275346173246272,
+            "difference_vs_4000_agreement_ci95": [
+              -0.27600075017035514,
+              -0.0786691194272716
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.07778156647338424,
+              0.18765066296978225
+            ]
+          }
+        },
+        "bc2500": {
+          "short": {
+            "agreement": 0.9963480963480963,
+            "regret_m": 0.0009849823185044345,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9823663051923922,
+            "regret_m": 0.004887048780034826,
+            "difference_vs_4000_agreement_ci95": [
+              0.029384703712149372,
+              0.1638818998300706
+            ],
+            "difference_vs_4000_regret_ci95": [
+              -0.04853251764804638,
+              -0.007997283665354477
+            ]
+          }
+        },
+        "bc2750": {
+          "short": {
+            "agreement": 0.9963480963480963,
+            "regret_m": 0.0009849823185044345,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9914529914529915,
+            "regret_m": 0.0022394268789054156,
+            "difference_vs_4000_agreement_ci95": [
+              0.04211224564485435,
+              0.17120832418386767
+            ],
+            "difference_vs_4000_regret_ci95": [
+              -0.05046402030359399,
+              -0.011646989473529731
+            ]
+          }
+        },
+        "bc3000": {
+          "short": {
+            "agreement": 0.9963480963480963,
+            "regret_m": 0.0009849823185044345,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9902227402227401,
+            "regret_m": 0.0026602504891429027,
+            "difference_vs_4000_agreement_ci95": [
+              0.04150265567103452,
+              0.16939159220409228
+            ],
+            "difference_vs_4000_regret_ci95": [
+              -0.05004457976255825,
+              -0.011583569544218648
+            ]
+          }
+        },
+        "bc3250": {
+          "short": {
+            "agreement": 0.9963480963480963,
+            "regret_m": 0.0009849823185044345,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9697206034706034,
+            "regret_m": 0.009236784568456996,
+            "difference_vs_4000_agreement_ci95": [
+              0.039370921235151096,
+              0.12222284178524237
+            ],
+            "difference_vs_4000_regret_ci95": [
+              -0.035231978447161034,
+              -0.01015873349659401
+            ]
+          }
+        },
+        "bc3500": {
+          "short": {
+            "agreement": 0.9963480963480963,
+            "regret_m": 0.0009849823185044345,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9289646782217037,
+            "regret_m": 0.01986472441881452,
+            "difference_vs_4000_agreement_ci95": [
+              0.011305894308943085,
+              0.0685010162601626
+            ],
+            "difference_vs_4000_regret_ci95": [
+              -0.020396808699137126,
+              -0.0037543826589023794
+            ]
+          }
+        },
+        "bc3750": {
+          "short": {
+            "agreement": 0.9963480963480963,
+            "regret_m": 0.0009849823185044345,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.8874076645537409,
+            "regret_m": 0.03166857357482454,
+            "difference_vs_4000_agreement_ci95": [
+              -0.024045352450807116,
+              0.014398814608617123
+            ],
+            "difference_vs_4000_regret_ci95": [
+              -0.005612544664604171,
+              0.006923396824425152
+            ]
+          }
+        },
+        "bc4000": {
+          "short": {
+            "agreement": 0.9963480963480963,
+            "regret_m": 0.0009849823185044345,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.8912235987275755,
+            "regret_m": 0.031232919105914414,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "bc4000_tail_half": {
+          "short": {
+            "agreement": 0.9963480963480963,
+            "regret_m": 0.0009849823185044345,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9100466025373235,
+            "regret_m": 0.02512893574028266,
+            "difference_vs_4000_agreement_ci95": [
+              0.002355072463768121,
+              0.03784789972899732
+            ],
+            "difference_vs_4000_regret_ci95": [
+              -0.012120382133925287,
+              -0.0007585704774574356
+            ]
+          }
+        }
+      }
+    },
+    "alternate_0.10m": {
+      "pairs": 65,
+      "reset_seeds": 12,
+      "models": {
+        "bc400": {
+          "short": {
+            "agreement": 0.04141865079365079,
+            "regret_m": 0.11172239154323725,
+            "difference_vs_4000_agreement_ci95": [
+              -0.9742063492063492,
+              -0.8293199855699855
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.09654660805848791,
+              0.11266322184938017
+            ]
+          },
+          "full": {
+            "agreement": 0.0863095238095238,
+            "regret_m": 0.1066420508837228,
+            "difference_vs_4000_agreement_ci95": [
+              -0.9444444444444443,
+              -0.7714646464646465
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.09026832245475236,
+              0.10913367621024855
+            ]
+          }
+        },
+        "bc800": {
+          "short": {
+            "agreement": 0.19085948773448771,
+            "regret_m": 0.09597127001250984,
+            "difference_vs_4000_agreement_ci95": [
+              -0.9079923115079366,
+              -0.5821293290043289
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.06893086966221583,
+              0.10672356757475385
+            ]
+          },
+          "full": {
+            "agreement": 0.36634199134199125,
+            "regret_m": 0.07273303355658942,
+            "difference_vs_4000_agreement_ci95": [
+              -0.7757936507936508,
+              -0.3894300144300144
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.04458947915024693,
+              0.0878523367794684
+            ]
+          }
+        },
+        "bc1200": {
+          "short": {
+            "agreement": 0.9064303751803752,
+            "regret_m": 0.01181782896164636,
+            "difference_vs_4000_agreement_ci95": [
+              -0.08261183261183258,
+              -0.010416666666666666
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.001274734600451873,
+              0.010081386821468091
+            ]
+          },
+          "full": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "bc1600": {
+          "short": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "bc2500": {
+          "short": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "bc2750": {
+          "short": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "bc3000": {
+          "short": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "bc3250": {
+          "short": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "bc3500": {
+          "short": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "bc3750": {
+          "short": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "bc4000": {
+          "short": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "bc4000_tail_half": {
+          "short": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "agreement": 0.9502164502164501,
+            "regret_m": 0.0065529954997058425,
+            "difference_vs_4000_agreement_ci95": [
+              0.0,
+              0.0
+            ],
+            "difference_vs_4000_regret_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "tail_transform_check": {
+    "steps": 97011,
+    "unchanged": 92729,
+    "raised": 4282
+  }
+}

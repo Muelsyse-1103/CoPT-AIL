@@ -1,0 +1,58 @@
+# New native BC -> frozen CoPT reward -> non-soft PPO experiment.
+# The legacy conf/fixed_reward.yaml and fixed_reward/ are not used.
+defaults:
+  - agent: bc
+  - env: hopper
+  - _self_
+
+stage: all  # all | pretrain | rl
+seed: 0
+device: auto
+torch_threads: 4
+gamma: 0.99
+output_dir: runs/native_fixed_bc/${env.id}/${now:%Y%m%d_%H%M%S}/seed_${seed}
+checkpoint: null  # bc.pt produced by this entrypoint; required for stage=rl
+resume: null  # PPO zip from this entrypoint; restarts the simulator
+
+agent:
+  bc_pre_mse_coef: 0.1  # CoPT default; set 0 for pure BC log-likelihood
+  bc_feature_dim: 50
+  bc_hidden_dim: 1024
+  bc_observation_mode: raw  # raw | standardized; stored inside the actor
+  bc_objective: current  # current | action_mse
+  bc_loss_scale: 1.0
+  bc_audit_interval: 0
+train:
+  batch: 256
+expert:
+  path: experts/${env.id}.npz
+  demos: 1
+  seed: 0  # same trajectory across different training seeds
+  allow_smoke: false
+bc:
+  epochs: 2  # complete shuffled passes, not gradient steps
+reward:
+  per_action_dim: true  # CoPT FOIL uses log pi(a|s) / action_dim
+  mode: raw  # raw | offset | constant; explicit episodic-objective ablations
+  offset: 0.0
+  constant: null
+ppo:
+  steps: 1000000
+  n_envs: 1
+  n_steps: 2048
+  batch_size: 256
+  n_epochs: 10
+  learning_rate: 0.0003
+  ent_coef: 0.0
+  gae_lambda: 0.95
+  clip_range: 0.2
+  checkpoint_interval: 50000
+eval:
+  episodes: 10
+  interval: 10000
+  seed: 10000
+hydra:
+  run:
+    dir: ${output_dir}
+  job:
+    chdir: false

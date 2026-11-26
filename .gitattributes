@@ -1,0 +1,8 @@
+# Preserve the historical byte fingerprints used by checkpoint contracts.
+*.py -text
+*.yaml -text
+*.sh -text
+*.json -text
+*.pt binary
+*.npz binary
+*.gz binary

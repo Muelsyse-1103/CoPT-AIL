@@ -1,0 +1,188 @@
+{
+  "checkpoints": {
+    "bc2750": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\checkpoints\\bc_u2750.pt",
+      "sha256": "4240f224f6bed8d3dbe34435509d1a56338c091b08fc1455d0994bca6f59b786"
+    },
+    "bc4000": {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s0\\bc_u4000.pt",
+      "sha256": "5e3b436f662f751a840cd5235ded7c184bf3eb9c5d0d9b70819c8d6a0e35ce00"
+    }
+  },
+  "script": {
+    "path": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\analyze_pbrl_csil_score_relationship.py",
+    "sha256": "57dbc9d891e05c850295f63b9a7062d5073eb07ffd358f5b9815552ba1d1df4d"
+  },
+  "reference_inputs": [
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\results.json",
+      "sha256": "b1a7ddf098de512f837bde0676eb2b74e0486a75aef9bed77e627c3b01e3d3df"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_preference_channels_20261115\\results.json",
+      "sha256": "63716a6f92034545d0fed418edbce29a9cf7bb711b3a7e69eaf6855c65d566db"
+    }
+  ],
+  "bootstrap": 4000,
+  "x_axis": "sum of the 100 rewards recovered from the original D4RL HDF5",
+  "y_axis": "mean raw frozen reward across the 100 logged actions",
+  "pair_gap": "second segment minus first segment",
+  "datasets": {
+    "medium-replay": {
+      "unique_segments": 993,
+      "source_episodes": 705,
+      "pairs": 500,
+      "pairs_with_true_gap": 500,
+      "pair_components": 206,
+      "models": {
+        "bc2750": {
+          "spearman_return": -0.28052643656500953,
+          "return_ci95": [
+            -0.36222003174318584,
+            -0.1965467112498577
+          ],
+          "spearman_displacement": -0.2778099377867438,
+          "displacement_ci95": [
+            -0.3591858216095673,
+            -0.19379394986604448
+          ],
+          "paired_spearman": -0.26918354073416295,
+          "paired_ci95": [
+            -0.3622123842652218,
+            -0.17215688734201157
+          ],
+          "paired_true_direction_agreement": 0.378,
+          "paired_true_direction_correct": 189.0,
+          "human_auc": 0.7897397573413047
+        },
+        "bc4000": {
+          "spearman_return": -0.2639746234938134,
+          "return_ci95": [
+            -0.3447313473124367,
+            -0.1830666332951703
+          ],
+          "spearman_displacement": -0.26103591875784476,
+          "displacement_ci95": [
+            -0.34162884585204273,
+            -0.1802178357814692
+          ],
+          "paired_spearman": -0.24423313693254767,
+          "paired_ci95": [
+            -0.33269104752284334,
+            -0.1530266755987573
+          ],
+          "paired_true_direction_agreement": 0.384,
+          "paired_true_direction_correct": 192.0,
+          "human_auc": 0.7752329875153859
+        }
+      },
+      "matched": {
+        "matched_pairs": 500,
+        "matched_segments": 1000,
+        "all_matches_unique": true,
+        "action_clip": 0.999,
+        "matching": "exact complete float32 observations and clipped actions",
+        "pairs_with_clipped_actions": 426,
+        "changed_action_coordinate_fraction": 0.006686666666666666,
+        "script_or_human_label_agreement": 0.5663430420711975,
+        "source_episodes": 705,
+        "trajectory_components": 206,
+        "largest_component_pairs": 45,
+        "bootstrap_unit": "connected components sharing an original source trajectory",
+        "limitation": "A single/giant trajectory component can make a useful bootstrap CI unavailable; public development pairs."
+      },
+      "input_files": [
+        {
+          "path": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-replay-v2\\num500_human_train.npz",
+          "sha256": "c6220908e6e4e4520f795aeba7cbbef7e722b8bf62e6ef53ff93b23a60dccda9"
+        },
+        {
+          "path": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-replay-v2\\num500_human_eval.npz",
+          "sha256": "508b2e31e98be59e1222fb18045fe8662ff740de87eb862bb11806655c38a069"
+        },
+        {
+          "path": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\d4rl\\hopper-medium-replay-v2.hdf5",
+          "sha256": "e121c5f7c9857a307baa9edc6a2c3b48e85fedb9ac316ecddd0f48ca7ef4e39b"
+        }
+      ]
+    },
+    "medium-expert": {
+      "unique_segments": 200,
+      "source_episodes": 193,
+      "pairs": 100,
+      "pairs_with_true_gap": 100,
+      "pair_components": 93,
+      "models": {
+        "bc2750": {
+          "spearman_return": 0.16960774019350486,
+          "return_ci95": [
+            0.01818185606904128,
+            0.308770482296403
+          ],
+          "spearman_displacement": 0.16986124653116325,
+          "displacement_ci95": [
+            0.019402663585142876,
+            0.30904979682577405
+          ],
+          "paired_spearman": 0.23721572157215723,
+          "paired_ci95": [
+            0.003526093884657922,
+            0.4438375971538327
+          ],
+          "paired_true_direction_agreement": 0.48,
+          "paired_true_direction_correct": 48.0,
+          "human_auc": 0.66796875
+        },
+        "bc4000": {
+          "spearman_return": 0.09540538513462833,
+          "return_ci95": [
+            -0.05183754639979595,
+            0.23374303098480106
+          ],
+          "spearman_displacement": 0.09583589589739748,
+          "displacement_ci95": [
+            -0.05132630721336026,
+            0.23444786513460683
+          ],
+          "paired_spearman": 0.18024602460246025,
+          "paired_ci95": [
+            -0.05333566067596389,
+            0.3891643932116778
+          ],
+          "paired_true_direction_agreement": 0.49,
+          "paired_true_direction_correct": 49.0,
+          "human_auc": 0.6421875
+        }
+      },
+      "matched": {
+        "matched_pairs": 100,
+        "matched_segments": 200,
+        "all_matches_unique": true,
+        "action_clip": 0.999,
+        "matching": "exact complete float32 observations and clipped actions",
+        "pairs_with_clipped_actions": 96,
+        "changed_action_coordinate_fraction": 0.006416666666666667,
+        "script_or_human_label_agreement": 0.4305555555555556,
+        "source_episodes": 193,
+        "trajectory_components": 93,
+        "largest_component_pairs": 2,
+        "bootstrap_unit": "connected components sharing an original source trajectory",
+        "limitation": "A single/giant trajectory component can make a useful bootstrap CI unavailable; public development pairs."
+      },
+      "input_files": [
+        {
+          "path": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-expert-v2\\num100_human_train.npz",
+          "sha256": "bc1a5e4d9390f573fd90b4f69a9b03b43976ac13e44cbda7a78fb281680ece65"
+        },
+        {
+          "path": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-expert-v2\\num100_human_eval.npz",
+          "sha256": "b0214548fe111fa37b87431316076d745b71145972c17bc2da605fe74cfa649e"
+        },
+        {
+          "path": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\d4rl\\hopper-medium-expert-v2.hdf5",
+          "sha256": "9d51ad87f8c905be3880d84c6140bcdb7fbf39a19e046a237f238ba34fec9e26"
+        }
+      ]
+    }
+  }
+}

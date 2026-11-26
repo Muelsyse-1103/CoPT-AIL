@@ -1,0 +1,61 @@
+{
+  "verified": true,
+  "plan": "64617a6c6d9c635144a24c43b6aa0f0f5fd3d86761c76442f848026a2a4c7e7c",
+  "jobs": 6,
+  "added_steps": 120000,
+  "source": {
+    "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\report_single_demo_rl_50k.py",
+    "sha256": "20654740d62325408ba0351de707665f3e130f094b5939664c97fcc1a0a9168c"
+  },
+  "confirmation_episodes": 720,
+  "outputs": [
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\REPORT.zh-CN.md",
+      "sha256": "8e373d068108437d9ac312fe365e46850351360f4754fe51cf66d7fd000e9f6a"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\learning_curves.csv",
+      "sha256": "2dc2b4187e356aa3e73973dbf4844015f64fbbcb710ef06a33b274ca5c1891a2"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\learning_curves_by_seed.csv",
+      "sha256": "6dd5628bf1f26b96e77b7e63d0eb8b7292b9fb53499d0f5b41449ce6e8252052"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\endpoints_by_seed.csv",
+      "sha256": "d7c7a53f9bbca375e7bdb0d9fde70a0f8f181b6586d433585ea9f76ca67dc8c4"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\confirmation.json",
+      "sha256": "8290362a3d70c2b4d3d4d5762cc4f7e22f4c9d68d6e3cf621551d38ce7a49c35"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\regression.log",
+      "sha256": "6c00e3a007dda712d7222f279ecd24ef9832f6ba6f8b565c275b342a18d4b162"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\rl_50k_learning_curves.png",
+      "sha256": "f9aad78d4c765074889567161bd4ab4c13aa17c68a7a1db7de4b507eed8ab0ac"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\rl_50k_learning_curves.svg",
+      "sha256": "79ccac56bbc60a2a89c492ea03789c2c58b9c4f3fd03962b49799d06ed74bb3e"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\rl_50k_learning_curves.pdf",
+      "sha256": "271eae37086399bc216ba7245edae7f7632bcd47a944abcf25fd238fc621ff55"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\rl_50k_by_seed.png",
+      "sha256": "6cb0359d2d823204c72a3bdb9d5f3758669b7915b6278afcc13275f5be27d650"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\rl_50k_by_seed.svg",
+      "sha256": "1733de3500295c585c4619c78e129942629f9959d9b98a24f42e71982ec3fac2"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\rl_50k_by_seed.pdf",
+      "sha256": "5664cc5a9dafd91d673e2b7ec823f281bd8d08a4f5351204337ec2e8888a0421"
+    }
+  ]
+}

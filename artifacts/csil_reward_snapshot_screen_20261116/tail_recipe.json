@@ -1,0 +1,13 @@
+{
+  "base": {
+    "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s0\\bc_u4000.pt",
+    "sha256": "5e3b436f662f751a840cd5235ded7c184bf3eb9c5d0d9b70819c8d6a0e35ce00"
+  },
+  "threshold_raw": -5.0,
+  "slope_below_threshold": 0.5,
+  "implementation": "scripts.screen_csil_reward_snapshots.LowerTailReward",
+  "unchanged_roles": [
+    "actor initialization",
+    "KL reference"
+  ]
+}

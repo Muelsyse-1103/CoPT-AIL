@@ -1,0 +1,71 @@
+# CSIL components on CoPT data, ActorStd action conventions and native critics.
+# Existing fixed_bc / fixed_bc_repaired entrypoints are unchanged.
+defaults:
+  - fixed_bc_repaired
+  - _self_
+
+stage: all
+output_dir: runs/csil_fixed/${env.id}/${now:%Y%m%d_%H%M%S}/seed_${seed}
+agent:
+  bc_observation_mode: standardized
+  max_grad_norm: null
+  log_std_bounds: [-5.0, 2.0]
+expert:
+  path: experts/bc_demo_count_20261028/Hopper-v5_train5.npz
+  demos: 5
+holdout: experts/bc_demo_count_20261028/Hopper-v5_holdout10.npz
+csil:
+  architecture: hetstat
+  hidden_sizes: [256, 256]
+  bottleneck: 12
+  stationary_features: 256
+  activation: triangle
+  triangle_version: csil_f23a89b  # gain=1.1107207345; old models retain legacy_sqrt2_v1
+  prior_variance: 0.75
+  min_variance: 0.00001
+  fixed_std: null
+  initial_std: 0.1
+bc:
+  objective: faithful
+  updates: 25000
+  snapshots: [200, 400, 800, 1600, 4000, 8000, 25000]
+  entropy_floor: -6.0
+  entropy_patience: 50
+  min_updates: 200
+  log_every: 100
+  checkpoint_every: 200
+  calibrate_from: null
+reward:
+  prior: uniform  # uniform: log(q/U); none: historical log(q)
+  scale: 0.01
+rl:
+  steps: 1000000
+  checkpoint_update: 400  # explicit BC budget, never chosen by true return
+  batch_size: 256
+  replay_capacity: 100000
+  learn_after: 1024
+  updates_per_step: 1
+  demo_fraction: 0.5
+  warm_start: true
+  regularizer: bc_kl  # bc_kl | entropy, used by BOTH actor and Bellman target
+  beta_ratio: 0.03  # beta / (reward.scale * reward_scale); beta=0.0001 for Hopper
+  actor_lr: 0.0003
+  critic_lr: 0.0003
+  reward_lr: 0.001
+  tau: 0.005
+  double_q: true
+  critic_hidden_dim: 256
+  critic_layer_norm: true
+  critic_pretrain: 5000
+  critic_grad_penalty: 1.0
+  refine_reward: false  # an explicitly separate comparison, not the fixed baseline
+  reward_prior_override: null  # explicit episodic-objective ablation only
+  reward_regularizer: 1.0
+  max_grad_norm: null
+  log_every: 1000
+  checkpoint_every: 50000
+  freeze_check_every: 1000
+eval:
+  episodes: 10
+  interval: 10000
+  seed: 10000

@@ -1,0 +1,300 @@
+{
+  "score": "learned reward on logged observation/action, summed over 100 steps",
+  "label": {
+    "0": "first",
+    "0.5": "human tie, excluded",
+    "1": "second"
+  },
+  "model_tie_credit": 0.5,
+  "data": {
+    "train": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-replay-v2\\num500_human_train.npz",
+      "sha256": "c6220908e6e4e4520f795aeba7cbbef7e722b8bf62e6ef53ff93b23a60dccda9"
+    },
+    "eval": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-replay-v2\\num500_human_eval.npz",
+      "sha256": "508b2e31e98be59e1222fb18045fe8662ff740de87eb862bb11806655c38a069"
+    }
+  },
+  "dataset_environment": "D4RL hopper-medium-replay-v2",
+  "training_environment": "Hopper-v5",
+  "train_overlap_removed_pairs": 50,
+  "checkpoints": {
+    "bc400": {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s0\\bc_u400.pt",
+      "sha256": "0c3d99823dd5b4a4516507f3e88c2d7ed1e1e4df25cd813d60f23cce3022f5f8",
+      "protocol": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\jobs\\bc400\\s0\\protocol.json",
+      "bc_updates": 400,
+      "expert_episode_ids": [
+        987
+      ],
+      "reward_transform": {
+        "mode": "raw",
+        "offset": 0.0,
+        "constant": null,
+        "scale": 0.01
+      },
+      "gamma": 0.99,
+      "splits": {
+        "train": {
+          "undiscounted": {
+            "pairs": 500,
+            "labeled_pairs": 309,
+            "label_ties": 191,
+            "accuracy": 0.5307443365695793,
+            "balanced_accuracy": 0.5318929136627395,
+            "majority_baseline": 0.6084142394822006,
+            "always_segment1_accuracy": 0.39158576051779936,
+            "always_segment2_accuracy": 0.6084142394822006,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 65,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 56,
+              "true_1_pred_0": 89,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 99
+            }
+          },
+          "discounted": {
+            "pairs": 500,
+            "labeled_pairs": 309,
+            "label_ties": 191,
+            "accuracy": 0.511326860841424,
+            "balanced_accuracy": 0.518880780727976,
+            "majority_baseline": 0.6084142394822006,
+            "always_segment1_accuracy": 0.39158576051779936,
+            "always_segment2_accuracy": 0.6084142394822006,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 67,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 54,
+              "true_1_pred_0": 97,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 91
+            }
+          }
+        },
+        "train_excluding_shared_segments": {
+          "undiscounted": {
+            "pairs": 450,
+            "labeled_pairs": 283,
+            "label_ties": 167,
+            "accuracy": 0.519434628975265,
+            "balanced_accuracy": 0.5222431077694236,
+            "majority_baseline": 0.6042402826855123,
+            "always_segment1_accuracy": 0.3957597173144876,
+            "always_segment2_accuracy": 0.6042402826855123,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 60,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 52,
+              "true_1_pred_0": 84,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 87
+            }
+          },
+          "discounted": {
+            "pairs": 450,
+            "labeled_pairs": 283,
+            "label_ties": 167,
+            "accuracy": 0.49469964664310956,
+            "balanced_accuracy": 0.5033155806182121,
+            "majority_baseline": 0.6042402826855123,
+            "always_segment1_accuracy": 0.3957597173144876,
+            "always_segment2_accuracy": 0.6042402826855123,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 61,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 51,
+              "true_1_pred_0": 92,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 79
+            }
+          }
+        },
+        "eval": {
+          "undiscounted": {
+            "pairs": 50,
+            "labeled_pairs": 26,
+            "label_ties": 24,
+            "accuracy": 0.6538461538461539,
+            "balanced_accuracy": 0.630718954248366,
+            "majority_baseline": 0.6538461538461539,
+            "always_segment1_accuracy": 0.34615384615384615,
+            "always_segment2_accuracy": 0.6538461538461539,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 5,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 4,
+              "true_1_pred_0": 5,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 12
+            }
+          },
+          "discounted": {
+            "pairs": 50,
+            "labeled_pairs": 26,
+            "label_ties": 24,
+            "accuracy": 0.6923076923076923,
+            "balanced_accuracy": 0.6862745098039216,
+            "majority_baseline": 0.6538461538461539,
+            "always_segment1_accuracy": 0.34615384615384615,
+            "always_segment2_accuracy": 0.6538461538461539,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 6,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 3,
+              "true_1_pred_0": 5,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 12
+            }
+          }
+        }
+      }
+    },
+    "bc4000": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+      "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361",
+      "protocol": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\jobs\\bc4000\\s0\\protocol.json",
+      "bc_updates": 4000,
+      "expert_episode_ids": [
+        987
+      ],
+      "reward_transform": {
+        "mode": "raw",
+        "offset": 0.0,
+        "constant": null,
+        "scale": 0.01
+      },
+      "gamma": 0.99,
+      "splits": {
+        "train": {
+          "undiscounted": {
+            "pairs": 500,
+            "labeled_pairs": 309,
+            "label_ties": 191,
+            "accuracy": 0.7152103559870551,
+            "balanced_accuracy": 0.7173597678916828,
+            "majority_baseline": 0.6084142394822006,
+            "always_segment1_accuracy": 0.39158576051779936,
+            "always_segment2_accuracy": 0.6084142394822006,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 88,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 33,
+              "true_1_pred_0": 55,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 133
+            }
+          },
+          "discounted": {
+            "pairs": 500,
+            "labeled_pairs": 309,
+            "label_ties": 191,
+            "accuracy": 0.6893203883495146,
+            "balanced_accuracy": 0.6946105152101284,
+            "majority_baseline": 0.6084142394822006,
+            "always_segment1_accuracy": 0.39158576051779936,
+            "always_segment2_accuracy": 0.6084142394822006,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 87,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 34,
+              "true_1_pred_0": 62,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 126
+            }
+          }
+        },
+        "train_excluding_shared_segments": {
+          "undiscounted": {
+            "pairs": 450,
+            "labeled_pairs": 283,
+            "label_ties": 167,
+            "accuracy": 0.7208480565371025,
+            "balanced_accuracy": 0.7197159565580618,
+            "majority_baseline": 0.6042402826855123,
+            "always_segment1_accuracy": 0.3957597173144876,
+            "always_segment2_accuracy": 0.6042402826855123,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 80,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 32,
+              "true_1_pred_0": 47,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 124
+            }
+          },
+          "discounted": {
+            "pairs": 450,
+            "labeled_pairs": 283,
+            "label_ties": 167,
+            "accuracy": 0.696113074204947,
+            "balanced_accuracy": 0.6977078111946533,
+            "majority_baseline": 0.6042402826855123,
+            "always_segment1_accuracy": 0.3957597173144876,
+            "always_segment2_accuracy": 0.6042402826855123,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 79,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 33,
+              "true_1_pred_0": 53,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 118
+            }
+          }
+        },
+        "eval": {
+          "undiscounted": {
+            "pairs": 50,
+            "labeled_pairs": 26,
+            "label_ties": 24,
+            "accuracy": 0.6538461538461539,
+            "balanced_accuracy": 0.7091503267973855,
+            "majority_baseline": 0.6538461538461539,
+            "always_segment1_accuracy": 0.34615384615384615,
+            "always_segment2_accuracy": 0.6538461538461539,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 8,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 1,
+              "true_1_pred_0": 8,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 9
+            }
+          },
+          "discounted": {
+            "pairs": 50,
+            "labeled_pairs": 26,
+            "label_ties": 24,
+            "accuracy": 0.6153846153846154,
+            "balanced_accuracy": 0.6797385620915033,
+            "majority_baseline": 0.6538461538461539,
+            "always_segment1_accuracy": 0.34615384615384615,
+            "always_segment2_accuracy": 0.6538461538461539,
+            "model_tie_rate": 0.0,
+            "confusion": {
+              "true_0_pred_0": 8,
+              "true_0_pred_tie": 0,
+              "true_0_pred_1": 1,
+              "true_1_pred_0": 9,
+              "true_1_pred_tie": 0,
+              "true_1_pred_1": 8
+            }
+          }
+        }
+      }
+    }
+  }
+}

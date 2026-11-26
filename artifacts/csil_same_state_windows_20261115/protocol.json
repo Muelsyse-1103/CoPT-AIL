@@ -1,0 +1,102 @@
+{
+  "script": {
+    "path": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\diagnose_csil_same_state_windows.py",
+    "sha256": "5f1f7cd71518262c5e7da316afe8ef259bf9cbb011df59978832fc684d7f58c0"
+  },
+  "audit": {
+    "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\manifest.json",
+    "sha256": "7f9ad90880334e5fbf280f8bc584561f8c50637cc82c4914ded0d7bffa9b3ac5"
+  },
+  "inputs": [
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\experts\\Hopper-v5.npz",
+      "sha256": "984cb054cb78cb986e23122a745ca0b91dd2779978f449366422676de3635ffd"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+      "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+      "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s0\\bc_u400.pt",
+      "sha256": "0c3d99823dd5b4a4516507f3e88c2d7ed1e1e4df25cd813d60f23cce3022f5f8"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\jobs\\bc4000\\s1\\policy_u40000.pt",
+      "sha256": "79caf5fd7c48144d6ced0c041063ec5063c8da3aa653a830a53f6f643a157e3b"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\jobs\\bc400\\s0\\policy_u40000.pt",
+      "sha256": "e6fd5628f0acaae3c8ed8d0ff1e2ffbc664f7d99b33a01ab0f573d4897a16509"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\jobs\\bc400\\s1\\policy_u50000.pt",
+      "sha256": "0f76a7ab54fdd79f7905c0e76228c732c51218830fa5964ab098c2442d63e225"
+    }
+  ],
+  "runtime": {
+    "python": "3.10.20",
+    "torch": "2.11.0+cpu",
+    "numpy": "2.2.6",
+    "gymnasium": "1.2.3",
+    "mujoco": "3.3.7"
+  },
+  "gamma": 0.99,
+  "beta_raw": 0.0033333333333333335,
+  "smoke": false,
+  "horizon": 100,
+  "seeds": 12,
+  "repeats": 4,
+  "frozen_model_digests": {
+    "bc_mean": "39aca8214443295cee7920d9cc54511f0faf8e8c75cc21b664c737c39c8bf494",
+    "bc_sample": "39aca8214443295cee7920d9cc54511f0faf8e8c75cc21b664c737c39c8bf494",
+    "high4000": "fbb66bc294c3ff5ebe8104c7e28863ba144bd2d79281123ba3b37ed6018bbebc",
+    "high400": "292a51dfe31ba8e79638a50a97b33dcfd0a5800540273d37d3aed608a3c53ad6",
+    "low400": "e0ab8e9d7444ca386dd3f7f91c913b70c462dfd194073adbb00753d39cfa0dfa",
+    "bc4000": "03bbb2cf851331393ffee52b742511c47aaabeeaf16ae27bbe7418c21f6b321d",
+    "bc400": "d8660f77e23f62e881551d0f90fdadb7ec11d0cdaa17892698b721dd5f1b58c5"
+  },
+  "windows": [
+    5,
+    10
+  ],
+  "candidates": [
+    "bc_mean",
+    "bc_sample",
+    "high4000",
+    "high400",
+    "low400",
+    "max_bc4000",
+    "max_bc400"
+  ],
+  "continuation_policies": [
+    "high4000",
+    "high400"
+  ],
+  "displacement_gap": 0.25,
+  "absorbing_continuations": [
+    -10,
+    -100
+  ],
+  "restore": {
+    "observation_max_error": 0.0,
+    "integration_max_error": 0.0,
+    "reward_equal": true,
+    "terminal_and_clock_equal": true
+  },
+  "max_action": {
+    "bc4000": {
+      "max_grid_advantage": 2.384185791015625e-07,
+      "min_gain_over_bc_mean": 0.03489995002746582
+    },
+    "bc400": {
+      "max_grid_advantage": 1.1920928955078125e-07,
+      "min_gain_over_bc_mean": 0.4560810923576355
+    }
+  },
+  "paths": 5376,
+  "pairs": 16128
+}

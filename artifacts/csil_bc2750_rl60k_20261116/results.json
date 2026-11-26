@@ -1,0 +1,327 @@
+{
+  "episode": 987,
+  "reward_bc_updates": 2750,
+  "rl_environment_steps_per_seed": 60000,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "raw_evaluation_episodes": 936,
+  "aggregate": {
+    "0": {
+      "deterministic": {
+        "return_mean": 833.6339188706698,
+        "forward_mean": 618.0190466060936,
+        "forward_per_step": 2.8163034163317584,
+        "survive_mean": 215.83333333333334,
+        "length_mean": 216.83333333333334,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      },
+      "stochastic": {
+        "return_mean": 247.60830590386885,
+        "forward_mean": 150.8913510478977,
+        "forward_per_step": 1.343231248479561,
+        "survive_mean": 96.83333333333333,
+        "length_mean": 97.83333333333333,
+        "fall_by_50": 0.08333333333333333,
+        "healthy_full": 0.0
+      }
+    },
+    "5000": {
+      "deterministic": {
+        "return_mean": 181.03079628270334,
+        "forward_mean": 98.35395742837817,
+        "forward_per_step": 1.1786537374489168,
+        "survive_mean": 82.80555555555556,
+        "length_mean": 83.80555555555556,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      },
+      "stochastic": {
+        "return_mean": 170.59673573574835,
+        "forward_mean": 91.02981790832082,
+        "forward_per_step": 1.0838312254746754,
+        "survive_mean": 79.69444444444444,
+        "length_mean": 80.69444444444444,
+        "fall_by_50": 0.05555555555555555,
+        "healthy_full": 0.0
+      }
+    },
+    "10000": {
+      "deterministic": {
+        "return_mean": 289.35222021610076,
+        "forward_mean": 139.12212835120894,
+        "forward_per_step": 0.9233554282714566,
+        "survive_mean": 150.3888888888889,
+        "length_mean": 151.3888888888889,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      },
+      "stochastic": {
+        "return_mean": 289.5871427621697,
+        "forward_mean": 125.68730942683963,
+        "forward_per_step": 0.8877729657686326,
+        "survive_mean": 164.08333333333334,
+        "length_mean": 165.05555555555554,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.027777777777777776
+      }
+    },
+    "15000": {
+      "deterministic": {
+        "return_mean": 292.0675775972557,
+        "forward_mean": 161.41737183732695,
+        "forward_per_step": 1.1993422287533941,
+        "survive_mean": 130.80555555555557,
+        "length_mean": 131.80555555555557,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      },
+      "stochastic": {
+        "return_mean": 315.9869233169596,
+        "forward_mean": 176.1086148625594,
+        "forward_per_step": 1.2003071285168998,
+        "survive_mean": 140.05555555555557,
+        "length_mean": 141.05555555555557,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      }
+    },
+    "20000": {
+      "deterministic": {
+        "return_mean": 566.6361679077598,
+        "forward_mean": 165.11018277513912,
+        "forward_per_step": 1.1767478945071408,
+        "survive_mean": 401.86111111111114,
+        "length_mean": 402.5555555555556,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.3055555555555555
+      },
+      "stochastic": {
+        "return_mean": 500.13055460557456,
+        "forward_mean": 214.289376527519,
+        "forward_per_step": 1.2204670108923292,
+        "survive_mean": 286.13888888888886,
+        "length_mean": 287.0,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.1388888888888889
+      }
+    },
+    "25000": {
+      "deterministic": {
+        "return_mean": 795.4771924047758,
+        "forward_mean": 512.389517273858,
+        "forward_per_step": 1.701714015784994,
+        "survive_mean": 283.47222222222223,
+        "length_mean": 284.47222222222223,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      },
+      "stochastic": {
+        "return_mean": 775.3948584625465,
+        "forward_mean": 495.6887363467701,
+        "forward_per_step": 1.6447856289818708,
+        "survive_mean": 280.11111111111114,
+        "length_mean": 281.0833333333333,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.027777777777777776
+      }
+    },
+    "30000": {
+      "deterministic": {
+        "return_mean": 719.4830235561626,
+        "forward_mean": 462.7284336807498,
+        "forward_per_step": 1.8006706202608598,
+        "survive_mean": 257.0833333333333,
+        "length_mean": 258.0833333333333,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      },
+      "stochastic": {
+        "return_mean": 803.7011258985032,
+        "forward_mean": 521.3279667465442,
+        "forward_per_step": 1.8104638912901387,
+        "survive_mean": 282.74999999999994,
+        "length_mean": 283.72222222222223,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.027777777777777776
+      }
+    },
+    "35000": {
+      "deterministic": {
+        "return_mean": 407.48008195754846,
+        "forward_mean": 253.21550597996466,
+        "forward_per_step": 1.633849451985918,
+        "survive_mean": 154.44444444444443,
+        "length_mean": 155.44444444444443,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      },
+      "stochastic": {
+        "return_mean": 411.2300859871745,
+        "forward_mean": 256.2453121453792,
+        "forward_per_step": 1.6328313250574533,
+        "survive_mean": 155.16666666666666,
+        "length_mean": 156.16666666666666,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      }
+    },
+    "40000": {
+      "deterministic": {
+        "return_mean": 398.2240869524256,
+        "forward_mean": 242.7006531858067,
+        "forward_per_step": 1.3659202759801319,
+        "survive_mean": 155.69444444444443,
+        "length_mean": 156.69444444444443,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      },
+      "stochastic": {
+        "return_mean": 456.9351426144306,
+        "forward_mean": 287.79310660964046,
+        "forward_per_step": 1.4367800068583598,
+        "survive_mean": 169.33333333333334,
+        "length_mean": 170.33333333333334,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      }
+    },
+    "45000": {
+      "deterministic": {
+        "return_mean": 534.4685248538661,
+        "forward_mean": 316.67620486071786,
+        "forward_per_step": 1.1800196873546362,
+        "survive_mean": 218.0,
+        "length_mean": 218.9722222222222,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.027777777777777776
+      },
+      "stochastic": {
+        "return_mean": 517.7220121667763,
+        "forward_mean": 308.0428919823572,
+        "forward_per_step": 1.181003558552871,
+        "survive_mean": 209.88888888888889,
+        "length_mean": 210.88888888888889,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      }
+    },
+    "50000": {
+      "deterministic": {
+        "return_mean": 826.8961459111616,
+        "forward_mean": 512.826956115872,
+        "forward_per_step": 1.3704340359114984,
+        "survive_mean": 314.55555555555554,
+        "length_mean": 315.47222222222223,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.08333333333333333
+      },
+      "stochastic": {
+        "return_mean": 627.4457327598676,
+        "forward_mean": 387.42631278221126,
+        "forward_per_step": 1.4171520590132156,
+        "survive_mean": 240.3611111111111,
+        "length_mean": 241.3611111111111,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      }
+    },
+    "55000": {
+      "deterministic": {
+        "return_mean": 653.5130500671788,
+        "forward_mean": 412.931000619534,
+        "forward_per_step": 1.5400277729904193,
+        "survive_mean": 240.8611111111111,
+        "length_mean": 241.8611111111111,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      },
+      "stochastic": {
+        "return_mean": 568.5784683815876,
+        "forward_mean": 355.0543637433189,
+        "forward_per_step": 1.4887407884516393,
+        "survive_mean": 213.7777777777778,
+        "length_mean": 214.7777777777778,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      }
+    },
+    "60000": {
+      "deterministic": {
+        "return_mean": 670.2932031249393,
+        "forward_mean": 377.9857233432144,
+        "forward_per_step": 1.442261118506507,
+        "survive_mean": 292.5555555555555,
+        "length_mean": 293.5555555555555,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      },
+      "stochastic": {
+        "return_mean": 752.194750678845,
+        "forward_mean": 420.1279286634528,
+        "forward_per_step": 1.4329684445041044,
+        "survive_mean": 332.3611111111111,
+        "length_mean": 333.3333333333333,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.027777777777777776
+      }
+    }
+  },
+  "common_35k_to_50k_average": {
+    "deterministic": {
+      "bc2750": {
+        "return_mean": 541.7672099187505,
+        "forward_mean": 331.3548300355903,
+        "length_mean": 211.64583333333334,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.027777777777777776
+      },
+      "bc4000": {
+        "return_mean": 824.9567101714259,
+        "forward_mean": 437.2923920957882,
+        "length_mean": 388.92361111111114,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.17361111111111113
+      }
+    },
+    "stochastic": {
+      "bc2750": {
+        "return_mean": 503.3332433820622,
+        "forward_mean": 309.87690587989704,
+        "length_mean": 194.6875,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0
+      },
+      "bc4000": {
+        "return_mean": 816.2982956101396,
+        "forward_mean": 432.2713513450146,
+        "length_mean": 385.3055555555555,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.16666666666666666
+      }
+    }
+  },
+  "bc2750_50k_55k_60k_average": {
+    "deterministic": {
+      "return_mean": 716.9007997010933,
+      "forward_mean": 434.5812266928735,
+      "forward_per_step": 1.450907642469475,
+      "survive_mean": 282.6574074074074,
+      "length_mean": 283.6296296296296,
+      "fall_by_50": 0.0,
+      "healthy_full": 0.027777777777777776
+    },
+    "stochastic": {
+      "return_mean": 649.4063172734335,
+      "forward_mean": 387.536201729661,
+      "forward_per_step": 1.4462870973229864,
+      "survive_mean": 262.16666666666674,
+      "length_mean": 263.15740740740745,
+      "fall_by_50": 0.0,
+      "healthy_full": 0.009259259259259259
+    }
+  }
+}

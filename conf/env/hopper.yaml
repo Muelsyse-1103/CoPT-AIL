@@ -1,0 +1,3 @@
+id: Hopper-v5
+kwargs: {}
+max_episode_steps: 1000

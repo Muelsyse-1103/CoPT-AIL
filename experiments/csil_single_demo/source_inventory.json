@@ -1,0 +1,2562 @@
+[
+  {
+    "path": "conf/fixed_bc.yaml",
+    "bytes": 1484,
+    "sha256": "5ce4399652a4f56892bd33b48ec7be350fab6e1abc9aa54129ca0cce91671681",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\fixed_bc.yaml",
+    "source_sha256": "5ce4399652a4f56892bd33b48ec7be350fab6e1abc9aa54129ca0cce91671681",
+    "compression": null
+  },
+  {
+    "path": "conf/fixed_bc_repaired.yaml",
+    "bytes": 621,
+    "sha256": "d8e80217fc268913d12a7fa599e4e9a083379fcd6ee47863ed94bece647fe617",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\fixed_bc_repaired.yaml",
+    "source_sha256": "d8e80217fc268913d12a7fa599e4e9a083379fcd6ee47863ed94bece647fe617",
+    "compression": null
+  },
+  {
+    "path": "conf/fixed_csil.yaml",
+    "bytes": 2025,
+    "sha256": "24f49577a96ccfd5a797f9f24e3ac63fa135e156e7d829eb5bd2a83512721328",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\fixed_csil.yaml",
+    "source_sha256": "24f49577a96ccfd5a797f9f24e3ac63fa135e156e7d829eb5bd2a83512721328",
+    "compression": null
+  },
+  {
+    "path": "conf/agent/bc.yaml",
+    "bytes": 647,
+    "sha256": "ef726b5b9200cb4faf98a594e300c19dc18524f2f41c8164b3fc481584f0133d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\agent\\bc.yaml",
+    "source_sha256": "ef726b5b9200cb4faf98a594e300c19dc18524f2f41c8164b3fc481584f0133d",
+    "compression": null
+  },
+  {
+    "path": "conf/env/hopper.yaml",
+    "bytes": 49,
+    "sha256": "260fcc35dcb6dbebe0ff1434ce25a0c5d8f607afb06b19552236f39d3eb28619",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\env\\hopper.yaml",
+    "source_sha256": "260fcc35dcb6dbebe0ff1434ce25a0c5d8f607afb06b19552236f39d3eb28619",
+    "compression": null
+  },
+  {
+    "path": "scripts/launch/run_csil_reference.sh",
+    "bytes": 897,
+    "sha256": "36d330f921aa1dc8c77ed5caf48c3a06566505efbe7e9058e03d0bda8640d3f9",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\launch\\run_csil_reference.sh",
+    "source_sha256": "36d330f921aa1dc8c77ed5caf48c3a06566505efbe7e9058e03d0bda8640d3f9",
+    "compression": null
+  },
+  {
+    "path": "conf/csil_reference.yaml",
+    "bytes": 791,
+    "sha256": "11e90225f9f6779f678a5315eafaa00018f79b11d08adfbe74cf0df0136b3373",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\csil_reference.yaml",
+    "source_sha256": "11e90225f9f6779f678a5315eafaa00018f79b11d08adfbe74cf0df0136b3373",
+    "compression": null
+  },
+  {
+    "path": "conf/fixed_csil.yaml",
+    "bytes": 2025,
+    "sha256": "24f49577a96ccfd5a797f9f24e3ac63fa135e156e7d829eb5bd2a83512721328",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\fixed_csil.yaml",
+    "source_sha256": "24f49577a96ccfd5a797f9f24e3ac63fa135e156e7d829eb5bd2a83512721328",
+    "compression": null
+  },
+  {
+    "path": "conf/fixed_bc.yaml",
+    "bytes": 1484,
+    "sha256": "5ce4399652a4f56892bd33b48ec7be350fab6e1abc9aa54129ca0cce91671681",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\fixed_bc.yaml",
+    "source_sha256": "5ce4399652a4f56892bd33b48ec7be350fab6e1abc9aa54129ca0cce91671681",
+    "compression": null
+  },
+  {
+    "path": "conf/fixed_bc_repaired.yaml",
+    "bytes": 621,
+    "sha256": "d8e80217fc268913d12a7fa599e4e9a083379fcd6ee47863ed94bece647fe617",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\fixed_bc_repaired.yaml",
+    "source_sha256": "d8e80217fc268913d12a7fa599e4e9a083379fcd6ee47863ed94bece647fe617",
+    "compression": null
+  },
+  {
+    "path": "conf/agent/bc.yaml",
+    "bytes": 647,
+    "sha256": "ef726b5b9200cb4faf98a594e300c19dc18524f2f41c8164b3fc481584f0133d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\agent\\bc.yaml",
+    "source_sha256": "ef726b5b9200cb4faf98a594e300c19dc18524f2f41c8164b3fc481584f0133d",
+    "compression": null
+  },
+  {
+    "path": "conf/env/hopper.yaml",
+    "bytes": 49,
+    "sha256": "260fcc35dcb6dbebe0ff1434ce25a0c5d8f607afb06b19552236f39d3eb28619",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\env\\hopper.yaml",
+    "source_sha256": "260fcc35dcb6dbebe0ff1434ce25a0c5d8f607afb06b19552236f39d3eb28619",
+    "compression": null
+  },
+  {
+    "path": "agent/__init__.py",
+    "bytes": 2292,
+    "sha256": "167a4c18df64c5d43ae2a10aba6eed5c022922840d531db0daeebcce96954b18",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\agent\\__init__.py",
+    "source_sha256": "167a4c18df64c5d43ae2a10aba6eed5c022922840d531db0daeebcce96954b18",
+    "compression": null
+  },
+  {
+    "path": "agent/ail.py",
+    "bytes": 12113,
+    "sha256": "0966d3305223e748af032e071bba876b797354b2d77b38c12a0df3d6a1f2eebf",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\agent\\ail.py",
+    "source_sha256": "0966d3305223e748af032e071bba876b797354b2d77b38c12a0df3d6a1f2eebf",
+    "compression": null
+  },
+  {
+    "path": "agent/bc.py",
+    "bytes": 8449,
+    "sha256": "e8b29891609d584d0d712e11fd42c411b0f59ece3db915e2e3b72c3761a3e1e9",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\agent\\bc.py",
+    "source_sha256": "e8b29891609d584d0d712e11fd42c411b0f59ece3db915e2e3b72c3761a3e1e9",
+    "compression": null
+  },
+  {
+    "path": "agent/coherent.py",
+    "bytes": 14326,
+    "sha256": "7fde124ecaf39b8e5b0b1c07075d497f24d86050eea8cc75b05dc75700779a77",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\agent\\coherent.py",
+    "source_sha256": "7fde124ecaf39b8e5b0b1c07075d497f24d86050eea8cc75b05dc75700779a77",
+    "compression": null
+  },
+  {
+    "path": "agent/dac.py",
+    "bytes": 11430,
+    "sha256": "8b30dcc6f667282f414291d5eb5831aa4d387a941fcdcdaad1ef77e7526b8465",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\agent\\dac.py",
+    "source_sha256": "8b30dcc6f667282f414291d5eb5831aa4d387a941fcdcdaad1ef77e7526b8465",
+    "compression": null
+  },
+  {
+    "path": "agent/foil.py",
+    "bytes": 9880,
+    "sha256": "550d3c3539d557fea9882eacdd52040eb0bd390faf713ec55595eca663d65099",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\agent\\foil.py",
+    "source_sha256": "550d3c3539d557fea9882eacdd52040eb0bd390faf713ec55595eca663d65099",
+    "compression": null
+  },
+  {
+    "path": "csil_reference/__init__.py",
+    "bytes": 84,
+    "sha256": "e912c0ca0eb5ff267f7ab04cef01a5d7f5de0cc8fc4f1c6281fd0c9c32710eaa",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\csil_reference\\__init__.py",
+    "source_sha256": "e912c0ca0eb5ff267f7ab04cef01a5d7f5de0cc8fc4f1c6281fd0c9c32710eaa",
+    "compression": null
+  },
+  {
+    "path": "csil_reference/experiment.py",
+    "bytes": 24293,
+    "sha256": "e9986b36ac9a4ebb9b262b9366a5a8a91a69c14aaa5e83b740ddf58876bd5b3c",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\csil_reference\\experiment.py",
+    "source_sha256": "e9986b36ac9a4ebb9b262b9366a5a8a91a69c14aaa5e83b740ddf58876bd5b3c",
+    "compression": null
+  },
+  {
+    "path": "csil_reference/learner.py",
+    "bytes": 5362,
+    "sha256": "268e94dede90b212f78f72e38308316a0e29e173b7fcb737cdec0e395d8aed69",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\csil_reference\\learner.py",
+    "source_sha256": "268e94dede90b212f78f72e38308316a0e29e173b7fcb737cdec0e395d8aed69",
+    "compression": null
+  },
+  {
+    "path": "csil_reference/models.py",
+    "bytes": 5480,
+    "sha256": "7521c5b976089b785c317cb747910b24393e0a75ff1a99970ede4159db4c17ed",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\csil_reference\\models.py",
+    "source_sha256": "7521c5b976089b785c317cb747910b24393e0a75ff1a99970ede4159db4c17ed",
+    "compression": null
+  },
+  {
+    "path": "csil_reference/reward_gate.py",
+    "bytes": 10890,
+    "sha256": "d0c8af7ac1b35da8997cba52243ada39d0c14083b1e136d6b9eaff1b9299862b",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\csil_reference\\reward_gate.py",
+    "source_sha256": "d0c8af7ac1b35da8997cba52243ada39d0c14083b1e136d6b9eaff1b9299862b",
+    "compression": null
+  },
+  {
+    "path": "csil_reference/suite.py",
+    "bytes": 11694,
+    "sha256": "39741b3a1f1db06a3129733605ef469b77abacd7baa2f985f37ee757f382a777",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\csil_reference\\suite.py",
+    "source_sha256": "39741b3a1f1db06a3129733605ef469b77abacd7baa2f985f37ee757f382a777",
+    "compression": null
+  },
+  {
+    "path": "dataset/__init__.py",
+    "bytes": 173,
+    "sha256": "72ca98f67f72c27cfd79e10a98b40a457df21a8590bbf1979c16c370198b11f1",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\dataset\\__init__.py",
+    "source_sha256": "72ca98f67f72c27cfd79e10a98b40a457df21a8590bbf1979c16c370198b11f1",
+    "compression": null
+  },
+  {
+    "path": "dataset/bc_dataset.py",
+    "bytes": 3854,
+    "sha256": "1a0899eee2427bbdb3b349a8b40f4a1c39c74bce5aba1fe1d317ccdd83b34217",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\dataset\\bc_dataset.py",
+    "source_sha256": "1a0899eee2427bbdb3b349a8b40f4a1c39c74bce5aba1fe1d317ccdd83b34217",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/__init__.py",
+    "bytes": 76,
+    "sha256": "70eed3e469338a9a0ee8d804fcdbc462380b74cd8bfcf0726fa0b0fc5aa53829",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\__init__.py",
+    "source_sha256": "70eed3e469338a9a0ee8d804fcdbc462380b74cd8bfcf0726fa0b0fc5aa53829",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/bc_variants.py",
+    "bytes": 3843,
+    "sha256": "a40211010f8ae930a090f6bc547310465f9d45db55a2c44019495ff903a7ae2f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\bc_variants.py",
+    "source_sha256": "a40211010f8ae930a090f6bc547310465f9d45db55a2c44019495ff903a7ae2f",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/data.py",
+    "bytes": 8888,
+    "sha256": "a0db885a8882137845e22fb003dcfdf12f08205c092fd80cb938d230d3276f76",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\data.py",
+    "source_sha256": "a0db885a8882137845e22fb003dcfdf12f08205c092fd80cb938d230d3276f76",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/diagnostics.py",
+    "bytes": 5371,
+    "sha256": "7e4994cc1d4aec45de91179d15fc30033f5b63456ac71095aeed2baf89b02bb1",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\diagnostics.py",
+    "source_sha256": "7e4994cc1d4aec45de91179d15fc30033f5b63456ac71095aeed2baf89b02bb1",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/ensemble.py",
+    "bytes": 9768,
+    "sha256": "ba5bfc75cd68721fb8b4036c4d56d83a54c340111da2b2c706af0efd0534eae0",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\ensemble.py",
+    "source_sha256": "ba5bfc75cd68721fb8b4036c4d56d83a54c340111da2b2c706af0efd0534eae0",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/envs.py",
+    "bytes": 4423,
+    "sha256": "a4c0d61efbcbc9fc593287a500efc04d3344c1af64b58b16c6d52fac082848f9",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\envs.py",
+    "source_sha256": "a4c0d61efbcbc9fc593287a500efc04d3344c1af64b58b16c6d52fac082848f9",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/evaluation.py",
+    "bytes": 7567,
+    "sha256": "de198292209be9b71db069349ab93ac0ed3fcc06d2e4682260264de34d450b40",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\evaluation.py",
+    "source_sha256": "de198292209be9b71db069349ab93ac0ed3fcc06d2e4682260264de34d450b40",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/networks.py",
+    "bytes": 8137,
+    "sha256": "5d5330849f0923a5a467908c166344d665edb95d52d852db1884b20ba8530814",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\networks.py",
+    "source_sha256": "5d5330849f0923a5a467908c166344d665edb95d52d852db1884b20ba8530814",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/recovery.py",
+    "bytes": 10105,
+    "sha256": "1bbbdbb7ce0394f94e9ef7c9700c518454be1d20c743bf87fdaab8b114501632",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\recovery.py",
+    "source_sha256": "1bbbdbb7ce0394f94e9ef7c9700c518454be1d20c743bf87fdaab8b114501632",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/rewards.py",
+    "bytes": 18797,
+    "sha256": "44f3bc5b0d08b80d5756cfc7dbd81729cb00fd34618a5939b883bac174774f0a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\rewards.py",
+    "source_sha256": "44f3bc5b0d08b80d5756cfc7dbd81729cb00fd34618a5939b883bac174774f0a",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/runtime.py",
+    "bytes": 5430,
+    "sha256": "6c416779de3fa9c6f0a4892eda314c95ecae1ad3d9d6a4e808199d147b0b076e",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\runtime.py",
+    "source_sha256": "6c416779de3fa9c6f0a4892eda314c95ecae1ad3d9d6a4e808199d147b0b076e",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/support.py",
+    "bytes": 3078,
+    "sha256": "41b9b18f12b7b6baa84f806862d02e1528ba95ff862cb3601491714fe6fac544",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\support.py",
+    "source_sha256": "41b9b18f12b7b6baa84f806862d02e1528ba95ff862cb3601491714fe6fac544",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/training.py",
+    "bytes": 17877,
+    "sha256": "5a3c17e29d37f85094d745ec5d1bb944aa3392cc1126696cdf7f462f89f49d1f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\training.py",
+    "source_sha256": "5a3c17e29d37f85094d745ec5d1bb944aa3392cc1126696cdf7f462f89f49d1f",
+    "compression": null
+  },
+  {
+    "path": "fixed_reward/update_diagnostic.py",
+    "bytes": 11091,
+    "sha256": "79c85e7f6c937cff79a169971c047b3869bee7ecdb0cd784a8f03abaee5b54dc",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\fixed_reward\\update_diagnostic.py",
+    "source_sha256": "79c85e7f6c937cff79a169971c047b3869bee7ecdb0cd784a8f03abaee5b54dc",
+    "compression": null
+  },
+  {
+    "path": "module/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\module\\__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compression": null
+  },
+  {
+    "path": "module/actor.py",
+    "bytes": 3447,
+    "sha256": "c10a8d0f27f8bd94e9d0ce8e1f738593809be7413c29459e6016f3a089a24184",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\module\\actor.py",
+    "source_sha256": "c10a8d0f27f8bd94e9d0ce8e1f738593809be7413c29459e6016f3a089a24184",
+    "compression": null
+  },
+  {
+    "path": "module/coherent.py",
+    "bytes": 15018,
+    "sha256": "cc952df05200ec385278f3bef8f59c1a97e58a81c91f96d826ad279093ce1714",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\module\\coherent.py",
+    "source_sha256": "cc952df05200ec385278f3bef8f59c1a97e58a81c91f96d826ad279093ce1714",
+    "compression": null
+  },
+  {
+    "path": "module/critic.py",
+    "bytes": 6576,
+    "sha256": "a5812c38552ecd5be9af7f33a80234bf92251e17c9e0a5a391f86d0a325f521c",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\module\\critic.py",
+    "source_sha256": "a5812c38552ecd5be9af7f33a80234bf92251e17c9e0a5a391f86d0a325f521c",
+    "compression": null
+  },
+  {
+    "path": "module/discriminator.py",
+    "bytes": 11048,
+    "sha256": "72ddad619534965b9c2b6de2512d2de1c9182ac71baddd4fa4ea0435d63518e8",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\module\\discriminator.py",
+    "source_sha256": "72ddad619534965b9c2b6de2512d2de1c9182ac71baddd4fa4ea0435d63518e8",
+    "compression": null
+  },
+  {
+    "path": "module/net.py",
+    "bytes": 5284,
+    "sha256": "7d05ca636fe3c06f928775bb8d75983f403d22c1abc6c5307a6e4f4af5dbff21",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\module\\net.py",
+    "source_sha256": "7d05ca636fe3c06f928775bb8d75983f403d22c1abc6c5307a6e4f4af5dbff21",
+    "compression": null
+  },
+  {
+    "path": "module/rot.py",
+    "bytes": 13622,
+    "sha256": "2ecdd986d2dd18bb9ad6f16f8ee7d75e056c70efeb834ea59a0938fe5be42412",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\module\\rot.py",
+    "source_sha256": "2ecdd986d2dd18bb9ad6f16f8ee7d75e056c70efeb834ea59a0938fe5be42412",
+    "compression": null
+  },
+  {
+    "path": "module/sb3_policies.py",
+    "bytes": 1421,
+    "sha256": "fe83e06da433748a7e9b310a95ae981103c7e118a61969b2718550c332c29396",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\module\\sb3_policies.py",
+    "source_sha256": "fe83e06da433748a7e9b310a95ae981103c7e118a61969b2718550c332c29396",
+    "compression": null
+  },
+  {
+    "path": "reward_benchmark/__init__.py",
+    "bytes": 189,
+    "sha256": "c89806fe85ba77d8407b252367e5f5bf84ec9d22f7434657fdc91f21cd137938",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\reward_benchmark\\__init__.py",
+    "source_sha256": "c89806fe85ba77d8407b252367e5f5bf84ec9d22f7434657fdc91f21cd137938",
+    "compression": null
+  },
+  {
+    "path": "reward_benchmark/common.py",
+    "bytes": 7999,
+    "sha256": "ce2231bb012184503b2d16049c69c80f35dca3edb913a3918587bf0596955577",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\reward_benchmark\\common.py",
+    "source_sha256": "ce2231bb012184503b2d16049c69c80f35dca3edb913a3918587bf0596955577",
+    "compression": null
+  },
+  {
+    "path": "reward_benchmark/learner.py",
+    "bytes": 2476,
+    "sha256": "78555e3681dbd6478864dca1042cd3954d0c07acb7c29ae28e487ad8a70eacb9",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\reward_benchmark\\learner.py",
+    "source_sha256": "78555e3681dbd6478864dca1042cd3954d0c07acb7c29ae28e487ad8a70eacb9",
+    "compression": null
+  },
+  {
+    "path": "reward_benchmark/metrics.py",
+    "bytes": 3985,
+    "sha256": "fef3ad9ce74f4e24b9a0fe6ed020735a0585aa1166d81f65fe307d21cfc9bde4",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\reward_benchmark\\metrics.py",
+    "source_sha256": "fef3ad9ce74f4e24b9a0fe6ed020735a0585aa1166d81f65fe307d21cfc9bde4",
+    "compression": null
+  },
+  {
+    "path": "reward_benchmark/pool.py",
+    "bytes": 12634,
+    "sha256": "6e5ad32d4f3757d0e20bc3de4fcc6195cd38097c2cfe780f79da23c88586175f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\reward_benchmark\\pool.py",
+    "source_sha256": "6e5ad32d4f3757d0e20bc3de4fcc6195cd38097c2cfe780f79da23c88586175f",
+    "compression": null
+  },
+  {
+    "path": "reward_benchmark/report.py",
+    "bytes": 5322,
+    "sha256": "ed6aad0f38e4a869c004388081540f269a416bc13394c400e4fce1e461759f2e",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\reward_benchmark\\report.py",
+    "source_sha256": "ed6aad0f38e4a869c004388081540f269a416bc13394c400e4fce1e461759f2e",
+    "compression": null
+  },
+  {
+    "path": "reward_benchmark/scoring.py",
+    "bytes": 4473,
+    "sha256": "5ca04e7ea3f229e0f428d160b948b800ac48bdad884197f39c83b0b784f87b68",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\reward_benchmark\\scoring.py",
+    "source_sha256": "5ca04e7ea3f229e0f428d160b948b800ac48bdad884197f39c83b0b784f87b68",
+    "compression": null
+  },
+  {
+    "path": "scripts/analyze_csil_bc2750_rl.py",
+    "bytes": 12554,
+    "sha256": "dfbe13b54997209c02172f7a3c86e607c33a1796bdeb16a413750a2500b033ae",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\analyze_csil_bc2750_rl.py",
+    "source_sha256": "dfbe13b54997209c02172f7a3c86e607c33a1796bdeb16a413750a2500b033ae",
+    "compression": null
+  },
+  {
+    "path": "scripts/analyze_csil_single_demo_controls.py",
+    "bytes": 14608,
+    "sha256": "7fee834bb55758eb03ea4241c05eb8538134268aa233405697f2058e8e1cea72",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\analyze_csil_single_demo_controls.py",
+    "source_sha256": "7fee834bb55758eb03ea4241c05eb8538134268aa233405697f2058e8e1cea72",
+    "compression": null
+  },
+  {
+    "path": "scripts/analyze_csil_terminal_continuation.py",
+    "bytes": 10933,
+    "sha256": "a1dc6d50a897fe14ac1ea3e4aa7128af2dcb0fb54e0c24b6bd40301c39a84a5c",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\analyze_csil_terminal_continuation.py",
+    "source_sha256": "a1dc6d50a897fe14ac1ea3e4aa7128af2dcb0fb54e0c24b6bd40301c39a84a5c",
+    "compression": null
+  },
+  {
+    "path": "scripts/analyze_pbrl_csil_score_relationship.py",
+    "bytes": 11021,
+    "sha256": "57dbc9d891e05c850295f63b9a7062d5073eb07ffd358f5b9815552ba1d1df4d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\analyze_pbrl_csil_score_relationship.py",
+    "source_sha256": "57dbc9d891e05c850295f63b9a7062d5073eb07ffd358f5b9815552ba1d1df4d",
+    "compression": null
+  },
+  {
+    "path": "scripts/audit_bc_action_branches.py",
+    "bytes": 14050,
+    "sha256": "2e1be3352fb09ac50cb5c29b59ddce57c386296678613a5b386067db2f2c4f46",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\audit_bc_action_branches.py",
+    "source_sha256": "2e1be3352fb09ac50cb5c29b59ddce57c386296678613a5b386067db2f2c4f46",
+    "compression": null
+  },
+  {
+    "path": "scripts/audit_reward_transfer.py",
+    "bytes": 14766,
+    "sha256": "1da9119559a869e08df76f768b0b9f538c4aad97026ccbec1a2481113e78d199",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\audit_reward_transfer.py",
+    "source_sha256": "1da9119559a869e08df76f768b0b9f538c4aad97026ccbec1a2481113e78d199",
+    "compression": null
+  },
+  {
+    "path": "scripts/bc_reward_source_diagnostics.py",
+    "bytes": 10198,
+    "sha256": "c3bf84195d7a2547862e39a7ac2361ca8a01495c8e41977962d2994fb359b633",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\bc_reward_source_diagnostics.py",
+    "source_sha256": "c3bf84195d7a2547862e39a7ac2361ca8a01495c8e41977962d2994fb359b633",
+    "compression": null
+  },
+  {
+    "path": "scripts/check_csil_reference_parity.py",
+    "bytes": 6102,
+    "sha256": "8f8c24e081f56b764129acafc04d9edb3c625fa76b6c45f182a57aae95e90e21",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\check_csil_reference_parity.py",
+    "source_sha256": "8f8c24e081f56b764129acafc04d9edb3c625fa76b6c45f182a57aae95e90e21",
+    "compression": null
+  },
+  {
+    "path": "scripts/csil_experiment.py",
+    "bytes": 33160,
+    "sha256": "bc4a3cb87f40f3591175f3e97df2745274c2038ceaef95dd4816dbc590ce8179",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\csil_experiment.py",
+    "source_sha256": "bc4a3cb87f40f3591175f3e97df2745274c2038ceaef95dd4816dbc590ce8179",
+    "compression": null
+  },
+  {
+    "path": "scripts/diagnose_csil_pbrl_preference_channels.py",
+    "bytes": 14343,
+    "sha256": "def666bed22a21d1a0d1d59cd120c4bd55c9b9a1ad02657d1f4e91a68dde204d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\diagnose_csil_pbrl_preference_channels.py",
+    "source_sha256": "def666bed22a21d1a0d1d59cd120c4bd55c9b9a1ad02657d1f4e91a68dde204d",
+    "compression": null
+  },
+  {
+    "path": "scripts/diagnose_csil_same_state_windows.py",
+    "bytes": 22916,
+    "sha256": "5f1f7cd71518262c5e7da316afe8ef259bf9cbb011df59978832fc684d7f58c0",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\diagnose_csil_same_state_windows.py",
+    "source_sha256": "5f1f7cd71518262c5e7da316afe8ef259bf9cbb011df59978832fc684d7f58c0",
+    "compression": null
+  },
+  {
+    "path": "scripts/evaluate_bc_reward_correlation.py",
+    "bytes": 29682,
+    "sha256": "40fc461f9512cdd6de75ceaa7c5d910a1da136b8b253864ac3367dba94a40405",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\evaluate_bc_reward_correlation.py",
+    "source_sha256": "40fc461f9512cdd6de75ceaa7c5d910a1da136b8b253864ac3367dba94a40405",
+    "compression": null
+  },
+  {
+    "path": "scripts/evaluate_bc_reward_generalization.py",
+    "bytes": 42792,
+    "sha256": "12205595a4c8ca8c716e5e00b91b4b0733f17c32fffa5b7bdd08dc7a94122f32",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\evaluate_bc_reward_generalization.py",
+    "source_sha256": "12205595a4c8ca8c716e5e00b91b4b0733f17c32fffa5b7bdd08dc7a94122f32",
+    "compression": null
+  },
+  {
+    "path": "scripts/evaluate_bc_true_reward.py",
+    "bytes": 20065,
+    "sha256": "33ac849c2a02dc6af1c9a83778794fcbf066294606c6289667bb8b47ff8480f1",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\evaluate_bc_true_reward.py",
+    "source_sha256": "33ac849c2a02dc6af1c9a83778794fcbf066294606c6289667bb8b47ff8480f1",
+    "compression": null
+  },
+  {
+    "path": "scripts/plot_csil_absorbing_ablation.py",
+    "bytes": 3569,
+    "sha256": "199afb435f52856fe97bfb0135cdf37492c5048fa44389cdf220eacb123574cd",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\plot_csil_absorbing_ablation.py",
+    "source_sha256": "199afb435f52856fe97bfb0135cdf37492c5048fa44389cdf220eacb123574cd",
+    "compression": null
+  },
+  {
+    "path": "scripts/plot_csil_single_demo_controls.py",
+    "bytes": 5863,
+    "sha256": "327e1249423d1a1bba04959a19236f0e962a6856b883339d07634e0c362acafe",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\plot_csil_single_demo_controls.py",
+    "source_sha256": "327e1249423d1a1bba04959a19236f0e962a6856b883339d07634e0c362acafe",
+    "compression": null
+  },
+  {
+    "path": "scripts/prepare_bc_reward_eval_data.py",
+    "bytes": 6208,
+    "sha256": "0f86d68ead29866e85976682eaeaf86062ed7a7bffcbd77deaeaea7e5bfa78a2",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\prepare_bc_reward_eval_data.py",
+    "source_sha256": "0f86d68ead29866e85976682eaeaf86062ed7a7bffcbd77deaeaea7e5bfa78a2",
+    "compression": null
+  },
+  {
+    "path": "scripts/reset_cliff_fixed_bc.py",
+    "bytes": 10473,
+    "sha256": "a450083582b35d720f55ba8cba7a8d16f9bbf0493ac22a074086133e5488d585",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\reset_cliff_fixed_bc.py",
+    "source_sha256": "a450083582b35d720f55ba8cba7a8d16f9bbf0493ac22a074086133e5488d585",
+    "compression": null
+  },
+  {
+    "path": "scripts/run_csil_ablation.py",
+    "bytes": 15673,
+    "sha256": "778d6ea5e62017c382492c9106fdd15ecf8b8ddda0f409cfb0dbe92b978b0be0",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_ablation.py",
+    "source_sha256": "778d6ea5e62017c382492c9106fdd15ecf8b8ddda0f409cfb0dbe92b978b0be0",
+    "compression": null
+  },
+  {
+    "path": "scripts/run_csil_absorbing_ablation.py",
+    "bytes": 9796,
+    "sha256": "e31da2dfecc34c869055a9fb1327002dbf8b101d150ac981cac19bd9eb2856e0",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_absorbing_ablation.py",
+    "source_sha256": "e31da2dfecc34c869055a9fb1327002dbf8b101d150ac981cac19bd9eb2856e0",
+    "compression": null
+  },
+  {
+    "path": "scripts/run_csil_bc2750_rl.py",
+    "bytes": 8758,
+    "sha256": "099bdd92323bdbc94fe5b5cf08f8d4bd4d5e23baf4cc05647d25b472f7d23839",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_bc2750_rl.py",
+    "source_sha256": "099bdd92323bdbc94fe5b5cf08f8d4bd4d5e23baf4cc05647d25b472f7d23839",
+    "compression": null
+  },
+  {
+    "path": "scripts/run_csil_clean_demo_probe.py",
+    "bytes": 14390,
+    "sha256": "fd0c7e07ce7d2be01152d5cb237fc5be492abb59c70b61cca7712d04b75fe7fa",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_clean_demo_probe.py",
+    "source_sha256": "fd0c7e07ce7d2be01152d5cb237fc5be492abb59c70b61cca7712d04b75fe7fa",
+    "compression": null
+  },
+  {
+    "path": "scripts/run_csil_clean_rl_pilot.py",
+    "bytes": 24594,
+    "sha256": "d46485ca81dd8995600c46e56cfab4e7129a4b7d4c6b2cdc8920862009b240d1",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_clean_rl_pilot.py",
+    "source_sha256": "d46485ca81dd8995600c46e56cfab4e7129a4b7d4c6b2cdc8920862009b240d1",
+    "compression": null
+  },
+  {
+    "path": "scripts/run_csil_reference.py",
+    "bytes": 286,
+    "sha256": "6b61992216c39965cc73f38fecc368161000657d4098c2979319b8a40f01cb14",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_reference.py",
+    "source_sha256": "6b61992216c39965cc73f38fecc368161000657d4098c2979319b8a40f01cb14",
+    "compression": null
+  },
+  {
+    "path": "scripts/run_csil_reference_gated.py",
+    "bytes": 2402,
+    "sha256": "4198d6e7f8fec1f0bd232cd135479eff084e5cba346b2e3879fa217fbf0818ce",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_reference_gated.py",
+    "source_sha256": "4198d6e7f8fec1f0bd232cd135479eff084e5cba346b2e3879fa217fbf0818ce",
+    "compression": null
+  },
+  {
+    "path": "scripts/run_csil_reward_followups.py",
+    "bytes": 7703,
+    "sha256": "e90f0c31b0e8e0dc092d8db61719b29d62591e9ff814aa6804f58e801f1a63ab",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_reward_followups.py",
+    "source_sha256": "e90f0c31b0e8e0dc092d8db61719b29d62591e9ff814aa6804f58e801f1a63ab",
+    "compression": null
+  },
+  {
+    "path": "scripts/run_csil_single_demo_controls.py",
+    "bytes": 9355,
+    "sha256": "a392d8193321f5a337ad377b8c71892f866b41a6e574becd0a85bad85e23f881",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_single_demo_controls.py",
+    "source_sha256": "a392d8193321f5a337ad377b8c71892f866b41a6e574becd0a85bad85e23f881",
+    "compression": null
+  },
+  {
+    "path": "scripts/run_csil_startup_diagnosis.py",
+    "bytes": 15062,
+    "sha256": "bbbd5073ab2c2417708723f3737fae25184f18c25bd2d6523cf076b6d4adbcad",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_startup_diagnosis.py",
+    "source_sha256": "bbbd5073ab2c2417708723f3737fae25184f18c25bd2d6523cf076b6d4adbcad",
+    "compression": null
+  },
+  {
+    "path": "scripts/run_csil_terminal_continuation.py",
+    "bytes": 10790,
+    "sha256": "c98d00daa9d80483401ca277b4b8f19e8958fe94f9e5790843d56b1f6d10162f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_terminal_continuation.py",
+    "source_sha256": "c98d00daa9d80483401ca277b4b8f19e8958fe94f9e5790843d56b1f6d10162f",
+    "compression": null
+  },
+  {
+    "path": "scripts/screen_csil_reward_snapshots.py",
+    "bytes": 20842,
+    "sha256": "35c61d4612545311f28c8be2c3473af957a2af4b23dbcfe2827584a9d273f044",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\screen_csil_reward_snapshots.py",
+    "source_sha256": "35c61d4612545311f28c8be2c3473af957a2af4b23dbcfe2827584a9d273f044",
+    "compression": null
+  },
+  {
+    "path": "scripts/summarize_csil_reward_snapshot_screen.py",
+    "bytes": 7045,
+    "sha256": "65ef3d071a2b6e85b419611577991463d00a36b6fde09226c2e166d05de92ce5",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\summarize_csil_reward_snapshot_screen.py",
+    "source_sha256": "65ef3d071a2b6e85b419611577991463d00a36b6fde09226c2e166d05de92ce5",
+    "compression": null
+  },
+  {
+    "path": "scripts/summarize_csil_same_state_windows.py",
+    "bytes": 6481,
+    "sha256": "f61bb6ce8713b35c927585da9a29feaadf598804746dff67da8302d9c414854b",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\summarize_csil_same_state_windows.py",
+    "source_sha256": "f61bb6ce8713b35c927585da9a29feaadf598804746dff67da8302d9c414854b",
+    "compression": null
+  },
+  {
+    "path": "tests_native/test_bc_reward_correlation.py",
+    "bytes": 8865,
+    "sha256": "4e453969f39ca5bdd6d75c91ba0f7fca2c4edab198bcc0b51f013a3fad242f97",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\tests_native\\test_bc_reward_correlation.py",
+    "source_sha256": "4e453969f39ca5bdd6d75c91ba0f7fca2c4edab198bcc0b51f013a3fad242f97",
+    "compression": null
+  },
+  {
+    "path": "tests_native/test_bc_reward_generalization.py",
+    "bytes": 14191,
+    "sha256": "91e9ae2628413791295e8f3c389404780152700e984250a2a9f22877b201236a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\tests_native\\test_bc_reward_generalization.py",
+    "source_sha256": "91e9ae2628413791295e8f3c389404780152700e984250a2a9f22877b201236a",
+    "compression": null
+  },
+  {
+    "path": "tests_native/test_bc_reward_source_diagnostics.py",
+    "bytes": 9270,
+    "sha256": "1a3fb9604546b792fa852729bb75dd15bc251479bb6cddda16d4b64fa9493fb4",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\tests_native\\test_bc_reward_source_diagnostics.py",
+    "source_sha256": "1a3fb9604546b792fa852729bb75dd15bc251479bb6cddda16d4b64fa9493fb4",
+    "compression": null
+  },
+  {
+    "path": "tests_native/test_csil_components.py",
+    "bytes": 14352,
+    "sha256": "5d026c257179d5712edca431ca4fe770e300e3b274236ac34c405388a97af7c9",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\tests_native\\test_csil_components.py",
+    "source_sha256": "5d026c257179d5712edca431ca4fe770e300e3b274236ac34c405388a97af7c9",
+    "compression": null
+  },
+  {
+    "path": "tests_native/test_csil_experiment.py",
+    "bytes": 7580,
+    "sha256": "00b7cbe578953ae6bca9fa812c299ff7246e0cd6f4918bde610191f914f1efd7",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\tests_native\\test_csil_experiment.py",
+    "source_sha256": "00b7cbe578953ae6bca9fa812c299ff7246e0cd6f4918bde610191f914f1efd7",
+    "compression": null
+  },
+  {
+    "path": "tests_native/test_csil_reference.py",
+    "bytes": 13326,
+    "sha256": "5cf33c1bdcac37efa9ed6fbe28c4d6442facc26c796a9dd270df4f4c0b64be03",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\tests_native\\test_csil_reference.py",
+    "source_sha256": "5cf33c1bdcac37efa9ed6fbe28c4d6442facc26c796a9dd270df4f4c0b64be03",
+    "compression": null
+  },
+  {
+    "path": "tests_native/test_csil_reward_gate.py",
+    "bytes": 12441,
+    "sha256": "4f4c9802438b3fb592c08343ad982a0cd074dea8c2b96bbc24e6c5ebb462672a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\tests_native\\test_csil_reward_gate.py",
+    "source_sha256": "4f4c9802438b3fb592c08343ad982a0cd074dea8c2b96bbc24e6c5ebb462672a",
+    "compression": null
+  },
+  {
+    "path": "tests_native/test_fixed_bc.py",
+    "bytes": 9593,
+    "sha256": "77c4276d79eda9b1f7ead6077a6974c63e65314022da4aedf05d77cbc8661b68",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\tests_native\\test_fixed_bc.py",
+    "source_sha256": "77c4276d79eda9b1f7ead6077a6974c63e65314022da4aedf05d77cbc8661b68",
+    "compression": null
+  },
+  {
+    "path": "tests_native/test_reward_benchmark.py",
+    "bytes": 13217,
+    "sha256": "d12f0df7ee437e86c4fd03ec6c958c1c8296107f4b82180ce01ecb0dfeb27f18",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\tests_native\\test_reward_benchmark.py",
+    "source_sha256": "d12f0df7ee437e86c4fd03ec6c958c1c8296107f4b82180ce01ecb0dfeb27f18",
+    "compression": null
+  },
+  {
+    "path": "train_fixed_bc.py",
+    "bytes": 22850,
+    "sha256": "02e4c09a0400f6ffd13509b24fe1a23c2f28bc073e687cddeba6d8b131e0d848",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\train_fixed_bc.py",
+    "source_sha256": "02e4c09a0400f6ffd13509b24fe1a23c2f28bc073e687cddeba6d8b131e0d848",
+    "compression": null
+  },
+  {
+    "path": "train_fixed_csil.py",
+    "bytes": 2067,
+    "sha256": "1e2dc7556aeb7086c28b195cd792408dc1d602abe7cc6654fb52fd00b8cc1de1",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\train_fixed_csil.py",
+    "source_sha256": "1e2dc7556aeb7086c28b195cd792408dc1d602abe7cc6654fb52fd00b8cc1de1",
+    "compression": null
+  },
+  {
+    "path": "utils/__init__.py",
+    "bytes": 72,
+    "sha256": "fc92b9b625a8600440b07e4bdcd6fb5702e805109cc243d10caaa8d497bfba76",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\utils\\__init__.py",
+    "source_sha256": "fc92b9b625a8600440b07e4bdcd6fb5702e805109cc243d10caaa8d497bfba76",
+    "compression": null
+  },
+  {
+    "path": "utils/utils.py",
+    "bytes": 2283,
+    "sha256": "6ee7c498d279c4cbda63f4b14d384dac37a87844d3ece7c2f196d2a3ebadfac8",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\utils\\utils.py",
+    "source_sha256": "6ee7c498d279c4cbda63f4b14d384dac37a87844d3ece7c2f196d2a3ebadfac8",
+    "compression": null
+  },
+  {
+    "path": "wrappers/__init__.py",
+    "bytes": 63,
+    "sha256": "a848e3e06f9840d4f3494d627ce5664276b2d22bc0ed0b8d3491277e36d1ef1d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\wrappers\\__init__.py",
+    "source_sha256": "a848e3e06f9840d4f3494d627ce5664276b2d22bc0ed0b8d3491277e36d1ef1d",
+    "compression": null
+  },
+  {
+    "path": "wrappers/fixed_bc_wrapper.py",
+    "bytes": 7390,
+    "sha256": "84aba3d281c1dd288e99d590aa4aaf0314a24dd83f9a067b142aebfc7465823b",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\wrappers\\fixed_bc_wrapper.py",
+    "source_sha256": "84aba3d281c1dd288e99d590aa4aaf0314a24dd83f9a067b142aebfc7465823b",
+    "compression": null
+  },
+  {
+    "path": "requirements-mujoco.txt",
+    "bytes": 293,
+    "sha256": "6aee8b18d9cc40c950c96d4b4254cd52af68e7b55e2b34e1dcee950fe44ab2c8",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\requirements-mujoco.txt",
+    "source_sha256": "6aee8b18d9cc40c950c96d4b4254cd52af68e7b55e2b34e1dcee950fe44ab2c8",
+    "compression": null
+  },
+  {
+    "path": "requirements-native-fixed-bc.txt",
+    "bytes": 147,
+    "sha256": "2c4334f85a93c670590acb1ce0af2668fe3065ad3df1403fbbf0e4a303af953f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\requirements-native-fixed-bc.txt",
+    "source_sha256": "2c4334f85a93c670590acb1ce0af2668fe3065ad3df1403fbbf0e4a303af953f",
+    "compression": null
+  },
+  {
+    "path": "requirements-expert-data.txt",
+    "bytes": 110,
+    "sha256": "1e189aca5d89b9ab544cef2621e550d0052dd6a5b7e91ae93765f4826872f356",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\requirements-expert-data.txt",
+    "source_sha256": "1e189aca5d89b9ab544cef2621e550d0052dd6a5b7e91ae93765f4826872f356",
+    "compression": null
+  },
+  {
+    "path": "conf/config.yaml",
+    "bytes": 1144,
+    "sha256": "92187fea7acbda31e9455dc1beb9f8da608ab96e750493f9dca220cfd00d4a9c",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\config.yaml",
+    "source_sha256": "92187fea7acbda31e9455dc1beb9f8da608ab96e750493f9dca220cfd00d4a9c",
+    "compression": null
+  },
+  {
+    "path": "conf/fixed_reward.yaml",
+    "bytes": 3248,
+    "sha256": "7061cb89d40fe40d3fa4b01928a50b88feff465ab667c9c26caef9238f4bb47a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\fixed_reward.yaml",
+    "source_sha256": "7061cb89d40fe40d3fa4b01928a50b88feff465ab667c9c26caef9238f4bb47a",
+    "compression": null
+  },
+  {
+    "path": "conf/fixed_reward_repaired.yaml",
+    "bytes": 258,
+    "sha256": "ff114f4268929c850a2aa0cda33df592d531c438a575793281f4ddae1a544d20",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\conf\\fixed_reward_repaired.yaml",
+    "source_sha256": "ff114f4268929c850a2aa0cda33df592d531c438a575793281f4ddae1a544d20",
+    "compression": null
+  },
+  {
+    "path": "pytest.ini",
+    "bytes": 193,
+    "sha256": "f7e96051299f1265e70f54c912b1c8d1586fc7cf98ad17c245a10d3e91839553",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\pytest.ini",
+    "source_sha256": "f7e96051299f1265e70f54c912b1c8d1586fc7cf98ad17c245a10d3e91839553",
+    "compression": null
+  },
+  {
+    "path": "csil_reference/upstream/distributional.py",
+    "bytes": 18524,
+    "sha256": "2479c6d7ef7ab6214f0b1845694465bbb777b88ddbbb20a5a983701cf8b98542",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\csil_reference\\upstream\\distributional.py",
+    "source_sha256": "2479c6d7ef7ab6214f0b1845694465bbb777b88ddbbb20a5a983701cf8b98542",
+    "compression": null
+  },
+  {
+    "path": "csil_reference/upstream/networks.py",
+    "bytes": 37280,
+    "sha256": "c1c5d0e05e30ca67e6af5d519521944797185549d43736d5201ff9ea06f95244",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\csil_reference\\upstream\\networks.py",
+    "source_sha256": "c1c5d0e05e30ca67e6af5d519521944797185549d43736d5201ff9ea06f95244",
+    "compression": null
+  },
+  {
+    "path": "csil_reference/upstream/pins.json",
+    "bytes": 387,
+    "sha256": "70464b093fb801b49b9e6a378b7c1177e2ba1c38a48f89fab4a79aa79ecfbe96",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\csil_reference\\upstream\\pins.json",
+    "source_sha256": "70464b093fb801b49b9e6a378b7c1177e2ba1c38a48f89fab4a79aa79ecfbe96",
+    "compression": null
+  },
+  {
+    "path": "csil_reference/upstream/pretraining.py",
+    "bytes": 16685,
+    "sha256": "51baf42c8b14411a43a5932f963a4d738f0a4569135068133bcb2718d1fd4f87",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\csil_reference\\upstream\\pretraining.py",
+    "source_sha256": "51baf42c8b14411a43a5932f963a4d738f0a4569135068133bcb2718d1fd4f87",
+    "compression": null
+  },
+  {
+    "path": "scripts/launch/run_csil_reference_gated.sh",
+    "bytes": 633,
+    "sha256": "fd96a7ec91b62bf1320223d98e5677d34b3ec701ef8d34528622ac5dbeccc6b6",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\launch\\run_csil_reference_gated.sh",
+    "source_sha256": "fd96a7ec91b62bf1320223d98e5677d34b3ec701ef8d34528622ac5dbeccc6b6",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/historical_scripts/run_single_demo_csil.py",
+    "bytes": 9694,
+    "sha256": "4cf3b0326e4f189a4042a2b0abc646c30a941d5653f4f5283ced43d6691edfd9",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\run_single_demo_csil.py",
+    "source_sha256": "4cf3b0326e4f189a4042a2b0abc646c30a941d5653f4f5283ced43d6691edfd9",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/historical_scripts/run_single_demo_bc_ablation.py",
+    "bytes": 11448,
+    "sha256": "99e834fc78e96e9ab76a51e05a5d65f48cd55345fe382cd37304e2b5fbb2d526",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\run_single_demo_bc_ablation.py",
+    "source_sha256": "99e834fc78e96e9ab76a51e05a5d65f48cd55345fe382cd37304e2b5fbb2d526",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/historical_scripts/run_bc_reward_rl_ablation.py",
+    "bytes": 10450,
+    "sha256": "ec0dcf9bcb329a949b6b00d0a86015c924051272445c41f3cf4a2a487554c39b",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\run_bc_reward_rl_ablation.py",
+    "source_sha256": "ec0dcf9bcb329a949b6b00d0a86015c924051272445c41f3cf4a2a487554c39b",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/historical_scripts/continue_single_demo_reward_rl.py",
+    "bytes": 9335,
+    "sha256": "feeaeeadbd6b8a36e0abb2aff5d6d3eee33127d7300c0017b7966a48a6ded108",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\continue_single_demo_reward_rl.py",
+    "source_sha256": "feeaeeadbd6b8a36e0abb2aff5d6d3eee33127d7300c0017b7966a48a6ded108",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/historical_scripts/report_single_demo_rl_50k.py",
+    "bytes": 16287,
+    "sha256": "20654740d62325408ba0351de707665f3e130f094b5939664c97fcc1a0a9168c",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\report_single_demo_rl_50k.py",
+    "source_sha256": "20654740d62325408ba0351de707665f3e130f094b5939664c97fcc1a0a9168c",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/historical_scripts/analyze_single_demo_csil.py",
+    "bytes": 37307,
+    "sha256": "ce3747e508fe38635384bd9a97c8a7e2401da0f7e518b47980ad6dc98a1aba97",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\analyze_single_demo_csil.py",
+    "source_sha256": "ce3747e508fe38635384bd9a97c8a7e2401da0f7e518b47980ad6dc98a1aba97",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/historical_scripts/report_single_demo_bc_ablation.py",
+    "bytes": 23922,
+    "sha256": "1d8de5cdd75f4062ebe8baf08d500869515ad6b4164c6759342d5b79b1b60331",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\report_single_demo_bc_ablation.py",
+    "source_sha256": "1d8de5cdd75f4062ebe8baf08d500869515ad6b4164c6759342d5b79b1b60331",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/historical_scripts/run_early_bc_reward_control.py",
+    "bytes": 5221,
+    "sha256": "cc4a21f1fbeeabbe576aab0798253f1929588b4e6087889dba10c871d91a266d",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\run_early_bc_reward_control.py",
+    "source_sha256": "cc4a21f1fbeeabbe576aab0798253f1929588b4e6087889dba10c871d91a266d",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/historical_scripts/run_weak_l2_followup.py",
+    "bytes": 1303,
+    "sha256": "4db11ffd61c27500eaafddd962c370d65b270b3df6bcc268d7cb148e8e599572",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\run_weak_l2_followup.py",
+    "source_sha256": "4db11ffd61c27500eaafddd962c370d65b270b3df6bcc268d7cb148e8e599572",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/historical_scripts/evaluate_single_demo_bc_ablation.py",
+    "bytes": 14755,
+    "sha256": "a8ffd282683b18e9e2967465df64d98bb2667abad99b2b53b975dd01bf8ec45c",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\evaluate_single_demo_bc_ablation.py",
+    "source_sha256": "a8ffd282683b18e9e2967465df64d98bb2667abad99b2b53b975dd01bf8ec45c",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_human_eval_20261115/pair_scores.csv",
+    "bytes": 111461,
+    "sha256": "43f1975d92595abfbe9b5fe2617ea7afd0990cc67f826c2588117ccadfd6a53f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_human_eval_20261115\\pair_scores.csv",
+    "source_sha256": "43f1975d92595abfbe9b5fe2617ea7afd0990cc67f826c2588117ccadfd6a53f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_human_eval_20261115/results.json",
+    "bytes": 10945,
+    "sha256": "69fb26fc7c7e62e34a921a2c020dfbb5cc7516a143252d87396f9cd8f42aa7fd",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_human_eval_20261115\\results.json",
+    "source_sha256": "69fb26fc7c7e62e34a921a2c020dfbb5cc7516a143252d87396f9cd8f42aa7fd",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_medium_expert_eval_20261115/pair_scores.csv",
+    "bytes": 12719,
+    "sha256": "7e27e3568b0b880f4861b3b051e2cded3a3968745464d1316f59f597dbf827b9",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_medium_expert_eval_20261115\\pair_scores.csv",
+    "source_sha256": "7e27e3568b0b880f4861b3b051e2cded3a3968745464d1316f59f597dbf827b9",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_medium_expert_eval_20261115/results.json",
+    "bytes": 11699,
+    "sha256": "d5b2367afd0549157cba8606cc814d54ca88b682c45fc9f59b73423499a8da79",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_medium_expert_eval_20261115\\results.json",
+    "source_sha256": "d5b2367afd0549157cba8606cc814d54ca88b682c45fc9f59b73423499a8da79",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_preference_channels_20261115/online_std_checks.json",
+    "bytes": 1265,
+    "sha256": "793eed2b3a59d440eb3b445fef475fcfcf9c070aacdaa2aa1dbf7e0be9651527",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_preference_channels_20261115\\online_std_checks.json",
+    "source_sha256": "793eed2b3a59d440eb3b445fef475fcfcf9c070aacdaa2aa1dbf7e0be9651527",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_preference_channels_20261115/pair_channels.csv",
+    "bytes": 229670,
+    "sha256": "530f9cff813dd5da4472be50b580699d729f7547763bcf6ca29611e08ad1e060",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_preference_channels_20261115\\pair_channels.csv",
+    "source_sha256": "530f9cff813dd5da4472be50b580699d729f7547763bcf6ca29611e08ad1e060",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_preference_channels_20261115/REPORT.zh-CN.md",
+    "bytes": 6531,
+    "sha256": "1fcc3cf6e82dbf254fec6a98897185e6ce620a9a44fa6b6d12a89f132fa1cccd",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_preference_channels_20261115\\REPORT.zh-CN.md",
+    "source_sha256": "1fcc3cf6e82dbf254fec6a98897185e6ce620a9a44fa6b6d12a89f132fa1cccd",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_preference_channels_20261115/results.json",
+    "bytes": 155158,
+    "sha256": "63716a6f92034545d0fed418edbce29a9cf7bb711b3a7e69eaf6855c65d566db",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_preference_channels_20261115\\results.json",
+    "source_sha256": "63716a6f92034545d0fed418edbce29a9cf7bb711b3a7e69eaf6855c65d566db",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_same_state_windows_20261115/agreement.csv",
+    "bytes": 158297,
+    "sha256": "bb4d68e711216b9859f5a855db35865af30060c5e5d110d7f3e69c15470ee549",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_same_state_windows_20261115\\agreement.csv",
+    "source_sha256": "bb4d68e711216b9859f5a855db35865af30060c5e5d110d7f3e69c15470ee549",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_same_state_windows_20261115/anchors.json",
+    "bytes": 96505,
+    "sha256": "a9702d8c648a259b3f4c78f211eb58b17aeb869d8edf5411cbf215b669f74b98",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_same_state_windows_20261115\\anchors.json",
+    "source_sha256": "a9702d8c648a259b3f4c78f211eb58b17aeb869d8edf5411cbf215b669f74b98",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_same_state_windows_20261115/pairs.csv.gz",
+    "bytes": 3866362,
+    "sha256": "2c00df4980c8520082c2a3d33f928714a14a5dee1c6c5e276c7a34f4f80b2162",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_same_state_windows_20261115\\pairs.csv",
+    "source_sha256": "297de04a46c64a8fa0cfceaddd41057ece6f49e4e399efb5c151e8b9724278dc",
+    "compression": "gzip"
+  },
+  {
+    "path": "artifacts/csil_same_state_windows_20261115/paths.csv.gz",
+    "bytes": 1192179,
+    "sha256": "61fb4bd0bacf6ee2408616ef2b4d3cfd433a2913a1402232a941e4a914a13bdb",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_same_state_windows_20261115\\paths.csv",
+    "source_sha256": "374fab92406efcc5f216d3ec45af4815a301dfa52683db298b72681b9c3e10e9",
+    "compression": "gzip"
+  },
+  {
+    "path": "artifacts/csil_same_state_windows_20261115/protocol.json",
+    "bytes": 3810,
+    "sha256": "9ff43b7a9301da401a4950c38b82049d834b82f9911967103e739f6fe0d4ff1c",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_same_state_windows_20261115\\protocol.json",
+    "source_sha256": "9ff43b7a9301da401a4950c38b82049d834b82f9911967103e739f6fe0d4ff1c",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_same_state_windows_20261115/REPORT.zh-CN.md",
+    "bytes": 5796,
+    "sha256": "ec54132b79966517bc31e4621b727d00ea6206de595ee812f59721f370e33b88",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_same_state_windows_20261115\\REPORT.zh-CN.md",
+    "source_sha256": "ec54132b79966517bc31e4621b727d00ea6206de595ee812f59721f370e33b88",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_same_state_windows_20261115/summary.json",
+    "bytes": 372215,
+    "sha256": "f2b5784976d96794507bbc41dda506563718a8aafb8acac36854d8fb0ca7c8f1",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_same_state_windows_20261115\\summary.json",
+    "source_sha256": "f2b5784976d96794507bbc41dda506563718a8aafb8acac36854d8fb0ca7c8f1",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/evaluations.csv",
+    "bytes": 7233,
+    "sha256": "eaf9370e540615ce9d6c69bd8ea77129d8fd2b12ce8c4287e5f20435462bfd4f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\evaluations.csv",
+    "source_sha256": "eaf9370e540615ce9d6c69bd8ea77129d8fd2b12ce8c4287e5f20435462bfd4f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/absorbing/s0/protocol.json",
+    "bytes": 3153,
+    "sha256": "f521c4a291ae47b824ff0a0e577cd3bbe899bad52e2ca182fed98607e00a5e80",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s0\\protocol.json",
+    "source_sha256": "f521c4a291ae47b824ff0a0e577cd3bbe899bad52e2ca182fed98607e00a5e80",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/absorbing/s0/summary.json",
+    "bytes": 41515,
+    "sha256": "c95793e23bb86f1b78237fa8cd34a6e4ae5064fb96e2936d54c42d96ef935d33",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s0\\summary.json",
+    "source_sha256": "c95793e23bb86f1b78237fa8cd34a6e4ae5064fb96e2936d54c42d96ef935d33",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/absorbing/s1/protocol.json",
+    "bytes": 3153,
+    "sha256": "d4716be65513ecb019e0250b031ef9cf6e81860cb8c16b8d83b0a5201e9f5d36",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s1\\protocol.json",
+    "source_sha256": "d4716be65513ecb019e0250b031ef9cf6e81860cb8c16b8d83b0a5201e9f5d36",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/absorbing/s1/summary.json",
+    "bytes": 41524,
+    "sha256": "189e53029a266ae29008ca9895e272aa1fb23a35d99f51983185f5e62ba5422d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s1\\summary.json",
+    "source_sha256": "189e53029a266ae29008ca9895e272aa1fb23a35d99f51983185f5e62ba5422d",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/absorbing/s2/protocol.json",
+    "bytes": 3153,
+    "sha256": "bcb9eaa8d85ec238dcc0b555d986b002366ff111b0d561b848b4acc2779f0a2e",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s2\\protocol.json",
+    "source_sha256": "bcb9eaa8d85ec238dcc0b555d986b002366ff111b0d561b848b4acc2779f0a2e",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/absorbing/s2/summary.json",
+    "bytes": 41506,
+    "sha256": "0a4f53f8929d35c5c65764ce039b7a9fef27c76e491e1f72ee07ccf42f176a77",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s2\\summary.json",
+    "source_sha256": "0a4f53f8929d35c5c65764ce039b7a9fef27c76e491e1f72ee07ccf42f176a77",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/zero/s0/protocol.json",
+    "bytes": 3147,
+    "sha256": "82cc50dd9c8e7862975a102171ab4432d9a5a881318792c13d255546aa3ff223",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s0\\protocol.json",
+    "source_sha256": "82cc50dd9c8e7862975a102171ab4432d9a5a881318792c13d255546aa3ff223",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/zero/s0/summary.json",
+    "bytes": 41505,
+    "sha256": "3e0266c92aef5ef7cca2cf73f411e31222bd443c8595d64c6925ca075a29ee45",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s0\\summary.json",
+    "source_sha256": "3e0266c92aef5ef7cca2cf73f411e31222bd443c8595d64c6925ca075a29ee45",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/zero/s1/protocol.json",
+    "bytes": 3147,
+    "sha256": "9b7791cebf9df8d1d193d0c3f6c010ce6d71bef2164087c0883ccc17a4c7056b",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s1\\protocol.json",
+    "source_sha256": "9b7791cebf9df8d1d193d0c3f6c010ce6d71bef2164087c0883ccc17a4c7056b",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/zero/s1/summary.json",
+    "bytes": 41554,
+    "sha256": "9680f168f3fe1cbbca57553546151ee79a3dd51d4f8ec8bb9233b2a0f5dd09af",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s1\\summary.json",
+    "source_sha256": "9680f168f3fe1cbbca57553546151ee79a3dd51d4f8ec8bb9233b2a0f5dd09af",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/zero/s2/protocol.json",
+    "bytes": 3147,
+    "sha256": "c20cec8240d4304e49dea15c11a35d2b2ee881cbe4729ec4c4366e67dabe6f8d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s2\\protocol.json",
+    "source_sha256": "c20cec8240d4304e49dea15c11a35d2b2ee881cbe4729ec4c4366e67dabe6f8d",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/jobs/zero/s2/summary.json",
+    "bytes": 41536,
+    "sha256": "fbb3eb4c6fe0b5b1683f1c384708866a9c6a88e7881b77f21f252a6573f3b316",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s2\\summary.json",
+    "source_sha256": "fbb3eb4c6fe0b5b1683f1c384708866a9c6a88e7881b77f21f252a6573f3b316",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/paired_curves.png",
+    "bytes": 304991,
+    "sha256": "2728f2b570babeb740ea672fa0cbe98d1e08a1f5215a96277555992eb6479abf",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\paired_curves.png",
+    "source_sha256": "2728f2b570babeb740ea672fa0cbe98d1e08a1f5215a96277555992eb6479abf",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/paired_curves.svg",
+    "bytes": 64455,
+    "sha256": "946dc66cd080f5b82209d2cc049609fcba81c9c80a383e80f5860c1b16ff32f9",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\paired_curves.svg",
+    "source_sha256": "946dc66cd080f5b82209d2cc049609fcba81c9c80a383e80f5860c1b16ff32f9",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/paired_deltas.csv",
+    "bytes": 3310,
+    "sha256": "9a5e1629b9e9bdbb06b10b24bc48f510bb67e7d3d8ff8ffcad739a418e1ef29c",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\paired_deltas.csv",
+    "source_sha256": "9a5e1629b9e9bdbb06b10b24bc48f510bb67e7d3d8ff8ffcad739a418e1ef29c",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/paired_late_average.csv",
+    "bytes": 873,
+    "sha256": "49dd70206c0864c829e3e2aff093dcc8d57396fdf190d4660642cd16b2c31949",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\paired_late_average.csv",
+    "source_sha256": "49dd70206c0864c829e3e2aff093dcc8d57396fdf190d4660642cd16b2c31949",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/REPORT.zh-CN.md",
+    "bytes": 4392,
+    "sha256": "477250bf41cebbcd4c93d63eb8bb7b3b7b0104ad35719a5ad874a67be42b8911",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\REPORT.zh-CN.md",
+    "source_sha256": "477250bf41cebbcd4c93d63eb8bb7b3b7b0104ad35719a5ad874a67be42b8911",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_terminal_continuation_20261115/results.json",
+    "bytes": 10082,
+    "sha256": "7e96d26521a5ed1e95a78cd96f2fffd325e8e1ac9ff7fc776cd489926e32090a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\results.json",
+    "source_sha256": "7e96d26521a5ed1e95a78cd96f2fffd325e8e1ac9ff7fc776cd489926e32090a",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_snapshot_screen_20261116/branch_scores.csv.gz",
+    "bytes": 952414,
+    "sha256": "cbe8f24921a67ee11b430367c13c67c8cea4ec274e6e72b268d838a92a8d0f75",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\branch_scores.csv",
+    "source_sha256": "0e81e9c80905db73f6bb6b1f7c8c52fdde74963f6cee6fd2f75bce66ed74d2e9",
+    "compression": "gzip"
+  },
+  {
+    "path": "artifacts/csil_reward_snapshot_screen_20261116/REPORT.zh-CN.md",
+    "bytes": 4917,
+    "sha256": "b7ca0774e53eaf6cf66c70b3be700c882eab23b7260c9fede03cbb6edbc9862d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\REPORT.zh-CN.md",
+    "source_sha256": "b7ca0774e53eaf6cf66c70b3be700c882eab23b7260c9fede03cbb6edbc9862d",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_snapshot_screen_20261116/results.json",
+    "bytes": 39093,
+    "sha256": "b1a7ddf098de512f837bde0676eb2b74e0486a75aef9bed77e627c3b01e3d3df",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\results.json",
+    "source_sha256": "b1a7ddf098de512f837bde0676eb2b74e0486a75aef9bed77e627c3b01e3d3df",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_snapshot_screen_20261116/screen.csv",
+    "bytes": 2746,
+    "sha256": "349e856bdea07149d8746499ef89a18ee69dd7ba79edca523ebf358668f7bc70",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\screen.csv",
+    "source_sha256": "349e856bdea07149d8746499ef89a18ee69dd7ba79edca523ebf358668f7bc70",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_snapshot_screen_20261116/sensitivity.json",
+    "bytes": 18643,
+    "sha256": "22fd71061fc1b5f7b899d0de4bc063ea3b1e03f2fe8e0dabb2a1fe52075919a4",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\sensitivity.json",
+    "source_sha256": "22fd71061fc1b5f7b899d0de4bc063ea3b1e03f2fe8e0dabb2a1fe52075919a4",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_snapshot_screen_20261116/snapshot_screen.png",
+    "bytes": 214146,
+    "sha256": "ef9a694a58f80a48cd599aca3efe495bbf772208a0a509e727067b8ca00aeb52",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\snapshot_screen.png",
+    "source_sha256": "ef9a694a58f80a48cd599aca3efe495bbf772208a0a509e727067b8ca00aeb52",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_snapshot_screen_20261116/snapshot_screen.svg",
+    "bytes": 69543,
+    "sha256": "2c91dbdfc3ccfb9a066e4ff1546218f6944ccbbcb95ed503aef52eaa8ed3ec05",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\snapshot_screen.svg",
+    "source_sha256": "2c91dbdfc3ccfb9a066e4ff1546218f6944ccbbcb95ed503aef52eaa8ed3ec05",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_snapshot_screen_20261116/tail_recipe.json",
+    "bytes": 492,
+    "sha256": "c10f0fb3fc3f292c171cdf6e75d9112fd2d50f382480a60e7c054311c760b051",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\tail_recipe.json",
+    "source_sha256": "c10f0fb3fc3f292c171cdf6e75d9112fd2d50f382480a60e7c054311c760b051",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/evaluations.csv",
+    "bytes": 12359,
+    "sha256": "e7b8ac932be44487a2f4750442a8233e83250d2368d66a7230a34997361b8f7f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\evaluations.csv",
+    "source_sha256": "e7b8ac932be44487a2f4750442a8233e83250d2368d66a7230a34997361b8f7f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/jobs/s0/protocol.json",
+    "bytes": 12551,
+    "sha256": "ab2853045837ea44dda850ec0f6e37550d114281e52cc7156a21992701a6fc44",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\protocol.json",
+    "source_sha256": "ab2853045837ea44dda850ec0f6e37550d114281e52cc7156a21992701a6fc44",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/jobs/s0/summary.json",
+    "bytes": 107245,
+    "sha256": "75b970ed7f37b598555d95c60b17ea9eba3e3741a8a860e860a3ff44124b390c",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\summary.json",
+    "source_sha256": "75b970ed7f37b598555d95c60b17ea9eba3e3741a8a860e860a3ff44124b390c",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/jobs/s1/protocol.json",
+    "bytes": 12551,
+    "sha256": "1a5d65be59546292a308b6b3b1c252918e8141147ce837e18f0e3e54384e9592",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\protocol.json",
+    "source_sha256": "1a5d65be59546292a308b6b3b1c252918e8141147ce837e18f0e3e54384e9592",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/jobs/s1/summary.json",
+    "bytes": 107348,
+    "sha256": "ad4e3bf39fb71fd9580e35d5b6b46829e3f47a8de42f5ac512f8955a9a95b350",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\summary.json",
+    "source_sha256": "ad4e3bf39fb71fd9580e35d5b6b46829e3f47a8de42f5ac512f8955a9a95b350",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/jobs/s2/protocol.json",
+    "bytes": 12551,
+    "sha256": "412b2ceed89e8e09c8eacd45d189e9e03ad9217a84536b7095e86640447615d5",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\protocol.json",
+    "source_sha256": "412b2ceed89e8e09c8eacd45d189e9e03ad9217a84536b7095e86640447615d5",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/jobs/s2/summary.json",
+    "bytes": 107312,
+    "sha256": "45bf745da08ffb8a476c16d271da5e3e034615b94c03ffffdc1d936da9110ae1",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\summary.json",
+    "source_sha256": "45bf745da08ffb8a476c16d271da5e3e034615b94c03ffffdc1d936da9110ae1",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/learning_curves.png",
+    "bytes": 245332,
+    "sha256": "f6db605050c1b154a4e3bb75da89cf97cd87994b29dfb3b494c660e9363b4e4b",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\learning_curves.png",
+    "source_sha256": "f6db605050c1b154a4e3bb75da89cf97cd87994b29dfb3b494c660e9363b4e4b",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/learning_curves.svg",
+    "bytes": 63462,
+    "sha256": "f959db540a4dfcfb954ac8e4a6a902db62d71a7d57a310ec06eb6b92e76629fc",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\learning_curves.svg",
+    "source_sha256": "f959db540a4dfcfb954ac8e4a6a902db62d71a7d57a310ec06eb6b92e76629fc",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/paired_deltas.csv",
+    "bytes": 2648,
+    "sha256": "d846bfd5e0b45743c3b08a6f14f37ee02c9e3fb737d7c2dfd09b832f26a75c28",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\paired_deltas.csv",
+    "source_sha256": "d846bfd5e0b45743c3b08a6f14f37ee02c9e3fb737d7c2dfd09b832f26a75c28",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/REPORT.zh-CN.md",
+    "bytes": 2687,
+    "sha256": "d32722356610b7a49c7976101662fc1265a77f041ff87667125ea1c6e17d7809",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\REPORT.zh-CN.md",
+    "source_sha256": "d32722356610b7a49c7976101662fc1265a77f041ff87667125ea1c6e17d7809",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/results.json",
+    "bytes": 10511,
+    "sha256": "a3e8414b0596cfdce113f8fc293f6ba5f115d4b6afbcdc66a1e30c130329af7f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\results.json",
+    "source_sha256": "a3e8414b0596cfdce113f8fc293f6ba5f115d4b6afbcdc66a1e30c130329af7f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_bc2750_rl60k_20261116/stochastic_by_seed.png",
+    "bytes": 87660,
+    "sha256": "1412b01b53007dc55520df35dd4d097d9a9ec1a1b65310a2557b51dcc2ef5eef",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\stochastic_by_seed.png",
+    "source_sha256": "1412b01b53007dc55520df35dd4d097d9a9ec1a1b65310a2557b51dcc2ef5eef",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_score_relationship_20261116/pairs.csv",
+    "bytes": 56759,
+    "sha256": "d0b72cd802d0a807b22baba04e361d420de69837178f1f545289897b27a4cc02",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_score_relationship_20261116\\pairs.csv",
+    "source_sha256": "d0b72cd802d0a807b22baba04e361d420de69837178f1f545289897b27a4cc02",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_score_relationship_20261116/REPORT.zh-CN.md",
+    "bytes": 3698,
+    "sha256": "1f694ac0c8e8ce7a536e4a9b8143c4a90a3c619956725b0b709b5b19250f5afd",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_score_relationship_20261116\\REPORT.zh-CN.md",
+    "source_sha256": "1f694ac0c8e8ce7a536e4a9b8143c4a90a3c619956725b0b709b5b19250f5afd",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_score_relationship_20261116/results.json",
+    "bytes": 7428,
+    "sha256": "45dc27f2c6ea70bc6cd95cac708ab3e757d5fca7f82609445e3119e802ecda31",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_score_relationship_20261116\\results.json",
+    "source_sha256": "45dc27f2c6ea70bc6cd95cac708ab3e757d5fca7f82609445e3119e802ecda31",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_score_relationship_20261116/return_buckets.csv",
+    "bytes": 3461,
+    "sha256": "eb50f227430536e34671a78b0e16744dadad37f00e569bab7e7283d565568aae",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_score_relationship_20261116\\return_buckets.csv",
+    "source_sha256": "eb50f227430536e34671a78b0e16744dadad37f00e569bab7e7283d565568aae",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_score_relationship_20261116/score_relationship.png",
+    "bytes": 228630,
+    "sha256": "959b2891043891fa702553f7c56faa8bae90603d70f7cdbdf09795e54f85b46b",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_score_relationship_20261116\\score_relationship.png",
+    "source_sha256": "959b2891043891fa702553f7c56faa8bae90603d70f7cdbdf09795e54f85b46b",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_score_relationship_20261116/score_relationship.svg",
+    "bytes": 116979,
+    "sha256": "11f2b83f6011bf0377c918bf33cf1dfdd9ab422bb3f361311a4311be7c7b284d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_score_relationship_20261116\\score_relationship.svg",
+    "source_sha256": "11f2b83f6011bf0377c918bf33cf1dfdd9ab422bb3f361311a4311be7c7b284d",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_pbrl_score_relationship_20261116/segments.csv",
+    "bytes": 128139,
+    "sha256": "56aa3e37f3cb0cf918c40dd9c58aa29f36daa245cfe6e0e480a67db95aa22c84",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_pbrl_score_relationship_20261116\\segments.csv",
+    "source_sha256": "56aa3e37f3cb0cf918c40dd9c58aa29f36daa245cfe6e0e480a67db95aa22c84",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/branch_pairs.csv",
+    "bytes": 14951,
+    "sha256": "85b83a0490f5a080ed87d49a68c50a8094e4652e0ab00606382d4cca08b148b5",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\branch_pairs.csv",
+    "source_sha256": "85b83a0490f5a080ed87d49a68c50a8094e4652e0ab00606382d4cca08b148b5",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/branch_rollouts.csv",
+    "bytes": 80796,
+    "sha256": "0b94465d8872a514b0911f64452c570ff22c505672a14f280dff473dc65ea8f9",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\branch_rollouts.csv",
+    "source_sha256": "0b94465d8872a514b0911f64452c570ff22c505672a14f280dff473dc65ea8f9",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/branch_summary.csv",
+    "bytes": 749,
+    "sha256": "f03496625b99e9b781e18628e042e30c22bf5a1994ee49bb4ffa90f34c66562f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\branch_summary.csv",
+    "source_sha256": "f03496625b99e9b781e18628e042e30c22bf5a1994ee49bb4ffa90f34c66562f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/correlations.csv",
+    "bytes": 31089,
+    "sha256": "0fdd4f49faa2beb671158048a830d3f78ecaa4553ae1aa56b437628dd3e6dfcb",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\correlations.csv",
+    "source_sha256": "0fdd4f49faa2beb671158048a830d3f78ecaa4553ae1aa56b437628dd3e6dfcb",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/coverage_strata.csv",
+    "bytes": 1030,
+    "sha256": "29ac6eb6802d5f9926ce09901a071d8a7a171d380795fb8aafcfad4cfcab2b8c",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\coverage_strata.csv",
+    "source_sha256": "29ac6eb6802d5f9926ce09901a071d8a7a171d380795fb8aafcfad4cfcab2b8c",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/episodes.csv",
+    "bytes": 123491,
+    "sha256": "40e1211893bfcb3c51806b8622c881d5b692b4ceed3b031de775a614310feef2",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\episodes.csv",
+    "source_sha256": "40e1211893bfcb3c51806b8622c881d5b692b4ceed3b031de775a614310feef2",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/manifest.json",
+    "bytes": 9853,
+    "sha256": "7f9ad90880334e5fbf280f8bc584561f8c50637cc82c4914ded0d7bffa9b3ac5",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\manifest.json",
+    "source_sha256": "7f9ad90880334e5fbf280f8bc584561f8c50637cc82c4914ded0d7bffa9b3ac5",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/REPORT.zh-CN.md",
+    "bytes": 8029,
+    "sha256": "036ea5057d95ba59cfcaf3f9297e423adb29ff2b3dbb20e9690f46e432555b2f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\REPORT.zh-CN.md",
+    "source_sha256": "036ea5057d95ba59cfcaf3f9297e423adb29ff2b3dbb20e9690f46e432555b2f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/reward_vs_true.png",
+    "bytes": 215167,
+    "sha256": "f3c591c080518c8dced720d29a6e744228de107a0566b9827272da28cc440c1b",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\reward_vs_true.png",
+    "source_sha256": "f3c591c080518c8dced720d29a6e744228de107a0566b9827272da28cc440c1b",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/same_state_bc_action_scores.csv",
+    "bytes": 320,
+    "sha256": "f00ee448754d47e1914f62eb7f5e05dd928796bcc3e4f54238f133a4b5d7c54f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\same_state_bc_action_scores.csv",
+    "source_sha256": "f00ee448754d47e1914f62eb7f5e05dd928796bcc3e4f54238f133a4b5d7c54f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/snapshots.csv",
+    "bytes": 17302,
+    "sha256": "0f725f58fe1feaaa7c605f70265ffa5004e450beb41eabd601eeca0219b34759",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\snapshots.csv",
+    "source_sha256": "0f725f58fe1feaaa7c605f70265ffa5004e450beb41eabd601eeca0219b34759",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_reward_50k_audit_20261114/validation.json",
+    "bytes": 8116,
+    "sha256": "22d9d41b4d32360ed242c4f83dc82dfa406d4abd00d6c6bfa764406a1a662075",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\validation.json",
+    "source_sha256": "22d9d41b4d32360ed242c4f83dc82dfa406d4abd00d6c6bfa764406a1a662075",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/absorbing/s0/protocol.json",
+    "bytes": 11024,
+    "sha256": "82bce850591720cd6c2865fff7444e9ccb548462f5f6142771134a05b22e13e7",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s0\\protocol.json",
+    "source_sha256": "82bce850591720cd6c2865fff7444e9ccb548462f5f6142771134a05b22e13e7",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/absorbing/s0/summary.json",
+    "bytes": 63972,
+    "sha256": "40ad9dd87493eceaa8fb4e4a04b7bb7e6c91b066c62999f8ee0fce0f180bba21",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s0\\summary.json",
+    "source_sha256": "40ad9dd87493eceaa8fb4e4a04b7bb7e6c91b066c62999f8ee0fce0f180bba21",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/absorbing/s1/protocol.json",
+    "bytes": 11024,
+    "sha256": "2fe5017ccba5d523eb204697174c83c4fd6a7ce066b83f0d1fb513fbd06b6162",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s1\\protocol.json",
+    "source_sha256": "2fe5017ccba5d523eb204697174c83c4fd6a7ce066b83f0d1fb513fbd06b6162",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/absorbing/s1/summary.json",
+    "bytes": 64021,
+    "sha256": "8a822f151facee3a7b04f70c2a6aee665935b25bd517e392f09bd2ee16dd63fd",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s1\\summary.json",
+    "source_sha256": "8a822f151facee3a7b04f70c2a6aee665935b25bd517e392f09bd2ee16dd63fd",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/absorbing/s2/protocol.json",
+    "bytes": 11024,
+    "sha256": "3089afebb5439ecf7aa52f606a27a0f205e6d76d03cb6535b81e9e0713784bc6",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s2\\protocol.json",
+    "source_sha256": "3089afebb5439ecf7aa52f606a27a0f205e6d76d03cb6535b81e9e0713784bc6",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/absorbing/s2/summary.json",
+    "bytes": 63940,
+    "sha256": "f4a46072f13fc7046a121d55175e471ab0fb3b87a5e186dc6ab3a888bcf54a4a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s2\\summary.json",
+    "source_sha256": "f4a46072f13fc7046a121d55175e471ab0fb3b87a5e186dc6ab3a888bcf54a4a",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/confirmation.json",
+    "bytes": 100820,
+    "sha256": "d1fc342d7583e3dfbf6ced527e17a18017fd654f315aee9ea405cfa257f0c619",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\confirmation.json",
+    "source_sha256": "d1fc342d7583e3dfbf6ced527e17a18017fd654f315aee9ea405cfa257f0c619",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/endpoints.csv",
+    "bytes": 1410,
+    "sha256": "09bf77d45aed3e91c264b13d8ffab8d7467cf077c09484875a1965beaa5c7d87",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\endpoints.csv",
+    "source_sha256": "09bf77d45aed3e91c264b13d8ffab8d7467cf077c09484875a1965beaa5c7d87",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/fixed_pairs.csv",
+    "bytes": 1267,
+    "sha256": "3d5c472e660dd9eb2050a69220e1c60f4f3b258db1849c6ef21e179e38d0f211",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\fixed_pairs.csv",
+    "source_sha256": "3d5c472e660dd9eb2050a69220e1c60f4f3b258db1849c6ef21e179e38d0f211",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/learning_curves.csv",
+    "bytes": 4715,
+    "sha256": "f510221ea6f32ab007d3c55ac22f7850a27feafbe85e114620a2bd371291c706",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\learning_curves.csv",
+    "source_sha256": "f510221ea6f32ab007d3c55ac22f7850a27feafbe85e114620a2bd371291c706",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/learning_curves.png",
+    "bytes": 266957,
+    "sha256": "1928eeec7ca966c0462c1c3fe26191d0e948d6a040052e692df141094e705cf8",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\learning_curves.png",
+    "source_sha256": "1928eeec7ca966c0462c1c3fe26191d0e948d6a040052e692df141094e705cf8",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/recovery_pairs.csv",
+    "bytes": 12939,
+    "sha256": "981ec579bd82102762175f802e8df368ced4f4a97c82d51a2eb2fd5a6f66b326",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\recovery_pairs.csv",
+    "source_sha256": "981ec579bd82102762175f802e8df368ced4f4a97c82d51a2eb2fd5a6f66b326",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/recovery_rollouts.csv",
+    "bytes": 38575,
+    "sha256": "ff3b229ef7c7a7875f0d294ab9e20e81b520c544d11b2381352a905d32ff1384",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\recovery_rollouts.csv",
+    "source_sha256": "ff3b229ef7c7a7875f0d294ab9e20e81b520c544d11b2381352a905d32ff1384",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/REPORT.zh-CN.md",
+    "bytes": 5609,
+    "sha256": "071c6a2dff38e2f018ac4d0b6c4fac605645201bfa029839cc91b0939a2aeb69",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\REPORT.zh-CN.md",
+    "source_sha256": "071c6a2dff38e2f018ac4d0b6c4fac605645201bfa029839cc91b0939a2aeb69",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/results.json",
+    "bytes": 9668,
+    "sha256": "45adac5115aff1d9ca9ab0abf6b91dc38ecec80bf6412d652c6995c55ead551a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\results.json",
+    "source_sha256": "45adac5115aff1d9ca9ab0abf6b91dc38ecec80bf6412d652c6995c55ead551a",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/zero/s0/protocol.json",
+    "bytes": 11018,
+    "sha256": "02c25681514cbd6c2adda03d71ed8e70067759c1a37fd9b81a3f2d56ddf7a1b2",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s0\\protocol.json",
+    "source_sha256": "02c25681514cbd6c2adda03d71ed8e70067759c1a37fd9b81a3f2d56ddf7a1b2",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/zero/s0/summary.json",
+    "bytes": 63840,
+    "sha256": "7a465c92a9fd5d97f371bf14d5ad9ec20d253bedcaf44bd80b00498e6875ff3a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s0\\summary.json",
+    "source_sha256": "7a465c92a9fd5d97f371bf14d5ad9ec20d253bedcaf44bd80b00498e6875ff3a",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/zero/s1/protocol.json",
+    "bytes": 11018,
+    "sha256": "002ba756c6ab41dc97642a02b37b82c5ba101ee014ee8f2af7f3d9e3439b811e",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s1\\protocol.json",
+    "source_sha256": "002ba756c6ab41dc97642a02b37b82c5ba101ee014ee8f2af7f3d9e3439b811e",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/zero/s1/summary.json",
+    "bytes": 63861,
+    "sha256": "a9d935ce63ed7181fa19e1e4faa5c439dbdf60bb3e8dbd9ca90a1446bc209e9d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s1\\summary.json",
+    "source_sha256": "a9d935ce63ed7181fa19e1e4faa5c439dbdf60bb3e8dbd9ca90a1446bc209e9d",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/zero/s2/protocol.json",
+    "bytes": 11018,
+    "sha256": "44cd13af9bc5e96c612eb0dd2481aa99b489f6e3ad3c0d207a8e763e8f6222af",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s2\\protocol.json",
+    "source_sha256": "44cd13af9bc5e96c612eb0dd2481aa99b489f6e3ad3c0d207a8e763e8f6222af",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_absorbing_ablation_20261114/zero/s2/summary.json",
+    "bytes": 63905,
+    "sha256": "e2d27f83e10d0a12767229051b9d663b607922476565cf4dc07822585b48b724",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s2\\summary.json",
+    "source_sha256": "e2d27f83e10d0a12767229051b9d663b607922476565cf4dc07822585b48b724",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/constant/constant/s0/protocol.json",
+    "bytes": 11758,
+    "sha256": "526be2063b28a31bfbf8dcf083845a5aa2e0a7e21e2f8de3dc1c25bba63bdc0f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\protocol.json",
+    "source_sha256": "526be2063b28a31bfbf8dcf083845a5aa2e0a7e21e2f8de3dc1c25bba63bdc0f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/constant/constant/s0/summary.json",
+    "bytes": 63099,
+    "sha256": "b65a6660df98470e177eabfd840fa922f3b7548a52963cac10cc894a7593a467",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\summary.json",
+    "source_sha256": "b65a6660df98470e177eabfd840fa922f3b7548a52963cac10cc894a7593a467",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/constant/constant/s1/protocol.json",
+    "bytes": 11758,
+    "sha256": "ec26d441b5333a677f22de9257d5695b8572dda3119b3f0c1513c4ea3aaca75a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\protocol.json",
+    "source_sha256": "ec26d441b5333a677f22de9257d5695b8572dda3119b3f0c1513c4ea3aaca75a",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/constant/constant/s1/summary.json",
+    "bytes": 63214,
+    "sha256": "4840ddf091d799a17fb2f733e036c9ee8fa31166734279b1257a223980cc8e4e",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\summary.json",
+    "source_sha256": "4840ddf091d799a17fb2f733e036c9ee8fa31166734279b1257a223980cc8e4e",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/constant/constant/s2/protocol.json",
+    "bytes": 11758,
+    "sha256": "ffc6877cb13e09e2ddbafef72d549ffe126070d0b17868a48d31731bc19d78f2",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\protocol.json",
+    "source_sha256": "ffc6877cb13e09e2ddbafef72d549ffe126070d0b17868a48d31731bc19d78f2",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/constant/constant/s2/summary.json",
+    "bytes": 63218,
+    "sha256": "5c631f76e3913dfb706cc80174ce6cf995142344d95cff6f36733e24191c821f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\summary.json",
+    "source_sha256": "5c631f76e3913dfb706cc80174ce6cf995142344d95cff6f36733e24191c821f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/constant_confirmation.csv",
+    "bytes": 5352,
+    "sha256": "6415d2a8f3002f6bd48bdfbad4a812ac37d369dcbc2826a2f98b189d31d9afa7",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant_confirmation.csv",
+    "source_sha256": "6415d2a8f3002f6bd48bdfbad4a812ac37d369dcbc2826a2f98b189d31d9afa7",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/constant_curves.png",
+    "bytes": 331200,
+    "sha256": "5e8f08c3d490901f26ddc3d67a0e19083a37ef290c9e31ea8eaedbc7ca27ec03",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant_curves.png",
+    "source_sha256": "5e8f08c3d490901f26ddc3d67a0e19083a37ef290c9e31ea8eaedbc7ca27ec03",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/constant_result.json",
+    "bytes": 268163,
+    "sha256": "f46d9b310c6af08f5df86332600e7a5f6dfacba0dbb6bbcee9d851c2e5107b8a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant_result.json",
+    "source_sha256": "f46d9b310c6af08f5df86332600e7a5f6dfacba0dbb6bbcee9d851c2e5107b8a",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/constant_training.csv",
+    "bytes": 10827,
+    "sha256": "8d08212dabfb679ace0ace12312ef3ecd95a14ea4f034add564fbef47fd84113",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant_training.csv",
+    "source_sha256": "8d08212dabfb679ace0ace12312ef3ecd95a14ea4f034add564fbef47fd84113",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/original/s0/protocol.json",
+    "bytes": 11851,
+    "sha256": "a318559b3fd07ccb46b70bd278ba865da43241587d1445fb4f7a03cfc3012cd3",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\protocol.json",
+    "source_sha256": "a318559b3fd07ccb46b70bd278ba865da43241587d1445fb4f7a03cfc3012cd3",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/original/s0/summary.json",
+    "bytes": 52862,
+    "sha256": "0ca97965a0f43a666471e02b8817ffa4a59c63927f875b077acd909ca6b1ed6b",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\summary.json",
+    "source_sha256": "0ca97965a0f43a666471e02b8817ffa4a59c63927f875b077acd909ca6b1ed6b",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/original/s1/protocol.json",
+    "bytes": 11851,
+    "sha256": "65bd3c967e88d35234ba6ceb5b71cfe3d40071d2656cdbe63c47d68e2527c684",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\protocol.json",
+    "source_sha256": "65bd3c967e88d35234ba6ceb5b71cfe3d40071d2656cdbe63c47d68e2527c684",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/original/s1/summary.json",
+    "bytes": 52664,
+    "sha256": "22d5e9574afa59351a005410925df247e3b4005daba5bdf8d36fb592dbae84f1",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\summary.json",
+    "source_sha256": "22d5e9574afa59351a005410925df247e3b4005daba5bdf8d36fb592dbae84f1",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/original/s2/protocol.json",
+    "bytes": 11851,
+    "sha256": "7c81451839efd8b14e5673fd988220de9fa267254efe0315a8f225fb5f2f8927",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\protocol.json",
+    "source_sha256": "7c81451839efd8b14e5673fd988220de9fa267254efe0315a8f225fb5f2f8927",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/original/s2/summary.json",
+    "bytes": 52683,
+    "sha256": "7407232b3cee6c90498725f1435aebb89b9a64026db99a7b3187f91055b65470",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\summary.json",
+    "source_sha256": "7407232b3cee6c90498725f1435aebb89b9a64026db99a7b3187f91055b65470",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/tangent/s0/protocol.json",
+    "bytes": 11850,
+    "sha256": "bde2c513277ed4fd01ce04920c3b196f66d6229e1b17cd2ae4485ea181766b2c",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\protocol.json",
+    "source_sha256": "bde2c513277ed4fd01ce04920c3b196f66d6229e1b17cd2ae4485ea181766b2c",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/tangent/s0/summary.json",
+    "bytes": 52761,
+    "sha256": "8f7feec855c1ea8e86c51c3c7dd8d5ea7261f1ed576ab7eb1251b786b7cd419e",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\summary.json",
+    "source_sha256": "8f7feec855c1ea8e86c51c3c7dd8d5ea7261f1ed576ab7eb1251b786b7cd419e",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/tangent/s1/protocol.json",
+    "bytes": 11850,
+    "sha256": "5c9734f360cdb12ff0900a725681f209bc84adda171297e956e3803304bf0f2a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\protocol.json",
+    "source_sha256": "5c9734f360cdb12ff0900a725681f209bc84adda171297e956e3803304bf0f2a",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/tangent/s1/summary.json",
+    "bytes": 52692,
+    "sha256": "d5c5764a7dcc181e5c632d2413830a6008b7437dd6c8249401e6651dd3b038a3",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\summary.json",
+    "source_sha256": "d5c5764a7dcc181e5c632d2413830a6008b7437dd6c8249401e6651dd3b038a3",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/tangent/s2/protocol.json",
+    "bytes": 11850,
+    "sha256": "e5f9154e8fdee7430ca7e90fbf838b95cd3c5ade2ed3f84b4deb299af9896332",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\protocol.json",
+    "source_sha256": "e5f9154e8fdee7430ca7e90fbf838b95cd3c5ade2ed3f84b4deb299af9896332",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine/tangent/s2/summary.json",
+    "bytes": 52701,
+    "sha256": "018ad761c08f66a570ef8a34e6deff02c9d89a1547ca694459adb81e38ef0ff9",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\summary.json",
+    "source_sha256": "018ad761c08f66a570ef8a34e6deff02c9d89a1547ca694459adb81e38ef0ff9",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine_coverage.csv",
+    "bytes": 15614,
+    "sha256": "5c44189654fd6b41891af176664d1d969dcff5272072d0913e924dbe64acb23d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine_coverage.csv",
+    "source_sha256": "5c44189654fd6b41891af176664d1d969dcff5272072d0913e924dbe64acb23d",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine_curves.png",
+    "bytes": 267432,
+    "sha256": "e1d59ebc9e8ec73a7cdbc71fafc30252633dd07682d923e7a8037171e9e948b5",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine_curves.png",
+    "source_sha256": "e1d59ebc9e8ec73a7cdbc71fafc30252633dd07682d923e7a8037171e9e948b5",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine_endpoints.csv",
+    "bytes": 1175,
+    "sha256": "e2496f70e7e63312e1b0096fe9cf6ac04a5c7ab54cdcd4e658ef6707ed6008d1",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine_endpoints.csv",
+    "source_sha256": "e2496f70e7e63312e1b0096fe9cf6ac04a5c7ab54cdcd4e658ef6707ed6008d1",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine_replay_coverage.csv",
+    "bytes": 1369,
+    "sha256": "f5a3180166485279004243c007d8e4dc6857d146fc6d3e0717934b540519eb39",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine_replay_coverage.csv",
+    "source_sha256": "f5a3180166485279004243c007d8e4dc6857d146fc6d3e0717934b540519eb39",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine_result.json",
+    "bytes": 51748,
+    "sha256": "5da47c7958ab4ff4982ee5823c6b824c241a4a14e4487b192046da6c8cdf9056",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine_result.json",
+    "source_sha256": "5da47c7958ab4ff4982ee5823c6b824c241a4a14e4487b192046da6c8cdf9056",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/refine_training.csv",
+    "bytes": 9387,
+    "sha256": "4b34d8b2c61d0e650b04d62d1f24c3ff6215f226da3565483cba6a6d2ba0a451",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine_training.csv",
+    "source_sha256": "4b34d8b2c61d0e650b04d62d1f24c3ff6215f226da3565483cba6a6d2ba0a451",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/REPORT.zh-CN.md",
+    "bytes": 8049,
+    "sha256": "db13eff4430bb2f237e3190b17e5ab66aea469d3eddb11f06127322f3d6ac205",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\REPORT.zh-CN.md",
+    "source_sha256": "db13eff4430bb2f237e3190b17e5ab66aea469d3eddb11f06127322f3d6ac205",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/critic_first/s0/protocol.json",
+    "bytes": 11856,
+    "sha256": "1a9cebaac9ba3ecbdd7a8b81afd270bdd9e3768d0458e0a771fd3cec2f20f7b7",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\protocol.json",
+    "source_sha256": "1a9cebaac9ba3ecbdd7a8b81afd270bdd9e3768d0458e0a771fd3cec2f20f7b7",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/critic_first/s0/summary.json",
+    "bytes": 92696,
+    "sha256": "af70d0a2e21fa39f8a5f589c016fd9311d795690b183eb37d3ca831766583207",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\summary.json",
+    "source_sha256": "af70d0a2e21fa39f8a5f589c016fd9311d795690b183eb37d3ca831766583207",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/critic_first/s1/protocol.json",
+    "bytes": 11856,
+    "sha256": "76030080c5a190583cb7ce68a10bd29cfdacbb57b5dcba51c73669988c0b8a95",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\protocol.json",
+    "source_sha256": "76030080c5a190583cb7ce68a10bd29cfdacbb57b5dcba51c73669988c0b8a95",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/critic_first/s1/summary.json",
+    "bytes": 92693,
+    "sha256": "df7cadb20f5c6b73db5f221125afa4ac1793ef9db8d4bca25d80827dc258700b",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\summary.json",
+    "source_sha256": "df7cadb20f5c6b73db5f221125afa4ac1793ef9db8d4bca25d80827dc258700b",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/critic_first/s2/protocol.json",
+    "bytes": 11856,
+    "sha256": "a74709a01270b0bb26fd42f8f1f1a7a845501901bf8b6bc78690bce7091e77fb",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\protocol.json",
+    "source_sha256": "a74709a01270b0bb26fd42f8f1f1a7a845501901bf8b6bc78690bce7091e77fb",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/critic_first/s2/summary.json",
+    "bytes": 92842,
+    "sha256": "f2cfabf0b97045f4309d70997c007be9937f2e0cc58926a81405b208aa0f8579",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\summary.json",
+    "source_sha256": "f2cfabf0b97045f4309d70997c007be9937f2e0cc58926a81405b208aa0f8579",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/immediate/s0/protocol.json",
+    "bytes": 11850,
+    "sha256": "8bff7f7d4963a4f7f312caed81961669b5de4e450ae3d806219be472c4d1785d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\protocol.json",
+    "source_sha256": "8bff7f7d4963a4f7f312caed81961669b5de4e450ae3d806219be472c4d1785d",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/immediate/s0/summary.json",
+    "bytes": 92871,
+    "sha256": "c5861958f8996d003948f39ec33361f5cbcd6670fd5989de0e9d6fcb09268cbd",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\summary.json",
+    "source_sha256": "c5861958f8996d003948f39ec33361f5cbcd6670fd5989de0e9d6fcb09268cbd",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/immediate/s1/protocol.json",
+    "bytes": 11850,
+    "sha256": "ef0e87faf870ea923291403240235cd3fa3c8fe85b598edf0b9a1af49c0e9a64",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\protocol.json",
+    "source_sha256": "ef0e87faf870ea923291403240235cd3fa3c8fe85b598edf0b9a1af49c0e9a64",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/immediate/s1/summary.json",
+    "bytes": 92724,
+    "sha256": "5ef46fd026fa3ea4ed2513ebdf2861632da179a5f8bf12b0322b88f244cabe0f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\summary.json",
+    "source_sha256": "5ef46fd026fa3ea4ed2513ebdf2861632da179a5f8bf12b0322b88f244cabe0f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/immediate/s2/protocol.json",
+    "bytes": 11850,
+    "sha256": "13760cb80a7b29776ab46285eba629d1c8f6f3953bbb8a730605e5e36d69c5c8",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\protocol.json",
+    "source_sha256": "13760cb80a7b29776ab46285eba629d1c8f6f3953bbb8a730605e5e36d69c5c8",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup/immediate/s2/summary.json",
+    "bytes": 92880,
+    "sha256": "8941c64d63055778b395e8b2c5a074662a1b7427bd66b2d0c77953b9c2f0943e",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\summary.json",
+    "source_sha256": "8941c64d63055778b395e8b2c5a074662a1b7427bd66b2d0c77953b9c2f0943e",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup_actor_aligned.csv",
+    "bytes": 8528,
+    "sha256": "bb241bb481bf8a6dfe420fcffeaf09203fe62af79ac103ea422283243af9afd1",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup_actor_aligned.csv",
+    "source_sha256": "bb241bb481bf8a6dfe420fcffeaf09203fe62af79ac103ea422283243af9afd1",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup_curves.png",
+    "bytes": 248641,
+    "sha256": "ce28164183997cea52515f9eafb2ff632034244a8a8174ef90681bef56ac6e80",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup_curves.png",
+    "source_sha256": "ce28164183997cea52515f9eafb2ff632034244a8a8174ef90681bef56ac6e80",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup_endpoints.csv",
+    "bytes": 1181,
+    "sha256": "34db4593d4dbc4d453843ef0d00a07e81d87cd1f15fee4eda8e28056eaadb780",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup_endpoints.csv",
+    "source_sha256": "34db4593d4dbc4d453843ef0d00a07e81d87cd1f15fee4eda8e28056eaadb780",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup_result.json",
+    "bytes": 349049,
+    "sha256": "8632a9717e4965fabf02c26d50c8d6c53a2c78cf15032a98b51a378cb4b246dc",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup_result.json",
+    "source_sha256": "8632a9717e4965fabf02c26d50c8d6c53a2c78cf15032a98b51a378cb4b246dc",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_single_demo_controls_20261114/warmup_training.csv",
+    "bytes": 16859,
+    "sha256": "c7998f7302e0ebb452aac44a7313920feb635d2d3a6d4185f63d8e8e92b02b05",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup_training.csv",
+    "source_sha256": "c7998f7302e0ebb452aac44a7313920feb635d2d3a6d4185f63d8e8e92b02b05",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_startup_diagnosis_20261115/anchor_pairs.csv",
+    "bytes": 28587,
+    "sha256": "73b314430735a1e067b01e6677ad101c66d6fac5e263dcd6e55c29af5abf8cf7",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\anchor_pairs.csv",
+    "source_sha256": "73b314430735a1e067b01e6677ad101c66d6fac5e263dcd6e55c29af5abf8cf7",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_startup_diagnosis_20261115/bc400/checkpoints.json",
+    "bytes": 1860,
+    "sha256": "117b8a0cfaf2ff799d5cf816ab76d10972e33222d5681117a5f15c38e9950316",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\bc400\\checkpoints.json",
+    "source_sha256": "117b8a0cfaf2ff799d5cf816ab76d10972e33222d5681117a5f15c38e9950316",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_startup_diagnosis_20261115/bc4000/checkpoints.json",
+    "bytes": 1855,
+    "sha256": "42ea906a760a43abfd2f525e12213ec173accc404ac98c535ea7c6f85c1274fc",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\bc4000\\checkpoints.json",
+    "source_sha256": "42ea906a760a43abfd2f525e12213ec173accc404ac98c535ea7c6f85c1274fc",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_startup_diagnosis_20261115/branches.csv",
+    "bytes": 471968,
+    "sha256": "b437217d14d771fa631aba92140c56cb5735825661e31601f35b48461e7b4e25",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\branches.csv",
+    "source_sha256": "b437217d14d771fa631aba92140c56cb5735825661e31601f35b48461e7b4e25",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_startup_diagnosis_20261115/manifest.json",
+    "bytes": 1009,
+    "sha256": "14f2161792f71106f5121d2aa6cf63f691cf6b8035af9be7d77e3bb4e0d642cc",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\manifest.json",
+    "source_sha256": "14f2161792f71106f5121d2aa6cf63f691cf6b8035af9be7d77e3bb4e0d642cc",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_startup_diagnosis_20261115/REPORT.zh-CN.md",
+    "bytes": 4707,
+    "sha256": "442cd9cdc8824a8505ad205dfadf256fd3a79c306072ddebb04d90bc0a9c29fb",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\REPORT.zh-CN.md",
+    "source_sha256": "442cd9cdc8824a8505ad205dfadf256fd3a79c306072ddebb04d90bc0a9c29fb",
+    "compression": null
+  },
+  {
+    "path": "artifacts/csil_startup_diagnosis_20261115/results.json",
+    "bytes": 73573,
+    "sha256": "998058213486d4a827f3204814b0a6ac563507a29c38f5676ee86ba4b7d76060",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\results.json",
+    "source_sha256": "998058213486d4a827f3204814b0a6ac563507a29c38f5676ee86ba4b7d76060",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_actor_repeat.png",
+    "bytes": 83103,
+    "sha256": "428eb6773ae775b791c648fc753eb95fc699467afa975ce12fbe01a1767b1027",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_actor_repeat.png",
+    "source_sha256": "428eb6773ae775b791c648fc753eb95fc699467afa975ce12fbe01a1767b1027",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_actor_repeat.svg",
+    "bytes": 31102,
+    "sha256": "e97c70a6acb8e87a0e9fb7ae171701ed5b17aed8142405cab5901f11e0cf7a8a",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_actor_repeat.svg",
+    "source_sha256": "e97c70a6acb8e87a0e9fb7ae171701ed5b17aed8142405cab5901f11e0cf7a8a",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_actor_second_confirmation.json",
+    "bytes": 93615,
+    "sha256": "cfa3c2d9b056b456bd229dc9fd05603936a79431093fca35eef9728d8bbb65e8",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_actor_second_confirmation.json",
+    "source_sha256": "cfa3c2d9b056b456bd229dc9fd05603936a79431093fca35eef9728d8bbb65e8",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_budget_confirmation.json",
+    "bytes": 133941,
+    "sha256": "be5bc1e297e4b29f6ca37cf228cf0a2eb2152ae5dc5062c93a7deaa38a38ea54",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_budget_confirmation.json",
+    "source_sha256": "be5bc1e297e4b29f6ca37cf228cf0a2eb2152ae5dc5062c93a7deaa38a38ea54",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_budget_l2.png",
+    "bytes": 333951,
+    "sha256": "0376721ea9aaf057b751aca63c73e9ea83ec65b268c47391b10e75c29c38e303",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_budget_l2.png",
+    "source_sha256": "0376721ea9aaf057b751aca63c73e9ea83ec65b268c47391b10e75c29c38e303",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_budget_l2.svg",
+    "bytes": 112388,
+    "sha256": "4a1907f9fbb296b1f37b36076550e3438afb7b8d2a8a6c4e850006c5fd3a8041",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_budget_l2.svg",
+    "source_sha256": "4a1907f9fbb296b1f37b36076550e3438afb7b8d2a8a6c4e850006c5fd3a8041",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_confirmation.csv",
+    "bytes": 3256,
+    "sha256": "d6b7cb7ba1eab1898d64470c08b47261360a8f91e3e0d801f19ad3adbb9b27b1",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_confirmation.csv",
+    "source_sha256": "d6b7cb7ba1eab1898d64470c08b47261360a8f91e3e0d801f19ad3adbb9b27b1",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_confirmation.json",
+    "bytes": 164906,
+    "sha256": "a231d017b165b1bbfb4d922e4602f35a905318d47f790532fb2ecef05ce90a10",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_confirmation.json",
+    "source_sha256": "a231d017b165b1bbfb4d922e4602f35a905318d47f790532fb2ecef05ce90a10",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_same_state_action_branches.json",
+    "bytes": 7750,
+    "sha256": "a927ad7aeb20c99d20366d4d80080835c2e096c05539c34804ba4c36e0f14681",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_same_state_action_branches.json",
+    "source_sha256": "a927ad7aeb20c99d20366d4d80080835c2e096c05539c34804ba4c36e0f14681",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_sweep.csv",
+    "bytes": 14762,
+    "sha256": "91ba63b7970de2f421cb1dbc3eb04acc6cecb149b3cb1964cbbde7284a26cf0a",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_sweep.csv",
+    "source_sha256": "91ba63b7970de2f421cb1dbc3eb04acc6cecb149b3cb1964cbbde7284a26cf0a",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_variance.csv",
+    "bytes": 7197,
+    "sha256": "02f9f7c40682b2d4802369301daff11876de31b27d165aa8cd089e7a17dae4b3",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_variance.csv",
+    "source_sha256": "02f9f7c40682b2d4802369301daff11876de31b27d165aa8cd089e7a17dae4b3",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_variance_tradeoff.png",
+    "bytes": 92865,
+    "sha256": "f6f0ba8f7363e04461d54d2b72375e754e12b978ac054808f06f36285918316a",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_variance_tradeoff.png",
+    "source_sha256": "f6f0ba8f7363e04461d54d2b72375e754e12b978ac054808f06f36285918316a",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/bc_variance_tradeoff.svg",
+    "bytes": 31204,
+    "sha256": "e5dcb98e30eed58280f45b65b5d89a4decf4e435ef4a43dc508f770d604a5de7",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_variance_tradeoff.svg",
+    "source_sha256": "e5dcb98e30eed58280f45b65b5d89a4decf4e435ef4a43dc508f770d604a5de7",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/early_bc_confirmation.json",
+    "bytes": 22007,
+    "sha256": "39121abf3584151009e7f188ff4f0e6af68e0e7b7315cf85e4c511248a629db1",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_bc_confirmation.json",
+    "source_sha256": "39121abf3584151009e7f188ff4f0e6af68e0e7b7315cf85e4c511248a629db1",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/early_rl_confirmation.json",
+    "bytes": 18423,
+    "sha256": "b2f0a96be27c9b8f84ac206e67f323a3ba34faf4f7b34a57cebc4fffe51a306f",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_rl_confirmation.json",
+    "source_sha256": "b2f0a96be27c9b8f84ac206e67f323a3ba34faf4f7b34a57cebc4fffe51a306f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/l2_gradient_probe.json",
+    "bytes": 5055,
+    "sha256": "c3e1cba7f759a35be7d0c48aca771192db3f4a6f4af5e53acad982988298ec32",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\l2_gradient_probe.json",
+    "source_sha256": "c3e1cba7f759a35be7d0c48aca771192db3f4a6f4af5e53acad982988298ec32",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/plan.json",
+    "bytes": 4500,
+    "sha256": "290feeb8934366f8f524f2ce66f1133ad41f51e9e5770dc032884470f051c8b7",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\plan.json",
+    "source_sha256": "290feeb8934366f8f524f2ce66f1133ad41f51e9e5770dc032884470f051c8b7",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/REPORT.zh-CN.md",
+    "bytes": 7373,
+    "sha256": "4e79ca2909415245a2a7dee95c856f25e193f874ceb9f0b3df63d02834030492",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\REPORT.zh-CN.md",
+    "source_sha256": "4e79ca2909415245a2a7dee95c856f25e193f874ceb9f0b3df63d02834030492",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/rl_confirmation.json",
+    "bytes": 36864,
+    "sha256": "20d7e74db3c664a820d888071952ed6226cb0233dd8abee33b3494d117ba9323",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl_confirmation.json",
+    "source_sha256": "20d7e74db3c664a820d888071952ed6226cb0233dd8abee33b3494d117ba9323",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/rl_endpoints.csv",
+    "bytes": 1444,
+    "sha256": "e6a5f18df36bd680af15b93c2546e199bcf30a6366888e78b058948d67c06de6",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl_endpoints.csv",
+    "source_sha256": "e6a5f18df36bd680af15b93c2546e199bcf30a6366888e78b058948d67c06de6",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/rl_learning_curves.csv",
+    "bytes": 4092,
+    "sha256": "874bc31865b9dfd5f7ccab0bcac29729ab469be584aeeb6831cd7e1c7354adbe",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl_learning_curves.csv",
+    "source_sha256": "874bc31865b9dfd5f7ccab0bcac29729ab469be584aeeb6831cd7e1c7354adbe",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/rl_reward_ablation.png",
+    "bytes": 206945,
+    "sha256": "7e447cfd0257aec4fe2f4116480c1484ba2475bc964c4154d9c87bbf9064e76f",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl_reward_ablation.png",
+    "source_sha256": "7e447cfd0257aec4fe2f4116480c1484ba2475bc964c4154d9c87bbf9064e76f",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/rl_reward_ablation.svg",
+    "bytes": 49759,
+    "sha256": "3f948239deedb950f24044bd9ae3888975747a82376a3e8835a1aae42033aafd",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl_reward_ablation.svg",
+    "source_sha256": "3f948239deedb950f24044bd9ae3888975747a82376a3e8835a1aae42033aafd",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/selection.json",
+    "bytes": 525936,
+    "sha256": "9bc7d9a52af16d01a9456ee9435e35738287d0bac0c90d9cdef1dcf4f708a27e",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\selection.json",
+    "source_sha256": "9bc7d9a52af16d01a9456ee9435e35738287d0bac0c90d9cdef1dcf4f708a27e",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_bc_ablation_20261114/verification.json",
+    "bytes": 9912,
+    "sha256": "dea73cdd2baa42a5e4cca174a24f4dcf21e2de038990f2b9a929f4711a85331d",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\verification.json",
+    "source_sha256": "dea73cdd2baa42a5e4cca174a24f4dcf21e2de038990f2b9a929f4711a85331d",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/confirmation.json",
+    "bytes": 273338,
+    "sha256": "8290362a3d70c2b4d3d4d5762cc4f7e22f4c9d68d6e3cf621551d38ce7a49c35",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\confirmation.json",
+    "source_sha256": "8290362a3d70c2b4d3d4d5762cc4f7e22f4c9d68d6e3cf621551d38ce7a49c35",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/endpoints_by_seed.csv",
+    "bytes": 5333,
+    "sha256": "d7c7a53f9bbca375e7bdb0d9fde70a0f8f181b6586d433585ea9f76ca67dc8c4",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\endpoints_by_seed.csv",
+    "source_sha256": "d7c7a53f9bbca375e7bdb0d9fde70a0f8f181b6586d433585ea9f76ca67dc8c4",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/learning_curves.csv",
+    "bytes": 8554,
+    "sha256": "2dc2b4187e356aa3e73973dbf4844015f64fbbcb710ef06a33b274ca5c1891a2",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\learning_curves.csv",
+    "source_sha256": "2dc2b4187e356aa3e73973dbf4844015f64fbbcb710ef06a33b274ca5c1891a2",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/learning_curves_by_seed.csv",
+    "bytes": 10571,
+    "sha256": "6dd5628bf1f26b96e77b7e63d0eb8b7292b9fb53499d0f5b41449ce6e8252052",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\learning_curves_by_seed.csv",
+    "source_sha256": "6dd5628bf1f26b96e77b7e63d0eb8b7292b9fb53499d0f5b41449ce6e8252052",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/plan.json",
+    "bytes": 18818,
+    "sha256": "ec5912a7719b7304dd6fa6dd646cdd9f54d49bfcbaa35028b43d6a0422b42103",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\plan.json",
+    "source_sha256": "ec5912a7719b7304dd6fa6dd646cdd9f54d49bfcbaa35028b43d6a0422b42103",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/REPORT.zh-CN.md",
+    "bytes": 3190,
+    "sha256": "8e373d068108437d9ac312fe365e46850351360f4754fe51cf66d7fd000e9f6a",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\REPORT.zh-CN.md",
+    "source_sha256": "8e373d068108437d9ac312fe365e46850351360f4754fe51cf66d7fd000e9f6a",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/rl_50k_by_seed.png",
+    "bytes": 275679,
+    "sha256": "6cb0359d2d823204c72a3bdb9d5f3758669b7915b6278afcc13275f5be27d650",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\rl_50k_by_seed.png",
+    "source_sha256": "6cb0359d2d823204c72a3bdb9d5f3758669b7915b6278afcc13275f5be27d650",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/rl_50k_by_seed.svg",
+    "bytes": 79917,
+    "sha256": "1733de3500295c585c4619c78e129942629f9959d9b98a24f42e71982ec3fac2",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\rl_50k_by_seed.svg",
+    "source_sha256": "1733de3500295c585c4619c78e129942629f9959d9b98a24f42e71982ec3fac2",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/rl_50k_learning_curves.png",
+    "bytes": 344949,
+    "sha256": "f9aad78d4c765074889567161bd4ab4c13aa17c68a7a1db7de4b507eed8ab0ac",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\rl_50k_learning_curves.png",
+    "source_sha256": "f9aad78d4c765074889567161bd4ab4c13aa17c68a7a1db7de4b507eed8ab0ac",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/rl_50k_learning_curves.svg",
+    "bytes": 92356,
+    "sha256": "79ccac56bbc60a2a89c492ea03789c2c58b9c4f3fd03962b49799d06ed74bb3e",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\rl_50k_learning_curves.svg",
+    "source_sha256": "79ccac56bbc60a2a89c492ea03789c2c58b9c4f3fd03962b49799d06ed74bb3e",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/SUMMARY.zh-CN.md",
+    "bytes": 3751,
+    "sha256": "6b8b74b25869591f070712802ecaf800484d962c424d17048bb9bbdf6dfcc595",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\SUMMARY.zh-CN.md",
+    "source_sha256": "6b8b74b25869591f070712802ecaf800484d962c424d17048bb9bbdf6dfcc595",
+    "compression": null
+  },
+  {
+    "path": "artifacts/single_demo_rl_50k_20261114/verification.json",
+    "bytes": 3578,
+    "sha256": "cf22f86e33f015610753843466aa4d35239273cfe59f12b8f869e495822034ac",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\verification.json",
+    "source_sha256": "cf22f86e33f015610753843466aa4d35239273cfe59f12b8f869e495822034ac",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/checkpoints/bc2750.pt",
+    "bytes": 1228808,
+    "sha256": "4240f224f6bed8d3dbe34435509d1a56338c091b08fc1455d0994bca6f59b786",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\checkpoints\\bc_u2750.pt",
+    "source_sha256": "4240f224f6bed8d3dbe34435509d1a56338c091b08fc1455d0994bca6f59b786",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/checkpoints/bc4000.pt",
+    "bytes": 1229064,
+    "sha256": "5e3b436f662f751a840cd5235ded7c184bf3eb9c5d0d9b70819c8d6a0e35ce00",
+    "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s0\\bc_u4000.pt",
+    "source_sha256": "5e3b436f662f751a840cd5235ded7c184bf3eb9c5d0d9b70819c8d6a0e35ce00",
+    "compression": null
+  },
+  {
+    "path": "experiments/csil_single_demo/data/episode_987.npz",
+    "bytes": 187835,
+    "sha256": "984cb054cb78cb986e23122a745ca0b91dd2779978f449366422676de3635ffd",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\experts\\Hopper-v5.npz",
+    "source_sha256": "984cb054cb78cb986e23122a745ca0b91dd2779978f449366422676de3635ffd",
+    "compression": null
+  },
+  {
+    "path": "datasets/preference_transformer/hopper-medium-replay-v2/DOWNLOAD_RECEIPT_20260930.json",
+    "bytes": 1060,
+    "sha256": "b13aa3bf77fb366e17f62f0b2e3837c2f905bd22a7d54df31b292b19d6bbfb25",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-replay-v2\\DOWNLOAD_RECEIPT_20260930.json",
+    "source_sha256": "b13aa3bf77fb366e17f62f0b2e3837c2f905bd22a7d54df31b292b19d6bbfb25",
+    "compression": null
+  },
+  {
+    "path": "datasets/preference_transformer/hopper-medium-replay-v2/reward_eval_download_receipt.json",
+    "bytes": 1505,
+    "sha256": "ee4a8c78cdb67a5259e1cfa13ffc5d4b49c18c7629d9f6eade2c797681e9a15a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-replay-v2\\reward_eval_download_receipt.json",
+    "source_sha256": "ee4a8c78cdb67a5259e1cfa13ffc5d4b49c18c7629d9f6eade2c797681e9a15a",
+    "compression": null
+  },
+  {
+    "path": "datasets/preference_transformer/hopper-medium-replay-v2/DOWNLOAD_RECEIPT_20260930.json",
+    "bytes": 1060,
+    "sha256": "b13aa3bf77fb366e17f62f0b2e3837c2f905bd22a7d54df31b292b19d6bbfb25",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-replay-v2\\DOWNLOAD_RECEIPT_20260930.json",
+    "source_sha256": "b13aa3bf77fb366e17f62f0b2e3837c2f905bd22a7d54df31b292b19d6bbfb25",
+    "compression": null
+  },
+  {
+    "path": "datasets/preference_transformer/hopper-medium-replay-v2/reward_eval_download_receipt.json",
+    "bytes": 1505,
+    "sha256": "ee4a8c78cdb67a5259e1cfa13ffc5d4b49c18c7629d9f6eade2c797681e9a15a",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-replay-v2\\reward_eval_download_receipt.json",
+    "source_sha256": "ee4a8c78cdb67a5259e1cfa13ffc5d4b49c18c7629d9f6eade2c797681e9a15a",
+    "compression": null
+  },
+  {
+    "path": "datasets/d4rl/hopper-medium-replay-v2.receipt.json",
+    "bytes": 621,
+    "sha256": "e4bb85f839a6096d7c6490697d474e1d08a24d9d3873e4e1be7c909394a93a33",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\d4rl\\hopper-medium-replay-v2.receipt.json",
+    "source_sha256": "e4bb85f839a6096d7c6490697d474e1d08a24d9d3873e4e1be7c909394a93a33",
+    "compression": null
+  },
+  {
+    "path": "datasets/preference_transformer/hopper-medium-expert-v2/DOWNLOAD_RECEIPT.json",
+    "bytes": 2026,
+    "sha256": "700f5a27c4aa7a500dc55093d0a9bb99ba00a8c75e3c7a3201b9e78e28cd138f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-expert-v2\\DOWNLOAD_RECEIPT.json",
+    "source_sha256": "700f5a27c4aa7a500dc55093d0a9bb99ba00a8c75e3c7a3201b9e78e28cd138f",
+    "compression": null
+  },
+  {
+    "path": "datasets/preference_transformer/hopper-medium-expert-v2/DOWNLOAD_RECEIPT.json",
+    "bytes": 2026,
+    "sha256": "700f5a27c4aa7a500dc55093d0a9bb99ba00a8c75e3c7a3201b9e78e28cd138f",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\preference_transformer\\hopper-medium-expert-v2\\DOWNLOAD_RECEIPT.json",
+    "source_sha256": "700f5a27c4aa7a500dc55093d0a9bb99ba00a8c75e3c7a3201b9e78e28cd138f",
+    "compression": null
+  },
+  {
+    "path": "datasets/d4rl/hopper-medium-expert-v2.receipt.json",
+    "bytes": 254,
+    "sha256": "607b35a1ecf2b0325c7e1adfbff8ee69b67935861b2f6747d0a732465b5eba5d",
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\d4rl\\hopper-medium-expert-v2.receipt.json",
+    "source_sha256": "607b35a1ecf2b0325c7e1adfbff8ee69b67935861b2f6747d0a732465b5eba5d",
+    "compression": null
+  }
+]

@@ -1,0 +1,2 @@
+# Optional data download/conversion dependencies; training does not import Minari.
+minari[hdf5,hf,gcs]==0.5.3

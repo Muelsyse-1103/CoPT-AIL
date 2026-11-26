@@ -27,11 +27,11 @@ class AIL(object):
         self.actor_update_frequency = agent_cfg.actor_update_frequency
         self.critic_target_update_frequency = agent_cfg.critic_target_update_frequency
 
-        self.discriminator = hydra.utils.instantiate(agent_cfg.disc_cfg, args=args).to(self.device)
+        self.discriminator = hydra.utils.instantiate(agent_cfg.disc_cfg, args=args, _recursive_=False).to(self.device)
         #self.discriminator = ShapedDiscriminator(obs_dim, action_dim, 50, 1024).to(self.device)
 
-        self.critic = hydra.utils.instantiate(agent_cfg.critic_cfg, args=args).to(self.device)
-        self.critic_target = hydra.utils.instantiate(agent_cfg.critic_cfg, args=args).to(self.device)
+        self.critic = hydra.utils.instantiate(agent_cfg.critic_cfg, args=args, _recursive_=False).to(self.device)
+        self.critic_target = hydra.utils.instantiate(agent_cfg.critic_cfg, args=args, _recursive_=False).to(self.device)
         self.critic_target.load_state_dict(self.critic.state_dict())
 
         #self.actor = hydra.utils.instantiate(agent_cfg.actor_cfg).to(self.device)
@@ -39,7 +39,7 @@ class AIL(object):
 
         self.log_alpha = torch.tensor(np.log(agent_cfg.init_temp)).to(self.device)
         self.log_alpha.requires_grad = True
-        # Target Entropy = −dim(A) (e.g. , -6 for HalfCheetah-v2) as given in the paper
+        # Target Entropy = 鈭抎im(A) (e.g. , -6 for HalfCheetah-v2) as given in the paper
         self.target_entropy = -action_dim
 
         # optimizers

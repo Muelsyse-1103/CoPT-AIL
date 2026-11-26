@@ -1,0 +1,44 @@
+{
+  "source_manifest": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\manifest.json",
+  "statistics": {
+    "bc4000": {
+      "episode_987": {
+        "states": 1000,
+        "minimum": 0.06602921336889267,
+        "median": 0.426212877035141,
+        "p01": 0.1020238921046257,
+        "fraction_below_point01": 0.0
+      },
+      "online_own_reward": {
+        "states": 55484,
+        "minimum": 0.07102368772029877,
+        "median": 0.6248166561126709,
+        "p01": 0.2018161118030548,
+        "fraction_below_point01": 0.0
+      },
+      "seed1_40000": {
+        "states": 10577,
+        "minimum": 0.09031091630458832,
+        "median": 0.6991475820541382,
+        "p01": 0.32601478695869446,
+        "fraction_below_point01": 0.0
+      }
+    },
+    "bc400": {
+      "episode_987": {
+        "states": 1000,
+        "minimum": 0.34110087156295776,
+        "median": 0.8582860231399536,
+        "p01": 0.38829830288887024,
+        "fraction_below_point01": 0.0
+      },
+      "online_own_reward": {
+        "states": 41527,
+        "minimum": 0.3097050189971924,
+        "median": 0.8551179766654968,
+        "p01": 0.4073074758052826,
+        "fraction_below_point01": 0.0
+      }
+    }
+  }
+}

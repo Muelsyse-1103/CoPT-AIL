@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\jobs\\bc4000\\s0\\protocol.json",
+      "sha256": "166cbd5ea1b45ffa03339629ef9fde9031050bc6903aa5a48376aeb146c5c3d0"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_rl_50k_20261114\\jobs\\bc400\\s0\\protocol.json",
+      "sha256": "f820bdc6ef2ebeb795a112748d864f92251bf6c4ed3dac879c37dbca5ce81225"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_startup_diagnosis.py",
+      "sha256": "bbbd5073ab2c2417708723f3737fae25184f18c25bd2d6523cf076b6d4adbcad"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\run_single_demo_bc_ablation.py",
+      "sha256": "99e834fc78e96e9ab76a51e05a5d65f48cd55345fe382cd37304e2b5fbb2d526"
+    }
+  ],
+  "smoke": false
+}

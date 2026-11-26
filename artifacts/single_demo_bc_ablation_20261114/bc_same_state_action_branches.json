@@ -1,0 +1,188 @@
+{
+  "kind": "Existing common same-state 50-step branches, used after model selection",
+  "inputs": [
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_csil_20261113\\audit\\local_branches.npz",
+      "sha256": "b70729d6c58f6485903b3bd21a5ad3a981053e0e876070ebb28d46670aded175"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_csil_20261113\\audit\\local_branches.json",
+      "sha256": "a35741f200ba0b05aa584575ec6fb3db93525b67569f402f9965bed4ed36af54"
+    }
+  ],
+  "source": {
+    "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\audit_bc_repair.py",
+    "sha256": "e6ee94c32787a1d86de7ae445b6af380bdc2ac5416386926dc4711e3446cd3d6"
+  },
+  "rows": [
+    {
+      "candidate": "anchor",
+      "seed": 0,
+      "factor": 1.0,
+      "checkpoint": {
+        "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+        "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.6956521739130435,
+      "local_regret": 0.904414813784042
+    },
+    {
+      "candidate": "plain_u400_std10",
+      "seed": 0,
+      "factor": 1.0,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s0\\bc_u400.pt",
+        "sha256": "0c3d99823dd5b4a4516507f3e88c2d7ed1e1e4df25cd813d60f23cce3022f5f8"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.5217391304347826,
+      "local_regret": 2.2640954680266634
+    },
+    {
+      "candidate": "plain_u400_std10",
+      "seed": 1,
+      "factor": 1.0,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s1\\bc_u400.pt",
+        "sha256": "02ce66c3cd159b9fade29822a21748341e0f0356b9b73c80a869665c62f31689"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.5217391304347826,
+      "local_regret": 2.286650131465835
+    },
+    {
+      "candidate": "plain_u400_std10",
+      "seed": 2,
+      "factor": 1.0,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s2\\bc_u400.pt",
+        "sha256": "71d9ac961d61f51e9e4116df5a5e1e0d9127a4a28ae9c798e1d92d193cf4616f"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.43478260869565216,
+      "local_regret": 2.3160132129356654
+    },
+    {
+      "candidate": "plain_u12000_std07",
+      "seed": 0,
+      "factor": 0.7,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s0\\bc_u12000.pt",
+        "sha256": "2e32a0fc36b24e6b3ebbf95815d6c22dd80b4d938e155a902d02f0b5e1eec09e"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.30434782608695654,
+      "local_regret": 13.27605002825725
+    },
+    {
+      "candidate": "plain_u12000_std07",
+      "seed": 1,
+      "factor": 0.7,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s1\\bc_u12000.pt",
+        "sha256": "1376eaab850686cdfbf009c80ddfcf0f6466d3882190c5a7557bf7bb26c5843e"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.30434782608695654,
+      "local_regret": 13.7168028403318
+    },
+    {
+      "candidate": "plain_u12000_std07",
+      "seed": 2,
+      "factor": 0.7,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s2\\bc_u12000.pt",
+        "sha256": "ed1a29e448381ef609fb970448ade325045dc17ac817aff3b34b88544cbc1ad3"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.43478260869565216,
+      "local_regret": 12.982730499321598
+    },
+    {
+      "candidate": "plain_u12000_std10",
+      "seed": 0,
+      "factor": 1.0,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s0\\bc_u12000.pt",
+        "sha256": "2e32a0fc36b24e6b3ebbf95815d6c22dd80b4d938e155a902d02f0b5e1eec09e"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.391304347826087,
+      "local_regret": 13.280495796618176
+    },
+    {
+      "candidate": "plain_u12000_std10",
+      "seed": 1,
+      "factor": 1.0,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s1\\bc_u12000.pt",
+        "sha256": "1376eaab850686cdfbf009c80ddfcf0f6466d3882190c5a7557bf7bb26c5843e"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.34782608695652173,
+      "local_regret": 13.577578589831154
+    },
+    {
+      "candidate": "plain_u12000_std10",
+      "seed": 2,
+      "factor": 1.0,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s2\\bc_u12000.pt",
+        "sha256": "ed1a29e448381ef609fb970448ade325045dc17ac817aff3b34b88544cbc1ad3"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.4782608695652174,
+      "local_regret": 12.768986861518165
+    },
+    {
+      "candidate": "plain_u12000_std14",
+      "seed": 0,
+      "factor": 1.4,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s0\\bc_u12000.pt",
+        "sha256": "2e32a0fc36b24e6b3ebbf95815d6c22dd80b4d938e155a902d02f0b5e1eec09e"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.43478260869565216,
+      "local_regret": 9.033332601402199
+    },
+    {
+      "candidate": "plain_u12000_std14",
+      "seed": 1,
+      "factor": 1.4,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s1\\bc_u12000.pt",
+        "sha256": "1376eaab850686cdfbf009c80ddfcf0f6466d3882190c5a7557bf7bb26c5843e"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.43478260869565216,
+      "local_regret": 8.011249044568372
+    },
+    {
+      "candidate": "plain_u12000_std14",
+      "seed": 2,
+      "factor": 1.4,
+      "checkpoint": {
+        "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc\\plain\\s2\\bc_u12000.pt",
+        "sha256": "ed1a29e448381ef609fb970448ade325045dc17ac817aff3b34b88544cbc1ad3"
+      },
+      "local_anchors": 24,
+      "local_pairs": 23,
+      "local_agreement": 0.4782608695652174,
+      "local_regret": 12.768986861518165
+    }
+  ]
+}

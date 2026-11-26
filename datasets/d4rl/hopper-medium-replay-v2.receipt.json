@@ -1,0 +1,29 @@
+{
+  "source_url": "https://rail.eecs.berkeley.edu/datasets/offline_rl/gym_mujoco_v2/hopper_medium_replay-v2.hdf5",
+  "local_path": "E:\\RL\\RLHF\\CoPT-AIL\\datasets\\d4rl\\hopper-medium-replay-v2.hdf5",
+  "bytes": 75854457,
+  "sha256": "e121c5f7c9857a307baa9edc6a2c3b48e85fedb9ac316ecddd0f48ca7ef4e39b",
+  "fields": {
+    "actions": [
+      402000,
+      3
+    ],
+    "next_observations": [
+      402000,
+      11
+    ],
+    "observations": [
+      402000,
+      11
+    ],
+    "rewards": [
+      402000
+    ],
+    "terminals": [
+      402000
+    ],
+    "timeouts": [
+      402000
+    ]
+  }
+}

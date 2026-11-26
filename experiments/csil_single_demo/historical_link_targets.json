@@ -1,0 +1,27 @@
+[
+  {
+    "report": "artifacts\\csil_reward_50k_audit_20261114\\REPORT.zh-CN.md",
+    "label": "复现脚本",
+    "original_target": "probe50k.py"
+  },
+  {
+    "report": "artifacts\\csil_reward_50k_audit_20261114\\REPORT.zh-CN.md",
+    "label": "汇总脚本",
+    "original_target": "summarize_probe.py"
+  },
+  {
+    "report": "artifacts\\csil_reward_snapshot_screen_20261116\\REPORT.zh-CN.md",
+    "label": "候选 BC2750",
+    "original_target": "checkpoints/bc_u2750.pt"
+  },
+  {
+    "report": "artifacts\\csil_single_demo_controls_20261114\\REPORT.zh-CN.md",
+    "label": "顺序启动脚本",
+    "original_target": "../../scripts/run_csil_reward_controls.ps1"
+  },
+  {
+    "report": "artifacts\\single_demo_rl_50k_20261114\\SUMMARY.zh-CN.md",
+    "label": "64 项回归测试记录",
+    "original_target": "regression.log"
+  }
+]

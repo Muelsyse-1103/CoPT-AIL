@@ -1,0 +1,16 @@
+﻿arm,method,valid_pairs,agree,agreement,health_preference_pairs,favors_shorter_less_healthy
+bc4000,soft_return,16,5,0.3125,15,10
+bc4000,floor0,16,8,0.5,15,7
+bc4000,coverage_mix,16,5,0.3125,15,10
+bc4000,raw_terminal,16,5,0.3125,15,10
+bc4000,coverage_mix_terminal,16,7,0.4375,15,8
+bc400,soft_return,12,6,0.5,8,6
+bc400,floor0,12,4,0.3333333333333333,8,8
+bc400,coverage_mix,12,4,0.3333333333333333,8,8
+bc400,raw_terminal,12,6,0.5,8,6
+bc400,coverage_mix_terminal,12,7,0.5833333333333334,8,5
+pooled,soft_return,28,11,0.39285714285714285,23,16
+pooled,floor0,28,12,0.42857142857142855,23,15
+pooled,coverage_mix,28,9,0.32142857142857145,23,18
+pooled,raw_terminal,28,11,0.39285714285714285,23,16
+pooled,coverage_mix_terminal,28,14,0.5,23,13

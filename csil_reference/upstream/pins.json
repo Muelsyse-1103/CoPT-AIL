@@ -1,0 +1,9 @@
+{
+  "csil_commit": "f23a89b67e5a81e5de54da04155870bdb6e87560",
+  "acme_commit": "d92e23b",
+  "sha256": {
+    "networks.py": "c1c5d0e05e30ca67e6af5d519521944797185549d43736d5201ff9ea06f95244",
+    "pretraining.py": "51baf42c8b14411a43a5932f963a4d738f0a4569135068133bcb2718d1fd4f87",
+    "distributional.py": "2479c6d7ef7ab6214f0b1845694465bbb777b88ddbbb20a5a983701cf8b98542"
+  }
+}

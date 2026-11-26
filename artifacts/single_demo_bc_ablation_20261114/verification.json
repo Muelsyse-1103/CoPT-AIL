@@ -1,0 +1,190 @@
+{
+  "verified": true,
+  "bc_jobs": 15,
+  "bc_snapshots": 120,
+  "rl_jobs": 9,
+  "rl_total_steps": 270000,
+  "rl_endpoint_episodes": 144,
+  "expert_episode": 987,
+  "expert_transitions": 1000,
+  "protected_sources": 22,
+  "rl_choice": "baseline",
+  "rl_recommendation": "baseline",
+  "rl_table": {
+    "baseline": {
+      "deterministic": {
+        "return_mean": 706.728558104032,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.3333333333333333,
+        "forward_mean": 252.09099693565216,
+        "length_mean": 455.75
+      },
+      "stochastic": {
+        "return_mean": 735.3176187720229,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.3333333333333333,
+        "forward_mean": 272.00176401217806,
+        "length_mean": 464.4583333333333
+      }
+    },
+    "candidate": {
+      "deterministic": {
+        "return_mean": 358.0440379919747,
+        "fall_by_50": 0.041666666666666664,
+        "healthy_full": 0.0,
+        "forward_mean": 219.35845056661768,
+        "length_mean": 139.83333333333334
+      },
+      "stochastic": {
+        "return_mean": 391.2101613674536,
+        "fall_by_50": 0.041666666666666664,
+        "healthy_full": 0.0,
+        "forward_mean": 241.68110862260536,
+        "length_mean": 150.70833333333334
+      }
+    },
+    "early": {
+      "deterministic": {
+        "return_mean": 596.9036988895274,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0,
+        "forward_mean": 392.75489727746975,
+        "length_mean": 205.41666666666666
+      },
+      "stochastic": {
+        "return_mean": 574.2444627131571,
+        "fall_by_50": 0.0,
+        "healthy_full": 0.0,
+        "forward_mean": 376.88796665016724,
+        "length_mean": 198.625
+      }
+    }
+  },
+  "rl_tail": {
+    "baseline": 575.2733679730677,
+    "candidate": 317.807926142307,
+    "early": 409.01754848353136
+  },
+  "outputs": [
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_sweep.csv",
+      "sha256": "91ba63b7970de2f421cb1dbc3eb04acc6cecb149b3cb1964cbbde7284a26cf0a"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_variance.csv",
+      "sha256": "02f9f7c40682b2d4802369301daff11876de31b27d165aa8cd089e7a17dae4b3"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_confirmation.csv",
+      "sha256": "d6b7cb7ba1eab1898d64470c08b47261360a8f91e3e0d801f19ad3adbb9b27b1"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl_learning_curves.csv",
+      "sha256": "874bc31865b9dfd5f7ccab0bcac29729ab469be584aeeb6831cd7e1c7354adbe"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl_endpoints.csv",
+      "sha256": "e6a5f18df36bd680af15b93c2546e199bcf30a6366888e78b058948d67c06de6"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\selection.json",
+      "sha256": "9bc7d9a52af16d01a9456ee9435e35738287d0bac0c90d9cdef1dcf4f708a27e"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_confirmation.json",
+      "sha256": "a231d017b165b1bbfb4d922e4602f35a905318d47f790532fb2ecef05ce90a10"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_bc_confirmation.json",
+      "sha256": "39121abf3584151009e7f188ff4f0e6af68e0e7b7315cf85e4c511248a629db1"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl_confirmation.json",
+      "sha256": "20d7e74db3c664a820d888071952ed6226cb0233dd8abee33b3494d117ba9323"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_rl_confirmation.json",
+      "sha256": "b2f0a96be27c9b8f84ac206e67f323a3ba34faf4f7b34a57cebc4fffe51a306f"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_budget_confirmation.json",
+      "sha256": "be5bc1e297e4b29f6ca37cf228cf0a2eb2152ae5dc5062c93a7deaa38a38ea54"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_actor_second_confirmation.json",
+      "sha256": "cfa3c2d9b056b456bd229dc9fd05603936a79431093fca35eef9728d8bbb65e8"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_same_state_action_branches.json",
+      "sha256": "a927ad7aeb20c99d20366d4d80080835c2e096c05539c34804ba4c36e0f14681"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\l2_gradient_probe.json",
+      "sha256": "c3e1cba7f759a35be7d0c48aca771192db3f4a6f4af5e53acad982988298ec32"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_actor_8000_std07_s0.pt",
+      "sha256": "5ae376009c008de34935a8ffb4573e3609c94bf62933c4237e01e40531eda848"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\regression.log",
+      "sha256": "d901b6d742150dda066fc71fde7a06ab3e09a648f6abaafed933acfc45a4237c"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_budget_l2.png",
+      "sha256": "0376721ea9aaf057b751aca63c73e9ea83ec65b268c47391b10e75c29c38e303"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_budget_l2.svg",
+      "sha256": "4a1907f9fbb296b1f37b36076550e3438afb7b8d2a8a6c4e850006c5fd3a8041"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_budget_l2.pdf",
+      "sha256": "7fb6f3ff72d0f668c7af2093e06936a37b40e4d7fa17467d4312eb24088c53c2"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_variance_tradeoff.png",
+      "sha256": "f6f0ba8f7363e04461d54d2b72375e754e12b978ac054808f06f36285918316a"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_variance_tradeoff.svg",
+      "sha256": "e5dcb98e30eed58280f45b65b5d89a4decf4e435ef4a43dc508f770d604a5de7"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_variance_tradeoff.pdf",
+      "sha256": "e146359b691b3422bb24a22a1abb74c2d96f4ee899d33eb63dfeae7cbe529c34"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_actor_repeat.png",
+      "sha256": "428eb6773ae775b791c648fc753eb95fc699467afa975ce12fbe01a1767b1027"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_actor_repeat.svg",
+      "sha256": "e97c70a6acb8e87a0e9fb7ae171701ed5b17aed8142405cab5901f11e0cf7a8a"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\bc_actor_repeat.pdf",
+      "sha256": "bc10e9e35981a467e2d5e58dd8c0a673704f68dff208e056ed12f41cc27a7609"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl_reward_ablation.png",
+      "sha256": "7e447cfd0257aec4fe2f4116480c1484ba2475bc964c4154d9c87bbf9064e76f"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl_reward_ablation.svg",
+      "sha256": "3f948239deedb950f24044bd9ae3888975747a82376a3e8835a1aae42033aafd"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl_reward_ablation.pdf",
+      "sha256": "c21a7432b24af4651ad9c1dad662e17fe2f034bb532149bdb2e04f97ffdecf40"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\REPORT.zh-CN.md",
+      "sha256": "4e79ca2909415245a2a7dee95c856f25e193f874ceb9f0b3df63d02834030492"
+    }
+  ],
+  "report_source": {
+    "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\report_single_demo_bc_ablation.py",
+    "sha256": "1d8de5cdd75f4062ebe8baf08d500869515ad6b4164c6759342d5b79b1b60331"
+  }
+}

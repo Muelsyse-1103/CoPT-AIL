@@ -1,0 +1,2472 @@
+[
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s0\\checkpoint_u35000.pt",
+    "bytes": 10468603,
+    "sha256": "fe5ab4c5f1fd4d9c874dd68d1e1be5708a137c4c97be5806220e8d4d7a2b4593"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s0\\checkpoint_u40000.pt",
+    "bytes": 11251835,
+    "sha256": "5f49604eb5f13b80d1ca30bb32d6ed491b6634ae2679f698604dda917990031f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s0\\checkpoint_u45000.pt",
+    "bytes": 12035963,
+    "sha256": "8bd468ade47a2df953749de38f65aa1b2ddb0816a08221efa9c800cf650c6309"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s0\\checkpoint_u50000.pt",
+    "bytes": 12817915,
+    "sha256": "e7514c68fb4a880dcad58197991102abe4606d06f3e1c3f7bcf06b0b99b7b394"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s0\\last.pt",
+    "bytes": 12816192,
+    "sha256": "134abc16ba6e14c138bff0e8e9abb95aec65dc4d673f97ea21800f9e9cadde07"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s1\\checkpoint_u35000.pt",
+    "bytes": 10481787,
+    "sha256": "e279a17a7d3191672f46f33df5d1029dd93b59319570ee3d241b717d1a6fb774"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s1\\checkpoint_u40000.pt",
+    "bytes": 11278715,
+    "sha256": "72e7c0bfc28af79751569a1192c57f50a3f7b07f622d0dfbe56299d6ddae0459"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s1\\checkpoint_u45000.pt",
+    "bytes": 12071483,
+    "sha256": "360333b36483af49c9a43239123a86411532cce0212a34f90238835281b3dfc6"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s1\\checkpoint_u50000.pt",
+    "bytes": 12861755,
+    "sha256": "7509c291f042a3ccb4f15202770bb1662d6d1ae43dcce0a512e7712ab9c90c7c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s1\\last.pt",
+    "bytes": 12859968,
+    "sha256": "33cb6244ff6886a4f95ce4692ba221171b8afbf94b7f30b91e579d95a1f1070b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s2\\checkpoint_u35000.pt",
+    "bytes": 10473979,
+    "sha256": "ca96da91a9084e18dde454fd213f6abaafacd428c875dec32da6d9a3b5cafafb"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s2\\checkpoint_u40000.pt",
+    "bytes": 11263995,
+    "sha256": "997d7e4ed90346a927e2b62c154d665dbe394cf30121db628c1177cc63bf01c5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s2\\checkpoint_u45000.pt",
+    "bytes": 12053435,
+    "sha256": "28811458842a1146666e591405e890c57e609073203bc18d1faceaf0f0ec304c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s2\\checkpoint_u50000.pt",
+    "bytes": 12844091,
+    "sha256": "954e0e9ec1579a03b6a625848040d8bb2142d1092e0c179e507e93db9614c056"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\absorbing\\s2\\last.pt",
+    "bytes": 12842368,
+    "sha256": "80a439f38aeb09a78039c3a82796f87ec2e1ba8747448e557e70ae3327e4048c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s0\\checkpoint_u35000.pt",
+    "bytes": 10471803,
+    "sha256": "13481ef795a19943627b4ba6f596f8dc052a1a566c497ba8569e61733dded212"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s0\\checkpoint_u40000.pt",
+    "bytes": 11251707,
+    "sha256": "4ee17e9dd2a462e33db48fdd140501bc5244dbacf889c9a32d2107686ed64c36"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s0\\checkpoint_u45000.pt",
+    "bytes": 12034619,
+    "sha256": "a173a4b1d2f826b8373de6082bf2a22be10a7dcd07b6550cba03c77d01b064ec"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s0\\checkpoint_u50000.pt",
+    "bytes": 12817403,
+    "sha256": "03556edbc24e9cb46b6f31c5d687d77f1aad2088a4b0e61be8c855a9d2b302b2"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s0\\last.pt",
+    "bytes": 12815616,
+    "sha256": "a3718a4054790a6076046b48c0dd6a2c68db18367df81e13cbd13904b2b16123"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s1\\checkpoint_u35000.pt",
+    "bytes": 10481979,
+    "sha256": "d1d24c8c5227e6637115c3a80fa9a2417778702dd43ed0c070207ea772e92f9a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s1\\checkpoint_u40000.pt",
+    "bytes": 11275259,
+    "sha256": "d27febffb85129ec78250eca89ffe507e455a16d758d31a741ef0a30cd8de8bb"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s1\\checkpoint_u45000.pt",
+    "bytes": 12061883,
+    "sha256": "d1014be207dc417ceb4606aa4a48b054691d62e574f4c173687842522660a0bd"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s1\\checkpoint_u50000.pt",
+    "bytes": 12860347,
+    "sha256": "04476bbc8620ba48e38bb06c5b7356991bba0a3a45ed06b9d19df8957de721e5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s1\\last.pt",
+    "bytes": 12858624,
+    "sha256": "a9fc0a0f60b592e993979f865853620803b39e6e5c7960e43be78a4adbdc03ef"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s2\\checkpoint_u35000.pt",
+    "bytes": 10475579,
+    "sha256": "45cb13b49cb350ee4c9d0e456bc077c70fe58b976345c15662a0d07bdabb9d68"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s2\\checkpoint_u40000.pt",
+    "bytes": 11264059,
+    "sha256": "db00ec01e357824c03b33372eeafbe41a871a4a412c3d7957e968b67f6ac586f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s2\\checkpoint_u45000.pt",
+    "bytes": 12049979,
+    "sha256": "7c42364c7e19f5f2aab50ae08c8f4482f0cfb2b158819f772e3a45f2648e8571"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s2\\checkpoint_u50000.pt",
+    "bytes": 12835259,
+    "sha256": "73016802007a7f3b2303f20882647c7cc160723487bb4a79316395bd421a8c18"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_terminal_continuation_20261115\\jobs\\zero\\s2\\last.pt",
+    "bytes": 12833536,
+    "sha256": "f750f9d3ded7ed3ca0175bae54f0dca079d1d2e0169f3f19b2ce90eafedd2257"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\checkpoints\\bc_u2750.pt",
+    "bytes": 1228808,
+    "sha256": "4240f224f6bed8d3dbe34435509d1a56338c091b08fc1455d0994bca6f59b786"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\checkpoints\\bc_u3000.pt",
+    "bytes": 1228808,
+    "sha256": "c50fc36a8e353b023810457b65a3d861397899197203ec50740751b4329ac1ae"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\checkpoints\\bc_u3250.pt",
+    "bytes": 1228808,
+    "sha256": "43734c364d3b222ba0a4a826eb4ad154413536d14785e42f077505f014df73cd"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\checkpoints\\bc_u3500.pt",
+    "bytes": 1228808,
+    "sha256": "bed0ac43e424783fc16cad058eebfe6e378109c658a7171eeed81523414ac3c2"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\checkpoints\\bc_u3750.pt",
+    "bytes": 1228808,
+    "sha256": "d5202f63812d90bd97c4ae3018181d06c708a378638a875a0d5acae34d8b71f2"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_snapshot_screen_20261116\\fixed_branch_observations_actions.npz",
+    "bytes": 18121001,
+    "sha256": "fc04826688ccff47070ea2f0028e71ae8b506cd319b86c6a1e2e06bd699f46fb"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u10000.pt",
+    "bytes": 6559739,
+    "sha256": "e4f6c1470c35352109e34f1d65a3a937a68347cddbb81b3be822ddf31a4d3612"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u15000.pt",
+    "bytes": 7347131,
+    "sha256": "4529ae48cea1712e7093f7133fed447ba6fbc22838d2f6822cdc68b49a502cf4"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u20000.pt",
+    "bytes": 8132283,
+    "sha256": "fd73c03bfc7536946bc1b83c8113dd937d8b1a44e3d92b97bbb1bb41fd158416"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u25000.pt",
+    "bytes": 8919675,
+    "sha256": "70b8a8c797356405736fa6ce0e861000e9018111ec4496c70cc88f2844c5f9f0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u30000.pt",
+    "bytes": 9704443,
+    "sha256": "3912e7aef11fa8407c88638f021486a39431d468db639b083df7bd85313230c4"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u35000.pt",
+    "bytes": 10492411,
+    "sha256": "97b2e5d3e508a48f56c07c6ef75f044c156fa5bf603ac67e3b2f6ec24ab2d8b2"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u40000.pt",
+    "bytes": 11282875,
+    "sha256": "e988acd17fddefc80543b4fff8c590f447e3693b02919fbdf2ea2c8b6252f7e4"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u45000.pt",
+    "bytes": 12071035,
+    "sha256": "d1a5b4ecd3de6555bf95cd5cea5998a8d39bfcb92fc36b3ff4ff97b59e181e84"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u5000.pt",
+    "bytes": 5776020,
+    "sha256": "3bcbfa70a88131c83d42913685463541cb91965449fa5969b4d16d08fd6b2573"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u50000.pt",
+    "bytes": 12849595,
+    "sha256": "11d9a3b31910dcb4f706e412c19c3a54cefa1c8095b2c3ec55c99a000fb9da16"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u55000.pt",
+    "bytes": 13633915,
+    "sha256": "fc3c57d44afa4a9432d3a1357eaf06f07d40f58253c3f3a0e1a74f10862ab664"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\checkpoint_u60000.pt",
+    "bytes": 14422907,
+    "sha256": "0ef4abbfdcf2e541b7f969b62a5a6d3f72eddd3d13d143494cfe5d56b977e9da"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s0\\last.pt",
+    "bytes": 14421120,
+    "sha256": "f0000e28df7e8275dc4c96cc637386dd6ffc7709ac2a59f5d3f2449dabe0a346"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u10000.pt",
+    "bytes": 6562235,
+    "sha256": "a3b35077e4c1ed9ae323c3d79f0382f1c3840ff13b417f0f024c1d758a9e7b30"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u15000.pt",
+    "bytes": 7347579,
+    "sha256": "f3b7789401f60de84c7ea368de29ac99da700a704a2cf7c99aeada81e15bc56f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u20000.pt",
+    "bytes": 8130427,
+    "sha256": "1958841acd9e27b0ed5e81fcc5842e46128019ed76b1e613ecffc4bfd86447c3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u25000.pt",
+    "bytes": 8913147,
+    "sha256": "329d43aab5d4151da375cd4e5e50177a86c284730075c845a8c1386df4929bae"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u30000.pt",
+    "bytes": 9695483,
+    "sha256": "1585967ea0836c56273cc272cad46765c5bf1fbf24175a56fbe554b87c69ad6c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u35000.pt",
+    "bytes": 10481403,
+    "sha256": "eb3562f0c19cff789d6a6d40ebdf2548a8e9a8e9254f89b7eec82e1637b995fa"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u40000.pt",
+    "bytes": 11265723,
+    "sha256": "96994132a06bca087cbaca65716f43bd82c4176e453e6f558e7f6d0f95a9f93d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u45000.pt",
+    "bytes": 12056379,
+    "sha256": "cbbb5d6f11536949e58cd0f381fe90c52424e8fbbcdd31919397552ae5062b23"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u5000.pt",
+    "bytes": 5778324,
+    "sha256": "cee1d37e6c6d55812bb4758d54de09265a1b444034e54fe5d9b1da52ec3c0ea5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u50000.pt",
+    "bytes": 12846267,
+    "sha256": "d6a013451bff04392c77dbf681cbd2daef93081d78e28803ec6511006b5c51f4"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u55000.pt",
+    "bytes": 13639291,
+    "sha256": "87fc1af1bc9b1141f8ed14ca63e071f1deebe6ecff59855c9eeab35456fef04c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\checkpoint_u60000.pt",
+    "bytes": 14426107,
+    "sha256": "eb3b4be8d2f9604f5d394b781dc311571dcddfb039aaeaba1cf40e5ab370e25f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s1\\last.pt",
+    "bytes": 14424384,
+    "sha256": "ecfc5291ee9c92ec9aa5e46d077ce73d73ff500d503d650c57e2a4b89d7b0e84"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u10000.pt",
+    "bytes": 6562939,
+    "sha256": "bfa5316e3544ccab1cb7733be649dd279af32b0ad11d723e93eaef57c1ac80e9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u15000.pt",
+    "bytes": 7341563,
+    "sha256": "e5c06ed58705ae1f30adf3ca6ea25d970cd5fff4726fa2abe8568a66d44af499"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u20000.pt",
+    "bytes": 8128379,
+    "sha256": "098fc0607c4cb41c533ec331f320c6db9536df8801c1a989c07d296953a25342"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u25000.pt",
+    "bytes": 8917563,
+    "sha256": "36db443c4fb975a8cc65fa23fbbfaeabcda9a20d0018a4b6cafd45f43d044f68"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u30000.pt",
+    "bytes": 9705147,
+    "sha256": "00b0247fa94cdfc426a8ff658699857f08c40a79ec15d22a424286ec1677e36d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u35000.pt",
+    "bytes": 10489275,
+    "sha256": "492c2f11313bb031f2c155bece8d283810f18491eb80962830b8bfd54e4d87ac"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u40000.pt",
+    "bytes": 11281147,
+    "sha256": "c725b831e97e49fdfa2a1cc4e74230a8a0abece58cd543f812aa0d99533d1bc0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u45000.pt",
+    "bytes": 12077371,
+    "sha256": "c1c4ffce2fecde8867fdf2fa5e7e0b8c4094d331fcf1c3a52de6d3b4f61493a2"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u5000.pt",
+    "bytes": 5777428,
+    "sha256": "43d2314cdd6758468b91bb8a3218ed35130f3ae49a48b29c9af3efafd8cff8de"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u50000.pt",
+    "bytes": 12868731,
+    "sha256": "7e6fb113586c96ec20c80e61c340f98a1147c29e3f73554f1908635c96e13d35"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u55000.pt",
+    "bytes": 13656635,
+    "sha256": "0e7312f166132cee443e8347060c08e7d4453b4c99df759f892ae129efefe7f0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\checkpoint_u60000.pt",
+    "bytes": 14443451,
+    "sha256": "75b7dcb7e7614697aa8346dd15a65f0fbd22d8ad92e1e7bde417f2f0683fc741"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_bc2750_rl60k_20261116\\jobs\\s2\\last.pt",
+    "bytes": 14441664,
+    "sha256": "5b2206bbf038c51a4c18429fb10fc75365beb8bb77467f35dc78531da464b012"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\rollouts.npz",
+    "bytes": 9613310,
+    "sha256": "2a531492f437b712ad69768d5ebc8caae1d8fd92c698d057dd422cd5f292cd50"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s0\\last.pt",
+    "bytes": 6577024,
+    "sha256": "4a48a943209a278330445dccaa73ab84b9bf234d3e6c29895b569ee6372e7c6f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s1\\last.pt",
+    "bytes": 6579456,
+    "sha256": "f31ca5b79b1b19f76601307a21bb6c6442c5adea25ac34ac8d1944ec933325f3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s2\\last.pt",
+    "bytes": 6577664,
+    "sha256": "ca9e2bc2d7a0809f85002e3fc9db098a3c7c8d7e26dca9041602c452daf8a104"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\csil_data0\\holdout.npz",
+    "bytes": 4610,
+    "sha256": "f191fd5cf75fba50347a7f345d8a8ca7cb4e2d3474d86a9d30becf25c3f5d2f0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\csil_data0\\train.npz",
+    "bytes": 8951,
+    "sha256": "c24fa802e6ceb9c4f9a34179e17597edd852cda70b76ce674ec0701606e246ff"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\ref_data0\\holdout.npz",
+    "bytes": 4582,
+    "sha256": "4a162f4c29e00d7aa92a706147d05417ed530be04c8e814133b685f2ed706769"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\ref_data0\\train.npz",
+    "bytes": 8864,
+    "sha256": "ed0b8dd0e1d5a3983575502e33ed00d2cdcd071e3ec74d905d5f5256e0d41bf6"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\bc\\d5\\D4\\s0\\bc_u2.pt",
+    "bytes": 12879,
+    "sha256": "7604a85618f6e69d4159ee657bc68ea915c27b3915f1eaaadf2de954a3842265"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\bc\\d5\\D4\\s0\\bc_u4.pt",
+    "bytes": 12879,
+    "sha256": "ebbdc4cb22251321f88571acc830dad63d033587a1af677b1c8a20b11f3c5715"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\bc\\d5\\D4\\s0\\last.pt",
+    "bytes": 38169,
+    "sha256": "5631a9cc6faa6d5a4787848397c64480e651a20cf84bc62cc0b4bc5836215dfb"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R0\\s0\\last.pt",
+    "bytes": 75205,
+    "sha256": "d4f165021d06bb170ee6b2194c50b30b5f91bc064d66c9e09a58a00002892654"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R0\\s0\\policy.pt",
+    "bytes": 6,
+    "sha256": "8a452d1573b7d0ebad5cb04928387a4bf5495027d956d6992f51e966afb50123"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R0\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "54200f2cd8bc210cf1d707fe080284dd7f3bcd99f57d6b8515c069d940738b0a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R10_single_q\\s0\\last.pt",
+    "bytes": 58281,
+    "sha256": "0b6c040f1aefc5d20224327f1a8b4a4908b5070a7afda2f2a2e11c69bf1aaea1"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R10_single_q\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "6f9021f43cbb176fbb2ca84b50e5b2c9b561f4c99997d4a19af26fd5059ff6fd"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R10_single_q\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "0ab11f064f03a888fb4d6023eda2613f407a7e7331eaa07d3c4987706751bdcb"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R11_no_qnorm\\s0\\last.pt",
+    "bytes": 64085,
+    "sha256": "528005d1ad3d656bcc666d56cfb084fc826f4c75357a1535f039bf0b9c478d2d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R11_no_qnorm\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "8c4995a6e0827402dfc975845eeaabac97c8b663ed69a9433d67a6247c9f93f0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R11_no_qnorm\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "95a032229ae54f0c8d6cfca264bfdb3769533e6e97124b458087e72d4f379b8b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R1_no_init\\s0\\last.pt",
+    "bytes": 75205,
+    "sha256": "84b493ee726ae8939b2f895aa9baf83c57ef6f984d8358ebc8d10ea82964007d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R1_no_init\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "7befca0070dee59ed664d9d828a21295e249a557902946a88bb7b04e1b509756"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R1_no_init\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "393a6a805ba19f9e37939992cea6278c5bcad44bb428372144d98ee716ffe9d6"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R2_entropy\\s0\\last.pt",
+    "bytes": 75205,
+    "sha256": "9d77ce45ad6ebf8e81bd3465efc4ae95aa961b1eef4bd9b3d70fbcfea5fab7c7"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R2_entropy\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "ca2c5d2d2f0ca769f35c178c6794c2e363340d39e10cc2106f96924afdbae2b3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R2_entropy\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "94d3bf63986591723bb943c2557afd5afeeff2ac40e887ec1eb26c4c289a2f36"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R3_no_demo\\s0\\last.pt",
+    "bytes": 75205,
+    "sha256": "51c171cb512ad104173554217e18fdfe8593e0be054d1d293ffb37338e2fc77a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R3_no_demo\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "88b37885c82469e70e184300c60ce4144d584d0d8dd6827962295ae444a1c6c0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R3_no_demo\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "3053bd69b669e67fa0e90ac758cf1d1e22531b7b5961eec19d11f9133bc8f8d5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R4_demo20\\s0\\last.pt",
+    "bytes": 75205,
+    "sha256": "bfe868234a679ef0962d8e4325737f901bbba67ad356ff4ec1dbd521c4a13bfa"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R4_demo20\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "16ca73939acb4c715a4d91c7b2b53dd1e26c2ed6ff5fbe4c3435ede03e3c9bed"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R4_demo20\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "f3ec4ba97f8543236f7ecc4939094110c2f1f9e3d4fb0a21f2372fead0863c2f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R5_no_qpre\\s0\\last.pt",
+    "bytes": 75205,
+    "sha256": "e9f610093773ae20782969baef0ca9cc39cd87ba323947a8cbb6ce04db75b9aa"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R5_no_qpre\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "e1505cc5362a1b5fae0c28a1223cfe3d9523e95265fe35a1b06e754fe88c4661"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R5_no_qpre\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "a53abd1d1e61f02c0ad804afcbdc08fcb6278b1e80c0e1cff93ca9145e220fde"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R6_no_qreg\\s0\\last.pt",
+    "bytes": 75205,
+    "sha256": "534889b56b85e7d67786b48b45f3bedef25e276cfe212e04d400b49b8c1a9d04"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R6_no_qreg\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "14e48ec938a3b48498994aa05735c60fe7019b1c355e27fffa5ec6da5a3e05b5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R6_no_qreg\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "9019df22d7a05862e534586557f82fd1cecd8b43b48a50d9e6e6e71cbcfaae3c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R7_online_reward\\s0\\last.pt",
+    "bytes": 85577,
+    "sha256": "a4ca53cefcc00c5154318a3bee338eda8cce6bd583792bea79e44b618e6dab31"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R7_online_reward\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "a20b239cb4f3158b66cae44844d0c621df048f77237be612dd0d06daa628639f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R7_online_reward\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "efaa482ba18bfe089263d771be33fab031d77fbad249faed87198816cbc44533"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R8_no_prior\\s0\\last.pt",
+    "bytes": 75205,
+    "sha256": "89ed14094e70795f96c97eeb3b9f6346fbda5bc747a41d2471ae90d06d296c75"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R8_no_prior\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "b8a447af9821b7b9457f8f8885cdffb113484c87568c66a1eefacbfba061e45e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R8_no_prior\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "23ec1fbe1bef7e4e3e761d2a58214b5f6966fd4b81b0cf5ce1928cbbf1667da4"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R9_beta1\\s0\\last.pt",
+    "bytes": 75205,
+    "sha256": "d1272b2383a54cb60457ebed96e854e8f281c62d029482d72516143605ca155d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R9_beta1\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "415239c2b43eac8bde5bd251aa0ea58ab3ff0e9053f021dbff4272c298c67c8e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_ablations_on_real_0\\all\\rl\\d5\\R9_beta1\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "f571da77d4a6b39f6587f124be535bce1d40f79274dbcba074077afcf574c916"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\bc\\d5\\C3\\s0\\bc_u2.pt",
+    "bytes": 12815,
+    "sha256": "bf29d49532fd5286fad77cf87dbc27ac844a09d438e129b4e6aa692639528452"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\bc\\d5\\C3\\s0\\bc_u4.pt",
+    "bytes": 12815,
+    "sha256": "f988947425ee3cda569979e14ec3dbb2f5d7eab81559cae16848e2a395603c20"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\bc\\d5\\C3\\s0\\last.pt",
+    "bytes": 38364,
+    "sha256": "cf475df0eb3e597932048310865ffbdf6e4f1483755ec20a3cfd27201274e4f1"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\rl\\d5\\fixed_aligned\\s0\\last.pt",
+    "bytes": 56704,
+    "sha256": "5850a5d26b6caa23885af8632f3314aa3674247c91d698a2761a274aa3cc9639"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\rl\\d5\\fixed_aligned\\s0\\policy.pt",
+    "bytes": 6,
+    "sha256": "8a452d1573b7d0ebad5cb04928387a4bf5495027d956d6992f51e966afb50123"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\rl\\d5\\fixed_aligned\\s0\\reward.pt",
+    "bytes": 12962,
+    "sha256": "ce3bff81ba702ef7f7e4876539f500bfe156e1d44b934160ddb72559bb90b8fe"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\rl\\d5\\fixed_copt\\s0\\last.pt",
+    "bytes": 76229,
+    "sha256": "f03fc4789687e7a8f70912edf825e80ed080b7ed554d9b6bd8c05ffdabc829a3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\rl\\d5\\fixed_copt\\s0\\policy.pt",
+    "bytes": 7906,
+    "sha256": "0cad1c1579f55d90a352fc8608127e118c423098fcac0aa35adbdff0a5710a58"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\rl\\d5\\fixed_copt\\s0\\reward.pt",
+    "bytes": 12898,
+    "sha256": "28485c30e7f79f71182ef495fd97e0f0590d7a25dbd108abda5832bba6aa6aa4"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\rl\\d5\\refine_aligned\\s0\\last.pt",
+    "bytes": 56896,
+    "sha256": "13dc17a12f31d67d8e308d0341beea18f392afba6f80af289da1394d004e7e37"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\rl\\d5\\refine_aligned\\s0\\policy.pt",
+    "bytes": 7906,
+    "sha256": "7e496b0425a864f9a1bbf26216f09ac9ac368affdafcfbe3e6cca9de24871e87"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_all_rl_arms_keep_shared_b0\\all\\rl\\d5\\refine_aligned\\s0\\reward.pt",
+    "bytes": 12962,
+    "sha256": "04afd78eca96bb14632620d474dd30555ac2feecd73ce2f9671aee180ca30506"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D0\\s0\\bc_u2.pt",
+    "bytes": 12369,
+    "sha256": "14675c1c34ecccdfd777b2c7c1b13ffc4897fec9eebd8a96fd92181ecdce81ca"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D0\\s0\\bc_u4.pt",
+    "bytes": 12369,
+    "sha256": "6cf2cbf80fe631a06eabcefdbcd5d3747538abcbd9ce2ed1721fb8b20fc89b9e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D0\\s0\\last.pt",
+    "bytes": 38236,
+    "sha256": "9a6da1ea401dc6e0f77cef12afd1145b520e8f437109e6d54f8508869d53544f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D1\\s0\\bc_u2.pt",
+    "bytes": 12369,
+    "sha256": "a0676aa491bd492017c76fff79b36723622d3bf714164ca0025fa9876e2e8138"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D1\\s0\\bc_u4.pt",
+    "bytes": 12369,
+    "sha256": "ac8200184e6b0bf2fffa0be6540f542f40fd782474fdd208598df34c5aaf480a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D1\\s0\\last.pt",
+    "bytes": 38236,
+    "sha256": "c099605c80fdd03f58ddcabea9a4e2497c36e0c4767a4fec9d933137f95ba797"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D2\\s0\\bc_u2.pt",
+    "bytes": 12305,
+    "sha256": "e25b63b447769270e6389859cf4563dd57b6a4784b14838d3e2f455343c2e347"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D2\\s0\\bc_u4.pt",
+    "bytes": 12305,
+    "sha256": "279ec81817a3c833cf55f2ee2ae5ee435eb661b4227491df440bc07288275239"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D2\\s0\\last.pt",
+    "bytes": 38236,
+    "sha256": "0699b3b9396b477bd65e2e31b04fa0de03cb7375190df7d6ae6438185799914b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D3\\s0\\bc_u2.pt",
+    "bytes": 12879,
+    "sha256": "221a07e69c3dd22a3e000e90b7ef6b13ed13268e571dec583b6fbf0aec97d8b5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D3\\s0\\bc_u4.pt",
+    "bytes": 12879,
+    "sha256": "dafdeb6ef059a8ca6219f350bdec095d7270f20964ed1848dbfe3e8d86e1770f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D3\\s0\\last.pt",
+    "bytes": 38233,
+    "sha256": "842968c881461c441a4da65e41b990573b335b1df92b94ce256461bbdc40aa5d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D4\\s0\\bc_u2.pt",
+    "bytes": 12879,
+    "sha256": "e102585b360795f4c74619fc96d88e2c0038ac0ff6fbc110148ab2e414a3c31d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D4\\s0\\bc_u4.pt",
+    "bytes": 12879,
+    "sha256": "045fcbb54a846a76520627c225f43e4cf1fe4c950866b826fd386bc21cb7f975"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D4\\s0\\last.pt",
+    "bytes": 38233,
+    "sha256": "3b8cf958088e5de2e241d15b18af4d3071e97a76d14a93e17d8181d7d3093fa4"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D5\\s0\\bc_u2.pt",
+    "bytes": 12879,
+    "sha256": "f46a15c317a23e1d57c4069710a0f7060e34d0c9b7ed428d58aea896cb58a522"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D5\\s0\\bc_u4.pt",
+    "bytes": 12879,
+    "sha256": "ef149dc4e3ff766c7fb2deb067de81f5c854723853a9b23382ba0cdf9a6e071a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D5\\s0\\last.pt",
+    "bytes": 38233,
+    "sha256": "fef9407d6fe8f9c8663146ef96a5ed7c667c917a9151e1912a55ea2bd6827ad8"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D6\\s0\\bc_u2.pt",
+    "bytes": 12497,
+    "sha256": "3a9e5c111365e789efa07c32e69c7a6d400554d3855a290bc86ba7382a8115df"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D6\\s0\\bc_u4.pt",
+    "bytes": 12497,
+    "sha256": "755a5aab5140301e4f403fb6a9264d9789377f3989ad2f159a689f9250891ea6"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\fresh\\bc\\d5\\D6\\s0\\last.pt",
+    "bytes": 29604,
+    "sha256": "f49759be164b8e6d0602028d601e1e75b531f4cbf4888d67943cdbc3e4dd49f5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D0\\s0\\bc_u2.pt",
+    "bytes": 12369,
+    "sha256": "f78f353c523eee68ae753b84fc3d4d5aec00b155538b66890d909444d41bce10"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D0\\s0\\bc_u4.pt",
+    "bytes": 12369,
+    "sha256": "bd4bbc5eecdb8cf607d39d5d2fcc6ddcb7ef7d4c253ce55bd09805c607aa673c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D0\\s0\\last.pt",
+    "bytes": 38684,
+    "sha256": "587f269eec91e0277e85398cdd3af9c081f6e7375294d5a61d0a00083623096d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D1\\s0\\bc_u2.pt",
+    "bytes": 12369,
+    "sha256": "307169b25034f39402b47f8c345f23512af023e7e7f60578d2775ad4745e12fd"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D1\\s0\\bc_u4.pt",
+    "bytes": 12369,
+    "sha256": "f15048fe0e5afc28dccb82c1fb2d68cb0d6af82de80d4851575816614ff7b43c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D1\\s0\\last.pt",
+    "bytes": 38684,
+    "sha256": "ec05afc4a1eebeafd93ec5cd329194f0e576e2253ac040281a7b68158e2fbd18"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D2\\s0\\bc_u2.pt",
+    "bytes": 12305,
+    "sha256": "00d1e6d7ff0f2a4c82ce20eb9fa8830d873a391869a26cec4b9a4c7d778ef372"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D2\\s0\\bc_u4.pt",
+    "bytes": 12305,
+    "sha256": "061289553026f348c53fb1c0d1ccdc82ea3490ba4274ea0b4cb15c3b1391e9af"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D2\\s0\\last.pt",
+    "bytes": 38684,
+    "sha256": "fdf73d43efcb5ca406bf8658f1f586ec6a01566b1c3873a27d1ce96d2f0262e0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D3\\s0\\bc_u2.pt",
+    "bytes": 12879,
+    "sha256": "5abbe9f33381b3ad5868bc62c30866a5e53d4c28c390e45c1d58abe13fd94058"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D3\\s0\\bc_u4.pt",
+    "bytes": 12879,
+    "sha256": "6a37d0971e33271fa651538b66425f39097e52db8d565e870afc8fd7a323c945"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D3\\s0\\last.pt",
+    "bytes": 38617,
+    "sha256": "580ec44ca00d5bbb3e33f18f0f296e26cb366b21be4ef5aa60a8d39857feb566"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D4\\s0\\bc_u2.pt",
+    "bytes": 12879,
+    "sha256": "7eb66e8c042a921c32fea78f8d423fdfc4b5e30d0bb45ff3cc257c2b6514948e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D4\\s0\\bc_u4.pt",
+    "bytes": 12879,
+    "sha256": "37bfb21bcf858e8268013cd610b7420509290d0575f75dee029284c07960c04a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D4\\s0\\last.pt",
+    "bytes": 38617,
+    "sha256": "a5dbb352a68a615ab3545d4cb2ad717ed3d98cdfa1bd5622a33979cec7327f3a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D5\\s0\\bc_u2.pt",
+    "bytes": 12879,
+    "sha256": "87fe61d2bb6b3d674f891aa7ac8e08544c369ceb8ed2cdbf994f87605979bf31"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D5\\s0\\bc_u4.pt",
+    "bytes": 12879,
+    "sha256": "0c16d724f71e5f396ed9bb46ff57f32f3bb9fdacef7cf44be11d92ff63f43868"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D5\\s0\\last.pt",
+    "bytes": 38617,
+    "sha256": "a43de39217e28d43ab733f5575b40b00984e72e1389bbc999470e29a24583308"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D6\\s0\\bc_u2.pt",
+    "bytes": 12497,
+    "sha256": "1ef1d94a48444bcb63e70eca87f592cb8161e9c8fa480126a8c77d716a15281e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D6\\s0\\bc_u4.pt",
+    "bytes": 12497,
+    "sha256": "3cafd5aa3706a7634dab52309071fdf7d12c7c99f7a66608669799c10bac3c17"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_all_conditions_exact_r0\\resume\\bc\\d5\\D6\\s0\\last.pt",
+    "bytes": 30180,
+    "sha256": "7b88cea8946b3a7b0a6cff306aae3931ae0b31925391d9d89846c83561b505d8"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C0\\s0\\bc_u2.pt",
+    "bytes": 12815,
+    "sha256": "edfa6585e148d4fa8c4e70e4914881171acd5f79a1b8ce3dc9f5960c7cb90176"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C0\\s0\\bc_u4.pt",
+    "bytes": 12815,
+    "sha256": "b9f7bb200cbf0f59bff5d3eac70972dd7cfdcaec4c7dd2540112667043e78af5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C0\\s0\\last.pt",
+    "bytes": 38937,
+    "sha256": "02c6976bc6f55ac012cda053ae49049b1af8c4bca32a8e03c5838c6c82891e9c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C1\\s0\\bc_u2.pt",
+    "bytes": 12815,
+    "sha256": "ffd38ac4ba47b0f863304fe598005a84efe0ead3b2b4b3f7695fa52423fa56f7"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C1\\s0\\bc_u4.pt",
+    "bytes": 12815,
+    "sha256": "27e8f9ea9233bb2e217f834abd35db65753367188080a3fcb6adc1255d1fb0e3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C1\\s0\\last.pt",
+    "bytes": 38937,
+    "sha256": "6553d713b2314fe09089e0f49623d682d8c81ca118244a5cce39523c8aabf1d0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C2\\s0\\bc_u2.pt",
+    "bytes": 12815,
+    "sha256": "1696e47f7dd7407c7a7c1a4845d24921199d0c0f3bc8a9ffdc97c792dcbc78ba"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C2\\s0\\bc_u4.pt",
+    "bytes": 12815,
+    "sha256": "f1a7fcd1bcd55d6f75ec755fae902d619ff4b354c3298844f1cb47233615b329"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C2\\s0\\last.pt",
+    "bytes": 38364,
+    "sha256": "b3cae6158e0e8cc695e98b96288707134064a65ded01c2e5876295e94fe42eee"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C3\\s0\\bc_u2.pt",
+    "bytes": 12815,
+    "sha256": "25758609457e38ebfb16509449a33ce25d331c7e4f326ead3586dcd85aa0e364"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C3\\s0\\bc_u4.pt",
+    "bytes": 12815,
+    "sha256": "d7cca21d7aa06114d13df1b19ee88544ebd756cd3271ca75853a130bb31cc2bb"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\fresh\\bc\\d5\\C3\\s0\\last.pt",
+    "bytes": 38364,
+    "sha256": "471f3612b753484eff41b5d543e9fdd06192c40d8decf9f3501fb71a3f5ccc61"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C0\\s0\\bc_u2.pt",
+    "bytes": 12815,
+    "sha256": "4da47a3fbb17c8b512feccbf61623094a443ffc25bd29a777c72dd48d4e54e76"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C0\\s0\\bc_u4.pt",
+    "bytes": 12815,
+    "sha256": "0fb8f5372869da15914eda06e554b848c99d25aca6356351c235f11babd21aa9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C0\\s0\\last.pt",
+    "bytes": 39513,
+    "sha256": "2a5ebf22d6ad77fb145e1665f5df51e6c01505e10fedb47d04ae20d02dde3808"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C1\\s0\\bc_u2.pt",
+    "bytes": 12815,
+    "sha256": "32677c5c698376fea1daf6efab5aaa256356e627e77658d7f4a634b1156cd8fc"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C1\\s0\\bc_u4.pt",
+    "bytes": 12815,
+    "sha256": "a91a331c2fbcb65c3b2f2ea0b4c0ea101660b08a876a95acef9685811c9ba921"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C1\\s0\\last.pt",
+    "bytes": 39513,
+    "sha256": "b621c5c14d2e1216168188da35a320794d718b9c7bc6f8c3bb64831efbbf7890"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C2\\s0\\bc_u2.pt",
+    "bytes": 12815,
+    "sha256": "82da230c3515f8a07a776605111db6c74172a0d43fd0eb76ba260562d2f297c0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C2\\s0\\bc_u4.pt",
+    "bytes": 12815,
+    "sha256": "2b0b4c055ef57a8b97569121c4fe1584e2ea1a893819efd5410212e6e58d1111"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C2\\s0\\last.pt",
+    "bytes": 38940,
+    "sha256": "2d53ad897fb4cbd428ce7576791e2ce86f2af7619104f892f98d26d0531ed4ad"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C3\\s0\\bc_u2.pt",
+    "bytes": 12815,
+    "sha256": "9c84a89bf8c39535f3a29f506a96d9a508590bd083b0774270f305f930f77b01"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C3\\s0\\bc_u4.pt",
+    "bytes": 12815,
+    "sha256": "be27cf72e95028d7c7e4407ab309f92f3933c7fd81ddcc87b488184a6dc6c5b3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_bc_resume_matches_continu0\\resumed\\bc\\d5\\C3\\s0\\last.pt",
+    "bytes": 38940,
+    "sha256": "8f6ac1735aa9ec997cf1ddb43da8f45ee530bb0f8214edf658f4a78bc0afb478"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_checkpoint_density_or_sta0\\saved\\bc\\d5\\C3\\s0\\bc_u2.pt",
+    "bytes": 12815,
+    "sha256": "e1cae609befb19e476b0bb764e83d4bc33620747205857134473e090bac12e09"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_checkpoint_density_or_sta0\\saved\\bc\\d5\\C3\\s0\\bc_u4.pt",
+    "bytes": 12630,
+    "sha256": "2e72cbed9307346c633214b9306db4ce52ebdd57ec9259018dae9ae9ca475935"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_checkpoint_density_or_sta0\\saved\\bc\\d5\\C3\\s0\\last.pt",
+    "bytes": 38364,
+    "sha256": "e1ee2f9861334774356104b2c87c461c9b1a4a55414804f0822dd67623c1aba8"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_coherent_checkpoint_runs_0\\coherent.pt",
+    "bytes": 11279,
+    "sha256": "3ca43fc365ff274b18e431c40c413c328770c475fde89f0584a608e228d22466"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_coherent_checkpoint_runs_0\\evaluation\\new\\preference_script\\scores.npz",
+    "bytes": 1182,
+    "sha256": "5c6e1a1f8064b2fdccfbff5c75ffca706883f8e32e268af541d12e814bb624a3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_coherent_checkpoint_runs_0\\preferences.npz",
+    "bytes": 2428,
+    "sha256": "63af59ed8826c7d06d15246660d610d78f5f510ea7879451699bcfa6eec65257"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_corrupt_contract_and_chan0\\mismatch\\bc\\d5\\D4\\s0\\bc_u2.pt",
+    "bytes": 12879,
+    "sha256": "b8588dc6d8504f70d604069165be663ca7f7070e461b39d89eeea8d226ff2bbf"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_corrupt_contract_and_chan0\\mismatch\\bc\\d5\\D4\\s0\\bc_u4.pt",
+    "bytes": 12879,
+    "sha256": "569e510e8d4ff5b2b69a8f7ef2752322f14b8acd13b340e0dafe7b8b9cafcc35"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_corrupt_contract_and_chan0\\mismatch\\bc\\d5\\D4\\s0\\last.pt",
+    "bytes": 38233,
+    "sha256": "16088c99f0b18ef0700fb1e6ca3e54ee9b6c4da7e0b5c0a3b0b13a87afa09d4c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_cross_scoring_uses_factua0\\pool\\trajectories.npz",
+    "bytes": 1392,
+    "sha256": "0b03b18d737da98a82880e90b39fbbd868931a34f5165b64031c03f1f78f3f35"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_entropy_stop_is_effective0\\stop\\bc\\d5\\D4\\s0\\bc_u2.pt",
+    "bytes": 12879,
+    "sha256": "f830bf0cd028fa1779133c38c43dcf6a6d7582b64729183b1c1352a2cd39067f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_entropy_stop_is_effective0\\stop\\bc\\d5\\D4\\s0\\bc_u4.pt",
+    "bytes": 12879,
+    "sha256": "7693007f357e7b4b22ef6606d6611808d79d789664e0faed0c42fb6a7a5d6866"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_entropy_stop_is_effective0\\stop\\bc\\d5\\D4\\s0\\last.pt",
+    "bytes": 38233,
+    "sha256": "de4c5709b7afc0fbce4d5833f262364fceadea82ac382e715ae15f0568465d6d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_existing_native_checkpoin0\\native.pt",
+    "bytes": 10029,
+    "sha256": "62ddd1075b29acb36c60876e41996a318c32cb589b855a3e1deb39da9c2ad810"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_export_loader_and_existin0\\bc.pt",
+    "bytes": 10845,
+    "sha256": "0c6e9b89c272d959d0288c73703f78d3c047ecf19e94508b46682ec2300c74bc"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_factual_trajectory_valida0\\trajectories.npz",
+    "bytes": 1392,
+    "sha256": "0b03b18d737da98a82880e90b39fbbd868931a34f5165b64031c03f1f78f3f35"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_factual_trajectory_valida1\\trajectories.npz",
+    "bytes": 1392,
+    "sha256": "0b03b18d737da98a82880e90b39fbbd868931a34f5165b64031c03f1f78f3f35"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_factual_trajectory_valida2\\trajectories.npz",
+    "bytes": 1392,
+    "sha256": "0b03b18d737da98a82880e90b39fbbd868931a34f5165b64031c03f1f78f3f35"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_frozen_pool_detects_array0\\trajectories.npz",
+    "bytes": 1393,
+    "sha256": "8bbd69e198959a49be096def3840ee417f677b4ae58f01c7fc7a8b9b23e02dd0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_frozen_pool_detects_metad0\\trajectories.npz",
+    "bytes": 1392,
+    "sha256": "0b03b18d737da98a82880e90b39fbbd868931a34f5165b64031c03f1f78f3f35"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_pool_rejects_cross_split_0\\trajectories.npz",
+    "bytes": 1392,
+    "sha256": "0b03b18d737da98a82880e90b39fbbd868931a34f5165b64031c03f1f78f3f35"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_restart_resume_restore0\\rl_resume\\bc\\d5\\D4\\s0\\bc_u2.pt",
+    "bytes": 12879,
+    "sha256": "474014ff9d7c84e06c9077fa3fd7e9831b74ef5f5c397bd17cd58c0d4b78a815"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_restart_resume_restore0\\rl_resume\\bc\\d5\\D4\\s0\\bc_u4.pt",
+    "bytes": 12879,
+    "sha256": "c67805a372262f34ac0aed2a045bc929160217b503ea4ef1a8ed387351a783bb"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_restart_resume_restore0\\rl_resume\\bc\\d5\\D4\\s0\\last.pt",
+    "bytes": 38233,
+    "sha256": "8fe6a99616cfc02959baa6fc53bc0d0a795e184478d83ff3c963a2a206c2f962"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_restart_resume_restore0\\rl_resume\\rl\\d5\\R0\\s0\\last.pt",
+    "bytes": 75589,
+    "sha256": "005f55118a6bdfb7b0b5d16ea4777772e2ed10aaf930b33edd7f056576b0d5b9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_restart_resume_restore0\\rl_resume\\rl\\d5\\R0\\s0\\policy.pt",
+    "bytes": 11298,
+    "sha256": "bb755db049a1ea954a6c1722dc413a2ba68c3c92e88e9d39538a7c90f5dfaf42"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_restart_resume_restore0\\rl_resume\\rl\\d5\\R0\\s0\\reward.pt",
+    "bytes": 12194,
+    "sha256": "384d239ce0c7c248286fe4e4f16eb056247a43e688869400249b073b244825bd"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_resume_and_config_mism0\\rl_resume\\bc\\d5\\C3\\s0\\bc_u2.pt",
+    "bytes": 12815,
+    "sha256": "4707f1fc9a93f6547d1c05b9641c5d44281930d15314aad27a793bf9bb2e8608"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_resume_and_config_mism0\\rl_resume\\bc\\d5\\C3\\s0\\bc_u4.pt",
+    "bytes": 12815,
+    "sha256": "8322ab80a02c2291125db2e174d9b4f5008ad1446b33dbb2d67d8e897e5c08e3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_resume_and_config_mism0\\rl_resume\\bc\\d5\\C3\\s0\\last.pt",
+    "bytes": 38364,
+    "sha256": "aabb3287488b6c31743cc9569e8b7439bb596927cbbdf73e7fc8c4b33bc8f5b6"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_resume_and_config_mism0\\rl_resume\\rl\\d5\\fixed_aligned\\s0\\last.pt",
+    "bytes": 57024,
+    "sha256": "a98b25b8d4402fc5c662ec74bf3e1778064a8d8b706ba8b9b0744702d8d2070a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_resume_and_config_mism0\\rl_resume\\rl\\d5\\fixed_aligned\\s0\\policy.pt",
+    "bytes": 7906,
+    "sha256": "d399609a0cde821eccd5f3e8cfbb78d783d8dd196d366a964ac59c4bcdb99b06"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\pytest_tmp\\test_rl_resume_and_config_mism0\\rl_resume\\rl\\d5\\fixed_aligned\\s0\\reward.pt",
+    "bytes": 12962,
+    "sha256": "9ba6b26f940f6bc840355b1668e368783333f85e24c27c1b26421335b2795829"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s0\\last.pt",
+    "bytes": 6567744,
+    "sha256": "085b3e0ae9142339be2ac0a532d0922dd91a687763ab7efd10c3db49615d8423"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s1\\last.pt",
+    "bytes": 6572544,
+    "sha256": "55dafa804f6963f9559151e7dbae2f99f1563d8d5f838dac50c25347c8966724"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s2\\last.pt",
+    "bytes": 6571968,
+    "sha256": "b08710dc98f8a3faba6eaef979bd0857cde596dd84d4374489486b5f12b8fc1b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\last.pt",
+    "bytes": 11698852,
+    "sha256": "8ac959bc6b0c0f449e49267435ef2970471d38225e399eceeafd17fb50ecc329"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "434c344d9accb269c9ce1a7fd6ea452427e259b490db0eabae42b2b2155f6bc5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\policy_u10000.pt",
+    "bytes": 1224103,
+    "sha256": "3c9659661dc48a8b18d1c7a6033f3f39a86c026b4d9c7c8b425827a730544f52"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\policy_u15000.pt",
+    "bytes": 1224103,
+    "sha256": "6152b9c6c5ec81dd334c0633630b5174471d6027ecf926289cc15a6354fc222f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\policy_u20000.pt",
+    "bytes": 1224103,
+    "sha256": "a024f4104a2b7e66213dc78b7fc8b40e9042ec3061da20fee9140df7049d19d5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\policy_u25000.pt",
+    "bytes": 1224103,
+    "sha256": "a6bbbfa42cd6f3988d0628363329092b7ca9215a1510c9090264e3d03fa64d04"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\policy_u30000.pt",
+    "bytes": 1224103,
+    "sha256": "6d8d675bca7f74dc987f133c60a525312aeddefb1c59347f011c69f6d3666296"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\policy_u35000.pt",
+    "bytes": 1224103,
+    "sha256": "de2867ee177f4537da8c0f5fa6ffc5928ece448f6c2151c0313553fb70c6c176"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\policy_u40000.pt",
+    "bytes": 1224103,
+    "sha256": "35dec336aab6582d15cdbc7385b20e67ad63c0eec0d3ee1631781683536d5e17"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\policy_u45000.pt",
+    "bytes": 1224103,
+    "sha256": "68e779c805325518da9ed2ef2eb9ee8b65fab8e90120ae69abeb29ac9a4d8662"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "8f474cf230662e6add4e20260192ccf377162c199c289bdf666b4af657af52bd"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s0\\policy_u50000.pt",
+    "bytes": 1224103,
+    "sha256": "6e151233a1090b97dec0230eb020973354966adf73f486e37adbadddb713cae5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\last.pt",
+    "bytes": 11649700,
+    "sha256": "e85ebbaa5a3c847337375a509042fc95e9f761c58976cdae7f0d1e3122fab26b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "434c344d9accb269c9ce1a7fd6ea452427e259b490db0eabae42b2b2155f6bc5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\policy_u10000.pt",
+    "bytes": 1224103,
+    "sha256": "5bbf841f72f55cc312a6a7b03e816f9b127c6fff0734e3ad89e06cb9184842ae"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\policy_u15000.pt",
+    "bytes": 1224103,
+    "sha256": "3405df389a10c0b55cd0b6b8280d568fb8e4468d99557b6cebab5b5b14ff1d9e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\policy_u20000.pt",
+    "bytes": 1224103,
+    "sha256": "90f72bb3303c0b3bfabc47507dcbf0e488a5d17b4015c2e0970d00552dbbffce"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\policy_u25000.pt",
+    "bytes": 1224103,
+    "sha256": "7e7638ab35202ef6c8be6e22835be19cd4cfe853afce999223f73a7593226088"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\policy_u30000.pt",
+    "bytes": 1224103,
+    "sha256": "cb6b3cc3a587a18764f637292a9ffc39ac421f501a77adf266b2c93db0fef10e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\policy_u35000.pt",
+    "bytes": 1224103,
+    "sha256": "efa48ea34cfc9a96659c860768a76116ce479db56cd62ec69faf243a42a2a4e6"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\policy_u40000.pt",
+    "bytes": 1224103,
+    "sha256": "60391df4801c1143837e6fe22f30b202a0e64cdcea015b370e6e7952898e8701"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\policy_u45000.pt",
+    "bytes": 1224103,
+    "sha256": "e849af03db9eaa3ee3985dc2083628b555e77f92814c27c8c91263c20bb4f833"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "af3576f167518423e3834fb9f5d6b9c3156e60ba65f038d807753c44756704d5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s1\\policy_u50000.pt",
+    "bytes": 1224103,
+    "sha256": "1a1087a1f56fa949b6913c7808ba20de843b823b6eaba523bc92f20349201b82"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\last.pt",
+    "bytes": 11691236,
+    "sha256": "f63f496221b638bf110ceafda6c5005e3ad3ab0923065b50fc85e71f1cfaebc9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "434c344d9accb269c9ce1a7fd6ea452427e259b490db0eabae42b2b2155f6bc5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\policy_u10000.pt",
+    "bytes": 1224103,
+    "sha256": "c658409c9ffefd7f413fcdadb384ba078d2c9e825bb5397eeff366615d94d17c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\policy_u15000.pt",
+    "bytes": 1224103,
+    "sha256": "90eee3049034e9abe266b86efc19fe5c5964d7aa93673831aa923565d42d47be"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\policy_u20000.pt",
+    "bytes": 1224103,
+    "sha256": "967e1f299e3481fd67fe5d75979f5756d1180739f353d27ea0780f8a7cf794fc"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\policy_u25000.pt",
+    "bytes": 1224103,
+    "sha256": "b4f413f9fc5f6859c031b565a3ec8bb73c47a5b6322654066f3dec55413ca574"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\policy_u30000.pt",
+    "bytes": 1224103,
+    "sha256": "da92cdb21b75c36bfb932ff66612ae015278ddaf8f5b4028ca72840a387ebcec"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\policy_u35000.pt",
+    "bytes": 1224103,
+    "sha256": "0642873034126db659df02a9f52c42ce07aedcfb65572637ceaa362a6c8981bf"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\policy_u40000.pt",
+    "bytes": 1224103,
+    "sha256": "1c17944dbe201c03a089fa995051d7dcf4c05efbc931a80078a3ee4bb61108d0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\policy_u45000.pt",
+    "bytes": 1224103,
+    "sha256": "d05ca5b5e52c18ee00f86c952b69c487788236d89b09bede38ed1d91e6c75eb5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "2271aa2067c7d16e3ef2a14a186ee074b3d66bc8334914412ef11a83773cd56e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\constant\\constant\\s2\\policy_u50000.pt",
+    "bytes": 1224103,
+    "sha256": "359c1737ed491c5947dc2a7256af2a405c6190ad0a3eea0c3b5c509c52484fa5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\last.pt",
+    "bytes": 8148480,
+    "sha256": "e6e1adda7d0429011bf8b41bb3c37abb149bb44fbbca210c14c8f81646da8876"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\policy_u10000.pt",
+    "bytes": 1224103,
+    "sha256": "eef027b274fe7088287e3c16c5166af1bc60b0856cc2229a8b51df2a03797bb8"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\policy_u12500.pt",
+    "bytes": 1224103,
+    "sha256": "09538aa347f3ee35ee7601c7494b4827b82a46af1ded4c719400ffbce0b00a82"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\policy_u15000.pt",
+    "bytes": 1224103,
+    "sha256": "a6fe939378f8ccc87920a90aa783fec36afa720f068ab9a565e717d8a0dfb89b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\policy_u17500.pt",
+    "bytes": 1224103,
+    "sha256": "f1f57ce5e5550917fd6909555034eb17a7ac0d9866b88cc2a377fbb5f3a67787"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\policy_u20000.pt",
+    "bytes": 1224103,
+    "sha256": "48229fbe3f1460ba4281f60b3d46123318e172315541fe9ea4502f2eccabffbc"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "a7b592707c0570dd79c4ffc03b76ecad701b139c989a9641ce948ad83212dac9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "b58747835c3564fd1027cd640be4b375e57cb38fd052501dbdd56001f38a466b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\policy_u7500.pt",
+    "bytes": 1224084,
+    "sha256": "ff0d558a8171a69e2875b8dd534685b50cc0ab350877ba3bd7cd1bc23c64c4eb"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\reward_u0.pt",
+    "bytes": 1223387,
+    "sha256": "4ced62d87981d765dd4b9980a75616c93aef863f5cc718b4a407335c754c3dbf"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\reward_u10000.pt",
+    "bytes": 1223463,
+    "sha256": "48abe156122455f5328393d313c220faf043ebef0ee4bfdbd052f9f6d49c1dde"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\reward_u12500.pt",
+    "bytes": 1223463,
+    "sha256": "b33d07e7fd4af742e62507ea5b89394a2129633155db3ddd18bad9ef1282692a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\reward_u15000.pt",
+    "bytes": 1223463,
+    "sha256": "2c2ff09a405d6bee58d98347cb78df454a6ac655678564c405e5be23b3d8fe00"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\reward_u17500.pt",
+    "bytes": 1223463,
+    "sha256": "8db801b8b863338ac8d9e05397cf5ed59f61c5047eccebb9251193984b31609f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\reward_u20000.pt",
+    "bytes": 1223463,
+    "sha256": "d066c6e466a9a1b27b08bd1c03c2bf937d3dab7bb6395a9c7ec34b2a4101dc2c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\reward_u2500.pt",
+    "bytes": 1223444,
+    "sha256": "31ef463b7233bf04c3e3324fc70964e4457e8eefa35def958415bbd972280af3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\reward_u5000.pt",
+    "bytes": 1223444,
+    "sha256": "0f3a834d0eb2addd85075aecb46c61069e5c424ac184d4383443e3776ea55c74"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s0\\reward_u7500.pt",
+    "bytes": 1223444,
+    "sha256": "dce4216f92a9be4ad0c9c982e6e2e54eec865ee81df190dfb6043c0bfbb3c977"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\last.pt",
+    "bytes": 8139392,
+    "sha256": "537e77dd5abbfe27672062bbbf3f798f4db7812680a1df2291de97441a31b135"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\policy_u10000.pt",
+    "bytes": 1224103,
+    "sha256": "d6ec08ef98e7908e31ad22b12f3e67c429446e8aa4a6ac29b04cb10313a9580b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\policy_u12500.pt",
+    "bytes": 1224103,
+    "sha256": "0c0f8b05808f87322dfbb6207dd546c3c9c25a73be762ed1a77806b04ec09cd1"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\policy_u15000.pt",
+    "bytes": 1224103,
+    "sha256": "3ff7c696f7f963dd2fa9b8098043dabc9f5f5dcda6862b7b8f9d54203ce92063"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\policy_u17500.pt",
+    "bytes": 1224103,
+    "sha256": "db0913e3824bf1d857f94fd2c84729ae05c6eb8c741489ade4d453a5648082e0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\policy_u20000.pt",
+    "bytes": 1224103,
+    "sha256": "abc3e395cb47b33e844674450d867dde28e5d4659f3a076ebaacab2a70190ec3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "f1219b0624059514eb83a90369fd879641d8cac640ea45ca7fd0bc9bf1df63de"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "3cf341dbc0d5e349e1f5269e9e26e13c17f7cf5bba71e9c6db2fd050de1e001e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\policy_u7500.pt",
+    "bytes": 1224084,
+    "sha256": "282d85b8aaf2101e3179468c185a84485dc23b95b0aee7068f29ecbd7eb357b0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\reward_u0.pt",
+    "bytes": 1223387,
+    "sha256": "4ced62d87981d765dd4b9980a75616c93aef863f5cc718b4a407335c754c3dbf"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\reward_u10000.pt",
+    "bytes": 1223463,
+    "sha256": "c05a99ca8ce8e187080bc03bc2c1bdefbd9ba432bccda2bff70ddc465448d58d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\reward_u12500.pt",
+    "bytes": 1223463,
+    "sha256": "6cb06cff718c220f2db9ebb2af48a65d64ee3a910ae5da34680e7ceeebdd3cd0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\reward_u15000.pt",
+    "bytes": 1223463,
+    "sha256": "e706e1a665f292722a82f546d039e59eeea10503339ca824c00b8cb3551d0f82"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\reward_u17500.pt",
+    "bytes": 1223463,
+    "sha256": "e42943bacbc21c28c6010be53a35e04d0dfad4f7b43828a93e94d853c6427a36"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\reward_u20000.pt",
+    "bytes": 1223463,
+    "sha256": "6127f7c4fc6ec60ae3e5afc2996ce26fa95ee3ab36dca064a72b6d241112846b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\reward_u2500.pt",
+    "bytes": 1223444,
+    "sha256": "46708798d06666ea3e20845afc725ac259357a109ef7378bcb89fcc4e29955bd"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\reward_u5000.pt",
+    "bytes": 1223444,
+    "sha256": "2bce0a3f728c1041341cde74b7884d2ee333cd15f713c6cbe701b3dda06825c8"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s1\\reward_u7500.pt",
+    "bytes": 1223444,
+    "sha256": "eaf4eae5a9ef3895f61d0ec175b225af894078474b7cb4945141f55d7127d019"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\last.pt",
+    "bytes": 8132352,
+    "sha256": "b42501127f544a8a755bde4a9f2d659c7741b6f9054132ba151bb8e6698fe751"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\policy_u10000.pt",
+    "bytes": 1224103,
+    "sha256": "accf310263621ef1b016572819126e59476d92faf0fde39f87bd169be7fd7b89"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\policy_u12500.pt",
+    "bytes": 1224103,
+    "sha256": "d2f2c55c7530868e5e8c18530119998f87cd5cff9014db9e60d5d6e9d277b58a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\policy_u15000.pt",
+    "bytes": 1224103,
+    "sha256": "c3edd3039834ad6320013756678cd30efbb50bba8d74b22517a2e1f8acbece54"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\policy_u17500.pt",
+    "bytes": 1224103,
+    "sha256": "ab5a4c104e3237c1a143d0526ab087bf51952bb8c3a40344d40f8e7c16c56e56"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\policy_u20000.pt",
+    "bytes": 1224103,
+    "sha256": "0597c6808c4c4e04d4b82e64ad6ecccbaee9d011adf4a363acbb37ba50abaf83"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "1eefd9141d1cc02cccf2508c9da40a8d31f72d7e37ca4d167f2ea70c4561fd11"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "091f375fc7e38e93ed94adf86ab407ff9612b3aff8174487696933e73bae1942"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\policy_u7500.pt",
+    "bytes": 1224084,
+    "sha256": "1fc6308e7075fd8547e8c6cb6476ffc6ca2e9321a82de678a4c0ebd1d1d5c88d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\reward_u0.pt",
+    "bytes": 1223387,
+    "sha256": "4ced62d87981d765dd4b9980a75616c93aef863f5cc718b4a407335c754c3dbf"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\reward_u10000.pt",
+    "bytes": 1223463,
+    "sha256": "9113804395874d725da3d87dd346e7b1c48e7dc91afeea1d690f6f83dfcb702f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\reward_u12500.pt",
+    "bytes": 1223463,
+    "sha256": "28d4a448f92eb72e6463e05856bd88e15fccb422838899dea8e8cb889bf38fc0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\reward_u15000.pt",
+    "bytes": 1223463,
+    "sha256": "6d388104ce77028a54b1d39df8b5008212e7f3af43ed46a2cfd60766c3963e6f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\reward_u17500.pt",
+    "bytes": 1223463,
+    "sha256": "62ac2b546eb222c7dca7d49b70dde2272428a76bef188772acb6675e84df27fc"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\reward_u20000.pt",
+    "bytes": 1223463,
+    "sha256": "a38abdb8068a20b3185a0f61aca4ae9cc55549c8cbc617b1e7231d524b4af591"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\reward_u2500.pt",
+    "bytes": 1223444,
+    "sha256": "14559cff2b4c2c4f6412ab225dac5a36ca3ea32f48db592b49c0060abfc64574"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\reward_u5000.pt",
+    "bytes": 1223444,
+    "sha256": "1deabf59a2eb00027c430f9405f3f89a82f07cbd899115d89bfeb23c4902aaed"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\original\\s2\\reward_u7500.pt",
+    "bytes": 1223444,
+    "sha256": "f3a725aa59742e2176d0d7c3471689c77f27564f63cb74e9f627b323e254c2d3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\last.pt",
+    "bytes": 8142080,
+    "sha256": "ccf370eb1f44db5f0be153510c54f144d5fc5d560b1afd7da49911c0e6910d3c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\policy_u10000.pt",
+    "bytes": 1224103,
+    "sha256": "6bbd1873c805d6bf8245be6f6dfb71c9a77309f0e1857cd2fb9c100a8ca56ac7"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\policy_u12500.pt",
+    "bytes": 1224103,
+    "sha256": "7fae576c786831c4d3f4ddc2972cd3701dc39ec3f413b151008ecc777da8abd9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\policy_u15000.pt",
+    "bytes": 1224103,
+    "sha256": "66d5a384c82d474e662d13d5821befa3ba8cceed7a7497611c4cbabd23bb6bff"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\policy_u17500.pt",
+    "bytes": 1224103,
+    "sha256": "cfeed46f5567b42e281b5168742032bc07482ac691fbf89a3927808805db2edf"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\policy_u20000.pt",
+    "bytes": 1224103,
+    "sha256": "2e10f05b370d6ba98f161ca75518ebbcdca4b1f044987f6928548dfd08863b70"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "05650344be174105ba07750d0c889abb5db2218a5c9979112e661a6e42e86174"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "2ce27cbbf0520b212668511715eea0c86f5b811ba4e094efb53693066a70ea0d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\policy_u7500.pt",
+    "bytes": 1224084,
+    "sha256": "1f1d18e2aeae16eb1a93e4fcca1078ca6ccb24a2b60babda835da917f859000c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\reward_u0.pt",
+    "bytes": 1223387,
+    "sha256": "4ced62d87981d765dd4b9980a75616c93aef863f5cc718b4a407335c754c3dbf"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\reward_u10000.pt",
+    "bytes": 1223463,
+    "sha256": "2966eee343545b60728fd67f7fb2d36f2f585aeb1a3a760c3d7d9ee728c4b26c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\reward_u12500.pt",
+    "bytes": 1223463,
+    "sha256": "5ea311de15c97cf16ab957a9dc12f1c37b306ac770196d448b492e24de36a066"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\reward_u15000.pt",
+    "bytes": 1223463,
+    "sha256": "2d9e12f40cab8a0ff6f2c28a12761d2339033c2215d422287d925192fa904170"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\reward_u17500.pt",
+    "bytes": 1223463,
+    "sha256": "990c3286b0c0b764881553e35cd3f916a8ebaa3e511b22de41fbe361f91c1c69"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\reward_u20000.pt",
+    "bytes": 1223463,
+    "sha256": "4cb50a0aa2ab3af830662653d1e3e4f8d42aacbbaa5158d1cef811a0d5108bd0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\reward_u2500.pt",
+    "bytes": 1223444,
+    "sha256": "85335ae28d4c7f0b5476cf974608052e308d079ef974eb04c3e210a9045e7ad8"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\reward_u5000.pt",
+    "bytes": 1223444,
+    "sha256": "481013afab25fac9911378bebae20a66880a57d686a010a93b3f047dcf0d05a9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s0\\reward_u7500.pt",
+    "bytes": 1223444,
+    "sha256": "848a62729974c478d335b1d83ef78250d3317a11bcac615551da0cf35111344b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\last.pt",
+    "bytes": 8129280,
+    "sha256": "2ba40276976823cdaffd5254eac257ba902432324f0f19e98367ebdc1decda46"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\policy_u10000.pt",
+    "bytes": 1224103,
+    "sha256": "1ab23038d48a3c27cc83cf746e90d4fa92d441599fea7b03107c6f2fc90a2cfe"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\policy_u12500.pt",
+    "bytes": 1224103,
+    "sha256": "2a4a598dc18326e01ed47c08094e099d14eded460c9b907b847fb934a6182580"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\policy_u15000.pt",
+    "bytes": 1224103,
+    "sha256": "a277f1013536d2ac639b7b6d058d14c9a37d62fb563634bad20839cb1f85d92c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\policy_u17500.pt",
+    "bytes": 1224103,
+    "sha256": "89b3b2491f570c7b108eb8325d46354e374e1135948f6f29b35029cb9dbae89b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\policy_u20000.pt",
+    "bytes": 1224103,
+    "sha256": "2135409ba56356b44cbd92378f154bce4ffd59430922fded4b0aa73d09014dc4"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "5ecf761698f3468f4f0500909508f3eab3f5e87a3fe2ce5ee6c9be7505a51349"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "052dc978fb81a97acbfb621ffa8b7ea47489f29dbc7c13e5097e006c8d029412"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\policy_u7500.pt",
+    "bytes": 1224084,
+    "sha256": "f339c956a6de958ad6adc56961c3d0ebae343ac3ef657cb092a412580132a66e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\reward_u0.pt",
+    "bytes": 1223387,
+    "sha256": "4ced62d87981d765dd4b9980a75616c93aef863f5cc718b4a407335c754c3dbf"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\reward_u10000.pt",
+    "bytes": 1223463,
+    "sha256": "2331390585fa89fc625eca9faaca677b8afae05ad30b5a84027aea0688a3a6d3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\reward_u12500.pt",
+    "bytes": 1223463,
+    "sha256": "af6ca2d06ec99b35b51c029057b819e086d22c334603d6f7dcbaa327130a79b1"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\reward_u15000.pt",
+    "bytes": 1223463,
+    "sha256": "65aa7d772f7e5cd10fb5986f2477345ee024d3586be36ee05f9df32d9ad41da0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\reward_u17500.pt",
+    "bytes": 1223463,
+    "sha256": "227d524719a3857e3515452865c617ece7b3ca8cbe3afbbdf3d016cf4ce167bc"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\reward_u20000.pt",
+    "bytes": 1223463,
+    "sha256": "b6758852bd68cb7f2a0799e0a484f315f3493858ef5cb08182f1cd54bf69a044"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\reward_u2500.pt",
+    "bytes": 1223444,
+    "sha256": "0055b5b706ff43e4b35cee2b8c7b7e688af4b73719cbdd46d725c14b1f9247a9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\reward_u5000.pt",
+    "bytes": 1223444,
+    "sha256": "3ba71e927ef50c5261a7615c80f99c8212d47dfcdfffa8622fda4045b99f5af4"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s1\\reward_u7500.pt",
+    "bytes": 1223444,
+    "sha256": "64778c2c023af19d829eebaa74d28b1e7f1cafb71bf9d87282ad97cd82e0ac62"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\last.pt",
+    "bytes": 8151872,
+    "sha256": "776836b2caaa437a8f58efb3a2e28625d42370e974606def717b78167bd57ae4"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\policy_u10000.pt",
+    "bytes": 1224103,
+    "sha256": "d601a08be40b0d40e47ac3a70925a862df19e88104ead42ffec1117bd3c37976"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\policy_u12500.pt",
+    "bytes": 1224103,
+    "sha256": "a0d47fd5b9697e78b5333d1b66b747045157dd0099b6859e063a9dc2264335e2"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\policy_u15000.pt",
+    "bytes": 1224103,
+    "sha256": "f1f50916b36a9d68cb1f4b5ffc5096fbc3f1b76fdb93d5388d9fd2e531ebbf54"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\policy_u17500.pt",
+    "bytes": 1224103,
+    "sha256": "39c7e789693cd6133ce8e7fd567b9c6fe201432e7e736e34cf7338e0f8b2af96"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\policy_u20000.pt",
+    "bytes": 1224103,
+    "sha256": "c4a63e04d1dde704c17ce34c50c8e17cf47ef0fa495c4c753ccc797e22b2fdec"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "448fce6533b299da4ef32685f93e5367cc3c78a1d07dbe723b3e56249316c533"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "52917ca5cdbb7cb9cb7723691e9fe87279f4035a280fe72ff561c81736411979"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\policy_u7500.pt",
+    "bytes": 1224084,
+    "sha256": "3f60051c2daf68152ff4f638ad66c3bc080c423c670b26b777890897b61ab86e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\reward_u0.pt",
+    "bytes": 1223387,
+    "sha256": "4ced62d87981d765dd4b9980a75616c93aef863f5cc718b4a407335c754c3dbf"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\reward_u10000.pt",
+    "bytes": 1223463,
+    "sha256": "20befe79ec0344aeb70a9fa0617250985336df0dbe3017be1ff04c30384c8361"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\reward_u12500.pt",
+    "bytes": 1223463,
+    "sha256": "a79c3c8fad557c293f05427adb7f3fc5c2cfe93a33b6f4e4fe2c9a242f33bca0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\reward_u15000.pt",
+    "bytes": 1223463,
+    "sha256": "edfb3a29a1858d9c62aa60f59b7a0d3c95559e4652cd8bb29c5d6fe83ae807ea"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\reward_u17500.pt",
+    "bytes": 1223463,
+    "sha256": "3b167f2e2e05c4f33723243a6d9070d4d14eb049e7d0513212703497c3c2fb10"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\reward_u20000.pt",
+    "bytes": 1223463,
+    "sha256": "acdc55b5daff18e272190e80a39f030ca48549525c2896aca28f65b7383853e6"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\reward_u2500.pt",
+    "bytes": 1223444,
+    "sha256": "dd5106da6561e916019dce245a27f1e257c347480be8037c737c2fb78dfa6715"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\reward_u5000.pt",
+    "bytes": 1223444,
+    "sha256": "e9867ea52fd47f1da2b41519c4931f79093ebff1373a5ae32cacaf9c4f1cd3dd"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\refine\\tangent\\s2\\reward_u7500.pt",
+    "bytes": 1223444,
+    "sha256": "3568a954f2b6d1a6c34aa598d0babda6bef6830c7991b66b391b15b6c2e5c4da"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\last.pt",
+    "bytes": 6112832,
+    "sha256": "71f995fb313566a5c3dde1fc7fdcb6147b16576d3b206aeae9dc5e1cc3395a08"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u1000.pt",
+    "bytes": 1224084,
+    "sha256": "4861d6863e7ea28d91060f03056a2842a3ca685abfcc5de978f1fa153ba63314"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u1500.pt",
+    "bytes": 1224084,
+    "sha256": "2a73a3667d88fbc8d28cdd35d4c347f00af628d7f96d13cb4db40573679a173a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u2000.pt",
+    "bytes": 1224084,
+    "sha256": "908dd54825df2ec586c1e7050c128df730bcfec6b41b24ae260f0f1ae1cf1de9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u2023.pt",
+    "bytes": 1224084,
+    "sha256": "eec4006ccb3303bda6b9de674dcebd802414d18775989e8b67e66741b6b2ab9d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "cdd4d9535092c30a0b27685b224c614d18ec8e25c8e883c4310c17a85e3fb564"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u3000.pt",
+    "bytes": 1224084,
+    "sha256": "13163d9518ee55bef6e4e8946c41f3aeab3821ab393ae0b03cfd6abc2694ec54"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u3500.pt",
+    "bytes": 1224084,
+    "sha256": "15708634338bf50de5a6ccd3011045fc624caf2d591da1d7dba9b6807002b152"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u4000.pt",
+    "bytes": 1224084,
+    "sha256": "7f1b7d6bc6eb8dc0c86738194e14ce38d7c0c18c5ccf8406205d2adf6a8f73ad"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u4500.pt",
+    "bytes": 1224084,
+    "sha256": "6aeef92f9ffe1565c0a1f85edbf6a23d8c0ad3546296f9850513156636728ab0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u500.pt",
+    "bytes": 1224065,
+    "sha256": "2e093570993ac391dccb659fabc11b00cd710429b4a6acdde91cb5dc791d9164"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "030941ed73cb69c6b78ef1ecc020bd1c90236bbdb279bc7fb92a361f00d631b2"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u5500.pt",
+    "bytes": 1224084,
+    "sha256": "fb5b0542847f01608f4ba469b48a8f3ad73a4ada49e7212c7b9403cd19e69106"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u6000.pt",
+    "bytes": 1224084,
+    "sha256": "9c1da9a6d595d9c5ea78422962f5ef36843f61595cc239ff0f93fdaffb054e8e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u6500.pt",
+    "bytes": 1224084,
+    "sha256": "60ef565724e6878d5116c042d415b0dd8d720fcd017dc0ef3ba841c93b890f56"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s0\\policy_u7000.pt",
+    "bytes": 1224084,
+    "sha256": "4081fe996e063cbe73c4def42c3b3fa6a87d20d44e57299d1e028fd29f0bcbce"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\last.pt",
+    "bytes": 6110208,
+    "sha256": "659b96129fd1000604cb826efddad236b875527a1f22d205ac520200a8f80986"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u1000.pt",
+    "bytes": 1224084,
+    "sha256": "4861d6863e7ea28d91060f03056a2842a3ca685abfcc5de978f1fa153ba63314"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u1500.pt",
+    "bytes": 1224084,
+    "sha256": "2a73a3667d88fbc8d28cdd35d4c347f00af628d7f96d13cb4db40573679a173a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u2000.pt",
+    "bytes": 1224084,
+    "sha256": "908dd54825df2ec586c1e7050c128df730bcfec6b41b24ae260f0f1ae1cf1de9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u2023.pt",
+    "bytes": 1224084,
+    "sha256": "eec4006ccb3303bda6b9de674dcebd802414d18775989e8b67e66741b6b2ab9d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "e4eb2677c79c04a4997745b763ef3df429477d1354d1c735142e9cfa15e54f80"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u3000.pt",
+    "bytes": 1224084,
+    "sha256": "e53782cec9df4c4aa7c48e6474a453935e1f35f1aa3b019104aa001a23c2c6a7"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u3500.pt",
+    "bytes": 1224084,
+    "sha256": "d3887d992633f639e024e715e7e1da4e080a8af717217e928bec1da76e77fdd7"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u4000.pt",
+    "bytes": 1224084,
+    "sha256": "22a22807d75956a02da48e20d7f5ba7748129b48c0386c856954999facef447d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u4500.pt",
+    "bytes": 1224084,
+    "sha256": "3e8b510e2ddc247bc350fd65e06a9f98daf047dcf2ca8ae3977f6c732bd530fc"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u500.pt",
+    "bytes": 1224065,
+    "sha256": "2e093570993ac391dccb659fabc11b00cd710429b4a6acdde91cb5dc791d9164"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "d29cd1c5eca3a18b3a45870dac142b08dc2633ab72159861ba5c17a158004bca"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u5500.pt",
+    "bytes": 1224084,
+    "sha256": "454ce876965accb67501e306aa29cba53db90bf2e8e77f389db7cb2a7becebda"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u6000.pt",
+    "bytes": 1224084,
+    "sha256": "b877e86d383ee5e66e2ee5fa02b327157dab21d4ad0a0725f61407c9ad7f8619"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u6500.pt",
+    "bytes": 1224084,
+    "sha256": "0bbb75dc954d8804410f5bf1ab27a2e4b221c6de9ab4acb6327bc21b8e4e9f3f"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s1\\policy_u7000.pt",
+    "bytes": 1224084,
+    "sha256": "64d3009d131ef0a9eccdc61fbcbfb150400fbf201eef75b0894c91fdb73d3d28"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\last.pt",
+    "bytes": 6111744,
+    "sha256": "feb6e164e9eb10c30158e2ea9bc7d019a69bbdebebde331e1a09488c1f5db3d1"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u1000.pt",
+    "bytes": 1224084,
+    "sha256": "4861d6863e7ea28d91060f03056a2842a3ca685abfcc5de978f1fa153ba63314"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u1500.pt",
+    "bytes": 1224084,
+    "sha256": "2a73a3667d88fbc8d28cdd35d4c347f00af628d7f96d13cb4db40573679a173a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u2000.pt",
+    "bytes": 1224084,
+    "sha256": "908dd54825df2ec586c1e7050c128df730bcfec6b41b24ae260f0f1ae1cf1de9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u2023.pt",
+    "bytes": 1224084,
+    "sha256": "eec4006ccb3303bda6b9de674dcebd802414d18775989e8b67e66741b6b2ab9d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "cdbbcc9843e1860960030deba053274e51c05ea35097ffabd0a0a2941e2fecd2"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u3000.pt",
+    "bytes": 1224084,
+    "sha256": "bea3f296c5d36e694fae9828d1f030bd81bdf7e3ef8e1243da48f17e3100e2d0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u3500.pt",
+    "bytes": 1224084,
+    "sha256": "a45e9cc984d549fae108709b2f0b1e6c27a8798db62626005fe759884bd91cb7"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u4000.pt",
+    "bytes": 1224084,
+    "sha256": "d57af539e9c6d8fc6e450f9d2f693df7fb51f64421501c5f995cb32af8ecd288"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u4500.pt",
+    "bytes": 1224084,
+    "sha256": "8d2c3cda26cdb4bc77c18eb7cd174873e1d5f83ea0e3fb31a7f8e2e2f228e530"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u500.pt",
+    "bytes": 1224065,
+    "sha256": "2e093570993ac391dccb659fabc11b00cd710429b4a6acdde91cb5dc791d9164"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "398164701e875d3633c3425ea94ee9dcb0275fea4d3e78843ecaba209cd70c83"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u5500.pt",
+    "bytes": 1224084,
+    "sha256": "2e8d9cb3207021bd8167b3da5ad76659f43f04fd3ec54d619ca44a776a8d1cda"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u6000.pt",
+    "bytes": 1224084,
+    "sha256": "b7cdbfdee8b3831fa573f8c998eb44268a5df328580cc8aad9782d08b1f571a0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u6500.pt",
+    "bytes": 1224084,
+    "sha256": "9e3795c56eb5c3256130af384e848d862c98397868ae5c850d5f8219c6571474"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\critic_first\\s2\\policy_u7000.pt",
+    "bytes": 1224084,
+    "sha256": "4ce0828ab064cbf900ff0e6ab6c077a5c4a9e096198336f88d29f07ad1d89b4c"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\last.pt",
+    "bytes": 6111488,
+    "sha256": "1c5352d7bf5fcf20e2d9591b3a2cf431678c8dd01f5f2d0b07a5145659280817"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u1000.pt",
+    "bytes": 1224084,
+    "sha256": "4861d6863e7ea28d91060f03056a2842a3ca685abfcc5de978f1fa153ba63314"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u1023.pt",
+    "bytes": 1224084,
+    "sha256": "0be1d25d7955053db758023a4b52859b26b60cd6f318d29bd109a3b9f0e5baec"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u1500.pt",
+    "bytes": 1224084,
+    "sha256": "b83995a841e9c1d2f445d690722550784913ef9414bfbb448df472a8b6aedee5"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u2000.pt",
+    "bytes": 1224084,
+    "sha256": "795fc15820b043e3891244d4fbc2a1936f20261b18572ca31cfa001a9490f871"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "f722c4e666cc1be09689d2f4739518b88d06263c964332442b2850e517461183"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u3000.pt",
+    "bytes": 1224084,
+    "sha256": "ff9ffb615297074a6d338a0255a6491cfa527312621bdb4dca2d8b44e808d519"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u3500.pt",
+    "bytes": 1224084,
+    "sha256": "43c5f30262f97ad629c0b2600c2451949cb047f5db568712a732cc3f0911e37e"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u4000.pt",
+    "bytes": 1224084,
+    "sha256": "a6f13ec3dd65776fbe071cc9e8147e87911a2e5ba0cfaf06f7ef1df49c2608b8"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u4500.pt",
+    "bytes": 1224084,
+    "sha256": "4e218131990ca59985ae4decb916896d03ce4ffaea2efbba6259d989f269f8be"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u500.pt",
+    "bytes": 1224065,
+    "sha256": "2e093570993ac391dccb659fabc11b00cd710429b4a6acdde91cb5dc791d9164"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "7e7f47db4e7d91e19de8b54e9b29b57f90785f9810805f121af71b810d7b92f8"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u5500.pt",
+    "bytes": 1224084,
+    "sha256": "faca0bc692bd527e7dee8a7fe675729705918fcc0b9c8de9299b9ba296c8b4ab"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u6000.pt",
+    "bytes": 1224084,
+    "sha256": "2d931abad2c7a46a590242228055c48fe54d79008136af10f85bdc2ead93b8fb"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u6500.pt",
+    "bytes": 1224084,
+    "sha256": "4100a6f76d8d51b263a64ccd624c5ef8b3df3ccb9dd17536e6688783c9886f30"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s0\\policy_u7000.pt",
+    "bytes": 1224084,
+    "sha256": "fe03ad6b35f2a73827463e9bdd8adc258b4c7ed60bbcaaa6d9bae5eb54fb0676"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\last.pt",
+    "bytes": 6110912,
+    "sha256": "5dce700ae1b63d96e5fa8d28be35fc9f15a36f988d58f2579cce1d76feacb11b"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u1000.pt",
+    "bytes": 1224084,
+    "sha256": "4861d6863e7ea28d91060f03056a2842a3ca685abfcc5de978f1fa153ba63314"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u1023.pt",
+    "bytes": 1224084,
+    "sha256": "0be1d25d7955053db758023a4b52859b26b60cd6f318d29bd109a3b9f0e5baec"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u1500.pt",
+    "bytes": 1224084,
+    "sha256": "82ffdd4db253b5c28f8196f7c1d6bd7d65e58c8a3342c3b7d594101754ef15d0"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u2000.pt",
+    "bytes": 1224084,
+    "sha256": "9bbcb76591a208c27b4b143f8771992959a6ca1ca3175241b1529900e94ffb9d"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "4a3d0e39f100b4d5d7d1c3ed0c134ae71689a23b6b4693717f638c4f5fd3e566"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u3000.pt",
+    "bytes": 1224084,
+    "sha256": "80df210b10c7612b2a60849210400e559c7619cc9c7889f259a780feab8037ea"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u3500.pt",
+    "bytes": 1224084,
+    "sha256": "b6f3d9f826e970f0ad3959db6bb7932c4d27df37890f7d2b2873b678aaaef0e6"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u4000.pt",
+    "bytes": 1224084,
+    "sha256": "c62e21e8c51a693c509bba926c6b7db65235fd5957216ca1d9ca647a7b241a99"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u4500.pt",
+    "bytes": 1224084,
+    "sha256": "b951c16aee94b7a086241f163fadc57e6d77b380a5eacfba6ea3d391ab973cc6"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u500.pt",
+    "bytes": 1224065,
+    "sha256": "2e093570993ac391dccb659fabc11b00cd710429b4a6acdde91cb5dc791d9164"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "27e7cca6fb67de640477532ec28e19746019802dfcab046b53237c22c99ceacb"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u5500.pt",
+    "bytes": 1224084,
+    "sha256": "27b0f8c477bdf0611f8462b220c07c6c89138e0960f689e7bc290eb4851a419a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u6000.pt",
+    "bytes": 1224084,
+    "sha256": "10b4c72aa1802758504728e2f0b7ea5bb8d3b8b24a790827d4d242f7fcd692b6"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u6500.pt",
+    "bytes": 1224084,
+    "sha256": "ae18e281528424f9c01b5a4641e1ba92a39609b0785fe709c90f12d15c677c9a"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s1\\policy_u7000.pt",
+    "bytes": 1224084,
+    "sha256": "4cc915e63238a50b4a11a2df15c2f06dfeb4a7323946a3a1154df2fdf06ee5cd"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\last.pt",
+    "bytes": 6111808,
+    "sha256": "b53c24a2c11d2bf96c48e0f91d7d218d0d9d8f30303334d64dbd123c4907ea21"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u0.pt",
+    "bytes": 1224027,
+    "sha256": "59cd0d21eb9556a3cfd35572b14e11d160e339c40af6f070fdf71a882b07aab9"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u1000.pt",
+    "bytes": 1224084,
+    "sha256": "4861d6863e7ea28d91060f03056a2842a3ca685abfcc5de978f1fa153ba63314"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u1023.pt",
+    "bytes": 1224084,
+    "sha256": "0be1d25d7955053db758023a4b52859b26b60cd6f318d29bd109a3b9f0e5baec"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u1500.pt",
+    "bytes": 1224084,
+    "sha256": "f647f70230891a3bcd6d2b6fafdb02540b1a1c52d5e9b6734622c69f44a94e36"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u2000.pt",
+    "bytes": 1224084,
+    "sha256": "56a922a15037108df65c3a6e41d522190e25a5ab90fc70d71640bce906176f63"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u2500.pt",
+    "bytes": 1224084,
+    "sha256": "4437771baab767112a1da70a900f1f9bb546f501e6a47d702646238051c14656"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u3000.pt",
+    "bytes": 1224084,
+    "sha256": "710e81530f3893f0e723569de40fd6cedfca46ef181a90960d824feb5f884c54"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u3500.pt",
+    "bytes": 1224084,
+    "sha256": "2d3a3bb749a3feb7c5b815212d462bc45a1006b3a850da17f2a3adcd4251c8ff"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u4000.pt",
+    "bytes": 1224084,
+    "sha256": "cac453eea61c4c8805e52dd050a852c4a56f578f9b1f0397b3f6037a67db5d13"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u4500.pt",
+    "bytes": 1224084,
+    "sha256": "ed8576be4498dda208a27498f0684908d7f7e5c4e0e4700e9f76f5a336e34c71"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u500.pt",
+    "bytes": 1224065,
+    "sha256": "2e093570993ac391dccb659fabc11b00cd710429b4a6acdde91cb5dc791d9164"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u5000.pt",
+    "bytes": 1224084,
+    "sha256": "bfe6ee7027c26a47d777189f60a98547f54e27dbb1040975bd5b5b9dfbce5de3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u5500.pt",
+    "bytes": 1224084,
+    "sha256": "6a741929cda29927377335886425e3e4dbd37d6ced92e1ac1edc10f07a1f4f55"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u6000.pt",
+    "bytes": 1224084,
+    "sha256": "1594f40ffc7ae664f9597f9ba059b5704a8969d81e1e4f289a67bebafabbd1fa"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u6500.pt",
+    "bytes": 1224084,
+    "sha256": "9f08f852abbbb2fc200818286572764849b16e786e7498564a4e18223e5613d3"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_single_demo_controls_20261114\\warmup\\immediate\\s2\\policy_u7000.pt",
+    "bytes": 1224084,
+    "sha256": "c45526e17def86e6bfafe4411a9fee989078c98ed6e81884200412d70efbda28"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\bc400\\actor_updates_100.pt",
+    "bytes": 4978417,
+    "sha256": "2ce8b7a95f77be590e1bc044af52dcac903fcc221e7a64c57a86db73c6980952"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\bc400\\actor_updates_250.pt",
+    "bytes": 4978417,
+    "sha256": "1300f0a037d2d6bf33b59af194f55ed6ca7dfe886716d7b206e44f97ad766b89"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\bc400\\actor_updates_500.pt",
+    "bytes": 4978417,
+    "sha256": "15b6e40b471d255c8b4c560c78ee38c198517d067a2cbc8c8a52d4f35554e8d8"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\bc4000\\actor_updates_100.pt",
+    "bytes": 4978417,
+    "sha256": "c69febae01661f595f112361eab4d24f5a03788e0506354fefddfad844c983af"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\bc4000\\actor_updates_250.pt",
+    "bytes": 4978417,
+    "sha256": "48fb8b8a2ea93c8de5ecc4b7e468b8e9c889d476882d1ac88f58a554d7d66b50"
+  },
+  {
+    "source": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\bc4000\\actor_updates_500.pt",
+    "bytes": 4978417,
+    "sha256": "f6f035a7b6a437b2124b576749eb4d17aba9a53a7828bdab3988fa55f2e67944"
+  }
+]

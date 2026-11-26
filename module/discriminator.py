@@ -1,3 +1,5 @@
+from copy import deepcopy
+
 import torch
 import torch.nn as nn
 from torch.autograd import Variable, grad
@@ -5,7 +7,7 @@ from torch import distributions as pyd
 
 from .actor import SquashedNormal
 from .net import *
-from .rot import TruncatedNormal
+from .rot import ActorStd, TruncatedNormal
 
 
 class Discriminator(nn.Module):
@@ -118,37 +120,42 @@ class ShapedDiscriminator(nn.Module):
         gp = ((grad_norm - 1.0) ** 2).mean()
         return lambda_ * gp
 
-class ShapedStdDiscriminator(nn.Module):
+class ShapedStdDiscriminator(ActorStd):
     def __init__(self, repr_dim, action_dim, feature_dim, hidden_dim, scale=1, log_std_bounds=(-5, 2)):
-        super().__init__()
-
-        self.trunk = nn.Sequential(nn.Linear(repr_dim, feature_dim),
-                                   nn.LayerNorm(feature_dim), nn.Tanh())
-
-        self.policy = nn.Sequential(nn.Linear(feature_dim, hidden_dim),
-                                    nn.ReLU(inplace=True),
-                                    nn.Linear(hidden_dim, hidden_dim),
-                                    nn.ReLU(inplace=True),
-                                    nn.Linear(hidden_dim, 2 * action_dim))
-        self.apply(weight_init)
+        super().__init__(repr_dim, action_dim, feature_dim, hidden_dim, log_std_bounds)
         self.scale = scale
-        self.log_std_bounds = log_std_bounds
-        self.std = None
 
-    def forward(self, obs, action, exp=False):
-        h = self.trunk(obs)
+    @classmethod
+    def from_actor(cls, actor, scale=1):
+        """Copy BC weights without reinitialization or an extra nested network.
 
-        mu, log_std = self.policy(h).chunk(2, dim=-1)
-        mu = torch.tanh(mu)
-        log_std = torch.tanh(log_std)
-        log_std_min, log_std_max = self.log_std_bounds
-        log_std = log_std_min + 0.5 * (log_std_max - log_std_min) * (log_std + 1)
+        Keep the native trunk/policy state-dict keys, including any spectral
+        parametrizations, so existing ActorStd checkpoints remain compatible.
+        """
+        if not isinstance(actor, ActorStd):
+            raise TypeError("BC discriminator requires a CoPT ActorStd model.")
+        discriminator = cls.__new__(cls)
+        nn.Module.__init__(discriminator)
+        discriminator.trunk = deepcopy(actor.trunk)
+        discriminator.policy = deepcopy(actor.policy)
+        if hasattr(actor, 'observation_mean'):
+            discriminator.register_buffer('observation_mean', actor.observation_mean.detach().clone())
+            discriminator.register_buffer('observation_std', actor.observation_std.detach().clone())
+        discriminator.log_std_bounds = deepcopy(actor.log_std_bounds)
+        discriminator.action_distribution = getattr(actor, 'action_distribution', 'truncated')
+        discriminator.std_parameterization = getattr(actor, 'std_parameterization', 'tanh')
+        discriminator.scale, discriminator.std = scale, None
+        if getattr(actor, "fixed_std", None) is not None:
+            discriminator.fixed_std = float(actor.fixed_std)
+        discriminator.train(actor.training)
+        return discriminator
 
-        std = log_std.exp()
-        self.std = std.mean().item()
-        dist = TruncatedNormal(mu, std)
+    def forward(self, obs, action=None, exp=False):
+        # The policy and reward use exactly the same native BC distribution.
+        dist = super().forward(obs)
+        if action is None:
+            return dist
         log_prob = dist.log_prob(action).sum(-1, keepdim=True)
-
         if exp:
             return torch.exp(log_prob) * self.scale
         else:

@@ -35,8 +35,8 @@ class FOIL(object):
         reward_scale = 1 / action_dim
         self.discriminator = ShapedStdDiscriminator(obs_dim, action_dim, 50, 1024, scale=reward_scale).to(self.device)
 
-        self.critic = hydra.utils.instantiate(agent_cfg.critic_cfg, args=args).to(self.device)
-        self.critic_target = hydra.utils.instantiate(agent_cfg.critic_cfg, args=args).to(self.device)
+        self.critic = hydra.utils.instantiate(agent_cfg.critic_cfg, args=args, _recursive_=False).to(self.device)
+        self.critic_target = hydra.utils.instantiate(agent_cfg.critic_cfg, args=args, _recursive_=False).to(self.device)
         self.critic_target.load_state_dict(self.critic.state_dict())
 
         self.actor = ActorStd(obs_dim, action_dim, 50, 1024).to(self.device)

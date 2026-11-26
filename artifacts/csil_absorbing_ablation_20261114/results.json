@@ -1,0 +1,355 @@
+{
+  "budget": 10000,
+  "paired_seeds": [
+    0,
+    1,
+    2
+  ],
+  "episode": 987,
+  "absorbing_step_rewards": {
+    "zero": 0.0,
+    "absorbing": -1.0
+  },
+  "frozen_branch_rescoring": {
+    "input": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\branch_rollouts.csv",
+      "sha256": "0b94465d8872a514b0911f64452c570ff22c505672a14f280dff473dc65ea8f9"
+    },
+    "pairs": 16,
+    "recovery_pairs": 15,
+    "arms": {
+      "zero": {
+        "correct": 5,
+        "recovery_correct": 5
+      },
+      "absorbing": {
+        "correct": 8,
+        "recovery_correct": 8
+      }
+    }
+  },
+  "recovery": {
+    "0": {
+      "pairs": 12,
+      "improved_survival": 3,
+      "worse_survival": 0,
+      "q_preference_pairs": 1,
+      "zero": {
+        "survived": 0.2708333333333333,
+        "true_discounted": 167.5639599521697,
+        "forward": 180.01590641292862,
+        "length": 67.02083333333333,
+        "q_preference_hits": 1
+      },
+      "absorbing": {
+        "survived": 0.3958333333333333,
+        "true_discounted": 160.3475046487413,
+        "forward": 164.90390795838394,
+        "length": 71.95833333333333,
+        "q_preference_hits": 1
+      }
+    },
+    "1": {
+      "pairs": 12,
+      "improved_survival": 6,
+      "worse_survival": 0,
+      "q_preference_pairs": 6,
+      "zero": {
+        "survived": 0.0,
+        "true_discounted": 138.52630683986476,
+        "forward": 130.2054628810299,
+        "length": 53.333333333333336,
+        "q_preference_hits": 5
+      },
+      "absorbing": {
+        "survived": 0.4583333333333333,
+        "true_discounted": 199.88327188051463,
+        "forward": 214.16901040773962,
+        "length": 90.02083333333333,
+        "q_preference_hits": 3
+      }
+    },
+    "2": {
+      "pairs": 12,
+      "improved_survival": 0,
+      "worse_survival": 8,
+      "q_preference_pairs": 6,
+      "zero": {
+        "survived": 0.5,
+        "true_discounted": 212.2785183754144,
+        "forward": 239.4936025344996,
+        "length": 91.02083333333333,
+        "q_preference_hits": 6
+      },
+      "absorbing": {
+        "survived": 0.0625,
+        "true_discounted": 174.80076249575677,
+        "forward": 179.84452220693277,
+        "length": 72.72916666666667,
+        "q_preference_hits": 4
+      }
+    },
+    "all": {
+      "pairs": 36,
+      "improved_survival": 9,
+      "worse_survival": 8,
+      "q_preference_pairs": 13,
+      "zero": {
+        "survived": 0.2569444444444444,
+        "true_discounted": 172.78959505581628,
+        "forward": 183.23832394281936,
+        "length": 70.45833333333333,
+        "q_preference_hits": 12
+      },
+      "absorbing": {
+        "survived": 0.3055555555555556,
+        "true_discounted": 178.34384634167094,
+        "forward": 186.30581352435215,
+        "length": 78.23611111111111,
+        "q_preference_hits": 8
+      }
+    }
+  },
+  "endpoint": [
+    {
+      "arm": "zero",
+      "mode": "deterministic",
+      "seed": 0,
+      "return_mean": 382.8273099549264,
+      "forward_mean": 253.97180417186794,
+      "length_mean": 130.0,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "zero",
+      "mode": "deterministic",
+      "seed": 1,
+      "return_mean": 188.08166071678102,
+      "forward_mean": 103.70456694748638,
+      "length_mean": 85.5,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "zero",
+      "mode": "deterministic",
+      "seed": 2,
+      "return_mean": 293.15061192961315,
+      "forward_mean": 142.6160269844433,
+      "length_mean": 151.66666666666666,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "zero",
+      "mode": "deterministic",
+      "seed": "all",
+      "return_mean": 288.01986086710684,
+      "forward_mean": 166.76413270126588,
+      "length_mean": 122.38888888888889,
+      "early": 0,
+      "full": 0,
+      "count": 36
+    },
+    {
+      "arm": "zero",
+      "mode": "stochastic",
+      "seed": 0,
+      "return_mean": 401.66685393846734,
+      "forward_mean": 267.9148361458073,
+      "length_mean": 134.91666666666666,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "zero",
+      "mode": "stochastic",
+      "seed": 1,
+      "return_mean": 188.38984492225475,
+      "forward_mean": 103.93689826373081,
+      "length_mean": 85.58333333333333,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "zero",
+      "mode": "stochastic",
+      "seed": 2,
+      "return_mean": 294.4551004242589,
+      "forward_mean": 144.43561720220256,
+      "length_mean": 151.16666666666666,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "zero",
+      "mode": "stochastic",
+      "seed": "all",
+      "return_mean": 294.837266428327,
+      "forward_mean": 172.09578387058025,
+      "length_mean": 123.88888888888889,
+      "early": 0,
+      "full": 0,
+      "count": 36
+    },
+    {
+      "arm": "absorbing",
+      "mode": "deterministic",
+      "seed": 0,
+      "return_mean": 298.1278839162938,
+      "forward_mean": 146.0389742430698,
+      "length_mean": 153.16666666666666,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "absorbing",
+      "mode": "deterministic",
+      "seed": 1,
+      "return_mean": 518.677999008744,
+      "forward_mean": 125.76007425249476,
+      "length_mean": 394.3333333333333,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "absorbing",
+      "mode": "deterministic",
+      "seed": 2,
+      "return_mean": 216.58956713062287,
+      "forward_mean": 116.78372826842225,
+      "length_mean": 100.91666666666667,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "absorbing",
+      "mode": "deterministic",
+      "seed": "all",
+      "return_mean": 344.4651500185536,
+      "forward_mean": 129.52759225466227,
+      "length_mean": 216.13888888888889,
+      "early": 0,
+      "full": 0,
+      "count": 36
+    },
+    {
+      "arm": "absorbing",
+      "mode": "stochastic",
+      "seed": 0,
+      "return_mean": 296.773237899356,
+      "forward_mean": 145.9544009330732,
+      "length_mean": 151.91666666666666,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "absorbing",
+      "mode": "stochastic",
+      "seed": 1,
+      "return_mean": 537.5849517806745,
+      "forward_mean": 246.92439348619493,
+      "length_mean": 292.0,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "absorbing",
+      "mode": "stochastic",
+      "seed": 2,
+      "return_mean": 215.22277080953134,
+      "forward_mean": 115.66879400498114,
+      "length_mean": 100.66666666666667,
+      "early": 0,
+      "full": 0,
+      "count": 12
+    },
+    {
+      "arm": "absorbing",
+      "mode": "stochastic",
+      "seed": "all",
+      "return_mean": 349.8603201631872,
+      "forward_mean": 169.5158628080831,
+      "length_mean": 181.52777777777777,
+      "early": 0,
+      "full": 0,
+      "count": 36
+    }
+  ],
+  "restore_verified": {
+    "observation_max_error": 0.0,
+    "integration_max_error": 0.0,
+    "reward_equal": true,
+    "terminal_and_clock_equal": true
+  },
+  "checkpoints": [
+    {
+      "arm": "zero",
+      "seed": 0,
+      "checkpoint": {
+        "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s0\\last.pt",
+        "sha256": "085b3e0ae9142339be2ac0a532d0922dd91a687763ab7efd10c3db49615d8423"
+      }
+    },
+    {
+      "arm": "absorbing",
+      "seed": 0,
+      "checkpoint": {
+        "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s0\\last.pt",
+        "sha256": "4a48a943209a278330445dccaa73ab84b9bf234d3e6c29895b569ee6372e7c6f"
+      }
+    },
+    {
+      "arm": "zero",
+      "seed": 1,
+      "checkpoint": {
+        "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s1\\last.pt",
+        "sha256": "55dafa804f6963f9559151e7dbae2f99f1563d8d5f838dac50c25347c8966724"
+      }
+    },
+    {
+      "arm": "absorbing",
+      "seed": 1,
+      "checkpoint": {
+        "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s1\\last.pt",
+        "sha256": "f31ca5b79b1b19f76601307a21bb6c6442c5adea25ac34ac8d1944ec933325f3"
+      }
+    },
+    {
+      "arm": "zero",
+      "seed": 2,
+      "checkpoint": {
+        "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\zero\\s2\\last.pt",
+        "sha256": "b08710dc98f8a3faba6eaef979bd0857cde596dd84d4374489486b5f12b8fc1b"
+      }
+    },
+    {
+      "arm": "absorbing",
+      "seed": 2,
+      "checkpoint": {
+        "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_absorbing_ablation_20261114\\absorbing\\s2\\last.pt",
+        "sha256": "ca9e2bc2d7a0809f85002e3fc9db098a3c7c8d7e26dca9041602c452daf8a104"
+      }
+    }
+  ],
+  "source": {
+    "path": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\analyze_csil_absorbing_ablation.py",
+    "sha256": "28b2b4649b0bca6ebf030a1ac0d34c12d769b61f9ab6881a0b0f304753a41617"
+  },
+  "protocol": {
+    "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s0\\protocol.json",
+    "sha256": "9fa310692cf022c948bfe9d11dd07c81ed65712fb4cf016f7476c6e342bba9ba"
+  }
+}

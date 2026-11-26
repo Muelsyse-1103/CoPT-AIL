@@ -1,0 +1,9 @@
+# Separate from the upstream Python 3.7 / gym / DMC environment.
+# On RTX 50-series, install the matching CUDA wheel first (see README.fixed-reward.zh-CN.md).
+torch>=2.3,<3
+numpy>=1.26,<3
+gymnasium[mujoco]>=1.2,<1.3
+mujoco>=3.3,<3.4
+stable-baselines3>=2.7,<2.8
+hydra-core==1.3.2
+pytest>=8,<10

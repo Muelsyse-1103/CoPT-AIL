@@ -1,0 +1,284 @@
+{
+  "verified": true,
+  "snapshots": 24,
+  "episodes": 288,
+  "branches": 32,
+  "coverage": [
+    {
+      "arm": "bc4000",
+      "group": "all",
+      "coverage": "near",
+      "states": 55024,
+      "state_fraction": 0.9917093216062288,
+      "mean_reward": -0.2743192093658632,
+      "negative_fraction": 0.41861733061936607,
+      "below_minus_five": 0.021190753125908693,
+      "negative_mass_share": 0.9939718974140787
+    },
+    {
+      "arm": "bc4000",
+      "group": "all",
+      "coverage": "far",
+      "states": 460,
+      "state_fraction": 0.008290678393771178,
+      "mean_reward": -0.33643630068931407,
+      "negative_fraction": 0.5934782608695652,
+      "below_minus_five": 0.008695652173913044,
+      "negative_mass_share": 0.006028102585921387
+    },
+    {
+      "arm": "bc4000",
+      "group": "best40k",
+      "coverage": "near",
+      "states": 10570,
+      "state_fraction": 0.99933818663137,
+      "mean_reward": -0.9086079502504565,
+      "negative_fraction": 0.629422894985809,
+      "below_minus_five": 0.038126773888363295,
+      "negative_mass_share": 0.9979917399706112
+    },
+    {
+      "arm": "bc4000",
+      "group": "best40k",
+      "coverage": "far",
+      "states": 7,
+      "state_fraction": 0.0006618133686300463,
+      "mean_reward": -3.5651114838463918,
+      "negative_fraction": 1.0,
+      "below_minus_five": 0.42857142857142855,
+      "negative_mass_share": 0.002008260029388829
+    },
+    {
+      "arm": "bc400",
+      "group": "all",
+      "coverage": "near",
+      "states": 39955,
+      "state_fraction": 0.9621451104100947,
+      "mean_reward": 0.08151618926456436,
+      "negative_fraction": 0.35494931798273055,
+      "below_minus_five": 0.0005255912902014766,
+      "negative_mass_share": 0.9458482445780759
+    },
+    {
+      "arm": "bc400",
+      "group": "all",
+      "coverage": "far",
+      "states": 1572,
+      "state_fraction": 0.03785488958990536,
+      "mean_reward": -0.07236648731780083,
+      "negative_fraction": 0.4446564885496183,
+      "below_minus_five": 0.0,
+      "negative_mass_share": 0.05415175542192406
+    },
+    {
+      "arm": "bc400",
+      "group": "best40k",
+      "coverage": "near",
+      "states": 10722,
+      "state_fraction": 0.9623047926763597,
+      "mean_reward": -0.1371074779561112,
+      "negative_fraction": 0.5177205745196791,
+      "below_minus_five": 0.0005595970900951316,
+      "negative_mass_share": 0.9318166631125856
+    },
+    {
+      "arm": "bc400",
+      "group": "best40k",
+      "coverage": "far",
+      "states": 420,
+      "state_fraction": 0.03769520732364028,
+      "mean_reward": -0.7407729991445584,
+      "negative_fraction": 1.0,
+      "below_minus_five": 0.0,
+      "negative_mass_share": 0.06818333688741438
+    }
+  ],
+  "action_density": [
+    {
+      "arm": "bc4000",
+      "seed": 1,
+      "step": 40000,
+      "states": 10577,
+      "logged_mean": -0.9103660598028033,
+      "bc_mean_action_score": 0.8360493779182434,
+      "near_action_score_gain": 1.744846642050483
+    },
+    {
+      "arm": "bc400",
+      "seed": 0,
+      "step": 40000,
+      "states": 11142,
+      "logged_mean": -0.15986277493144307,
+      "bc_mean_action_score": 0.24532964825630188,
+      "near_action_score_gain": 0.38850572294852903
+    },
+    {
+      "arm": "bc400",
+      "seed": 1,
+      "step": 50000,
+      "states": 1377,
+      "logged_mean": 0.5292094874845793,
+      "bc_mean_action_score": 0.2538914382457733,
+      "near_action_score_gain": -0.2740529904302147
+    }
+  ],
+  "branch_summary": [
+    {
+      "arm": "bc4000",
+      "method": "soft_return",
+      "valid_pairs": 16,
+      "agree": 5,
+      "agreement": 0.3125,
+      "health_preference_pairs": 15,
+      "favors_shorter_less_healthy": 10
+    },
+    {
+      "arm": "bc4000",
+      "method": "floor0",
+      "valid_pairs": 16,
+      "agree": 8,
+      "agreement": 0.5,
+      "health_preference_pairs": 15,
+      "favors_shorter_less_healthy": 7
+    },
+    {
+      "arm": "bc4000",
+      "method": "coverage_mix",
+      "valid_pairs": 16,
+      "agree": 5,
+      "agreement": 0.3125,
+      "health_preference_pairs": 15,
+      "favors_shorter_less_healthy": 10
+    },
+    {
+      "arm": "bc4000",
+      "method": "raw_terminal",
+      "valid_pairs": 16,
+      "agree": 5,
+      "agreement": 0.3125,
+      "health_preference_pairs": 15,
+      "favors_shorter_less_healthy": 10
+    },
+    {
+      "arm": "bc4000",
+      "method": "coverage_mix_terminal",
+      "valid_pairs": 16,
+      "agree": 7,
+      "agreement": 0.4375,
+      "health_preference_pairs": 15,
+      "favors_shorter_less_healthy": 8
+    },
+    {
+      "arm": "bc400",
+      "method": "soft_return",
+      "valid_pairs": 12,
+      "agree": 6,
+      "agreement": 0.5,
+      "health_preference_pairs": 8,
+      "favors_shorter_less_healthy": 6
+    },
+    {
+      "arm": "bc400",
+      "method": "floor0",
+      "valid_pairs": 12,
+      "agree": 4,
+      "agreement": 0.3333333333333333,
+      "health_preference_pairs": 8,
+      "favors_shorter_less_healthy": 8
+    },
+    {
+      "arm": "bc400",
+      "method": "coverage_mix",
+      "valid_pairs": 12,
+      "agree": 4,
+      "agreement": 0.3333333333333333,
+      "health_preference_pairs": 8,
+      "favors_shorter_less_healthy": 8
+    },
+    {
+      "arm": "bc400",
+      "method": "raw_terminal",
+      "valid_pairs": 12,
+      "agree": 6,
+      "agreement": 0.5,
+      "health_preference_pairs": 8,
+      "favors_shorter_less_healthy": 6
+    },
+    {
+      "arm": "bc400",
+      "method": "coverage_mix_terminal",
+      "valid_pairs": 12,
+      "agree": 7,
+      "agreement": 0.5833333333333334,
+      "health_preference_pairs": 8,
+      "favors_shorter_less_healthy": 5
+    },
+    {
+      "arm": "pooled",
+      "method": "soft_return",
+      "valid_pairs": 28,
+      "agree": 11,
+      "agreement": 0.39285714285714285,
+      "health_preference_pairs": 23,
+      "favors_shorter_less_healthy": 16
+    },
+    {
+      "arm": "pooled",
+      "method": "floor0",
+      "valid_pairs": 28,
+      "agree": 12,
+      "agreement": 0.42857142857142855,
+      "health_preference_pairs": 23,
+      "favors_shorter_less_healthy": 15
+    },
+    {
+      "arm": "pooled",
+      "method": "coverage_mix",
+      "valid_pairs": 28,
+      "agree": 9,
+      "agreement": 0.32142857142857145,
+      "health_preference_pairs": 23,
+      "favors_shorter_less_healthy": 18
+    },
+    {
+      "arm": "pooled",
+      "method": "raw_terminal",
+      "valid_pairs": 28,
+      "agree": 11,
+      "agreement": 0.39285714285714285,
+      "health_preference_pairs": 23,
+      "favors_shorter_less_healthy": 16
+    },
+    {
+      "arm": "pooled",
+      "method": "coverage_mix_terminal",
+      "valid_pairs": 28,
+      "agree": 14,
+      "agreement": 0.5,
+      "health_preference_pairs": 23,
+      "favors_shorter_less_healthy": 13
+    }
+  ],
+  "source": {
+    "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\summarize_probe.py",
+    "sha256": "baf17775c8dc34c69c9fe67a8c6b03f764c4fe0197c400b1a728fb1e7b2dbb67"
+  },
+  "outputs": [
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\coverage_strata.csv",
+      "sha256": "29ac6eb6802d5f9926ce09901a071d8a7a171d380795fb8aafcfad4cfcab2b8c"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\same_state_bc_action_scores.csv",
+      "sha256": "f00ee448754d47e1914f62eb7f5e05dd928796bcc3e4f54238f133a4b5d7c54f"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\branch_summary.csv",
+      "sha256": "f03496625b99e9b781e18628e042e30c22bf5a1994ee49bb4ffa90f34c66562f"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_reward_50k_audit_20261114\\reward_vs_true.png",
+      "sha256": "f3c591c080518c8dced720d29a6e744228de107a0566b9827272da28cc440c1b"
+    }
+  ]
+}

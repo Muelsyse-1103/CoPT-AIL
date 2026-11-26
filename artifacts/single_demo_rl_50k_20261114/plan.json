@@ -1,0 +1,276 @@
+{
+  "source": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114",
+  "jobs": {
+    "bc4000": {
+      "0": {
+        "last.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s0\\last.pt",
+          "sha256": "6751bb2c179fd2b394a4f961fa8bb121bcb7026670f0c8d7f7ae5ffe5eec6c59"
+        },
+        "protocol.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s0\\protocol.json",
+          "sha256": "9fa310692cf022c948bfe9d11dd07c81ed65712fb4cf016f7476c6e342bba9ba"
+        },
+        "summary.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s0\\summary.json",
+          "sha256": "46eb4e775dfbeacc7115327937fe3834e4a0bec196c6c945261fb54bdb1d30bd"
+        },
+        "policy.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s0\\policy.pt",
+          "sha256": "e9a1030b982aa4a4ccd62b1612617524d218aa0ed6b1a038dab72f1a84517f80"
+        }
+      },
+      "1": {
+        "last.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s1\\last.pt",
+          "sha256": "e32ce26339dc81dc181376b9a547ad47dee9f52fa9f2d464437c6a162d332387"
+        },
+        "protocol.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s1\\protocol.json",
+          "sha256": "7c4151d0611442d03ff2d1f56f9a7a3034b7b0f28eda77daa168615171688c7c"
+        },
+        "summary.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s1\\summary.json",
+          "sha256": "3bcb79fe791bf18d37181765d2665d3ac09998588d6c91ec906c3571a779a7f3"
+        },
+        "policy.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s1\\policy.pt",
+          "sha256": "7614c1e81929991d65c04ea5a9ee9ce91c69b5cc949d276849974c2d024a712e"
+        }
+      },
+      "2": {
+        "last.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\last.pt",
+          "sha256": "fae05bf1d64c1e06c41a1471506612258e27453709a17471d30e16c34773c527"
+        },
+        "protocol.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\protocol.json",
+          "sha256": "13b899354a66883c757668953bb2629b2a274e8378e23c14084ace47173e7d22"
+        },
+        "summary.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\summary.json",
+          "sha256": "c3d177580f26747786859b7b09d9c7e5d03d66012e69df25d7b37c04df46a73b"
+        },
+        "policy.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\policy.pt",
+          "sha256": "05ee0e48dbc5c92ce13f0b484e63c61a893909478999d07c461d66ef0d1107d5"
+        }
+      }
+    },
+    "bc400": {
+      "0": {
+        "last.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s0\\last.pt",
+          "sha256": "4477996a596a65c1dae42e1781977e6e5483f19feb25f45db32400329e461360"
+        },
+        "protocol.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s0\\protocol.json",
+          "sha256": "4bd0e39e9ab7a2bcf118ac9666de4b1e5aae87d1dc3b406b95f2e63c1ea1d248"
+        },
+        "summary.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s0\\summary.json",
+          "sha256": "1241c468406345d251375a4702f2d41242f0e99533230c882aa1ba223f9dae4f"
+        },
+        "policy.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s0\\policy.pt",
+          "sha256": "9f0c4572874d1a8dea65acceead30a20f3b909cac267583069f495c5e29a80c0"
+        }
+      },
+      "1": {
+        "last.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s1\\last.pt",
+          "sha256": "473079c4e6c0fce8095983e40d34a43471d80dbf16ae3e0b1ce87c927b082a3d"
+        },
+        "protocol.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s1\\protocol.json",
+          "sha256": "a19844ad461a4b846db4376964bdc9587208068fa80601a38fe172f3bd30d519"
+        },
+        "summary.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s1\\summary.json",
+          "sha256": "99f643312087d250fd77284c93f27d9ffcf3c06688dd90c3a1ac2acbf7ff11c5"
+        },
+        "policy.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s1\\policy.pt",
+          "sha256": "6e09d0fbb833795b169862004386b2c782324ac5d3794a5d9dcb37288649dfdf"
+        }
+      },
+      "2": {
+        "last.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s2\\last.pt",
+          "sha256": "b45c013d74486a5f5bebaddd97ac5dae7e035c59c9396594de8a1f6c23d9061a"
+        },
+        "protocol.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s2\\protocol.json",
+          "sha256": "b302a06b03ff9df8b94edf9c368fbeddfc7ae83a024b4730b81df549601ea687"
+        },
+        "summary.json": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s2\\summary.json",
+          "sha256": "fcf7682a0cb5ef328c1ca66b5aa345540025026b54143a479bc9a6dee13273ca"
+        },
+        "policy.pt": {
+          "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s2\\policy.pt",
+          "sha256": "d9873d0b074a12821d4a7f1a4b812f42fe7855caa85b882a3b7f2126a4861e7c"
+        }
+      }
+    }
+  },
+  "smoke": false,
+  "episode": 987,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "start": 30000,
+  "target": 50000,
+  "interval": 5000,
+  "eval_seed": 73000,
+  "eval_count": 8,
+  "confirm_seed": 76000,
+  "confirm_count": 12,
+  "simulator": "One fresh reset at the continuation boundary for both arms; old checkpoints omit simulator state.",
+  "inputs": [
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\continue_single_demo_reward_rl.py",
+      "sha256": "feeaeeadbd6b8a36e0abb2aff5d6d3eee33127d7300c0017b7966a48a6ded108"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\experts\\Hopper-v5.npz",
+      "sha256": "984cb054cb78cb986e23122a745ca0b91dd2779978f449366422676de3635ffd"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+      "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s0\\last.pt",
+      "sha256": "6751bb2c179fd2b394a4f961fa8bb121bcb7026670f0c8d7f7ae5ffe5eec6c59"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s0\\protocol.json",
+      "sha256": "9fa310692cf022c948bfe9d11dd07c81ed65712fb4cf016f7476c6e342bba9ba"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s0\\summary.json",
+      "sha256": "46eb4e775dfbeacc7115327937fe3834e4a0bec196c6c945261fb54bdb1d30bd"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s0\\policy.pt",
+      "sha256": "e9a1030b982aa4a4ccd62b1612617524d218aa0ed6b1a038dab72f1a84517f80"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s1\\last.pt",
+      "sha256": "e32ce26339dc81dc181376b9a547ad47dee9f52fa9f2d464437c6a162d332387"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s1\\protocol.json",
+      "sha256": "7c4151d0611442d03ff2d1f56f9a7a3034b7b0f28eda77daa168615171688c7c"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s1\\summary.json",
+      "sha256": "3bcb79fe791bf18d37181765d2665d3ac09998588d6c91ec906c3571a779a7f3"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s1\\policy.pt",
+      "sha256": "7614c1e81929991d65c04ea5a9ee9ce91c69b5cc949d276849974c2d024a712e"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\last.pt",
+      "sha256": "fae05bf1d64c1e06c41a1471506612258e27453709a17471d30e16c34773c527"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\protocol.json",
+      "sha256": "13b899354a66883c757668953bb2629b2a274e8378e23c14084ace47173e7d22"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\summary.json",
+      "sha256": "c3d177580f26747786859b7b09d9c7e5d03d66012e69df25d7b37c04df46a73b"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\policy.pt",
+      "sha256": "05ee0e48dbc5c92ce13f0b484e63c61a893909478999d07c461d66ef0d1107d5"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s0\\last.pt",
+      "sha256": "4477996a596a65c1dae42e1781977e6e5483f19feb25f45db32400329e461360"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s0\\protocol.json",
+      "sha256": "4bd0e39e9ab7a2bcf118ac9666de4b1e5aae87d1dc3b406b95f2e63c1ea1d248"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s0\\summary.json",
+      "sha256": "1241c468406345d251375a4702f2d41242f0e99533230c882aa1ba223f9dae4f"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s0\\policy.pt",
+      "sha256": "9f0c4572874d1a8dea65acceead30a20f3b909cac267583069f495c5e29a80c0"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s1\\last.pt",
+      "sha256": "473079c4e6c0fce8095983e40d34a43471d80dbf16ae3e0b1ce87c927b082a3d"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s1\\protocol.json",
+      "sha256": "a19844ad461a4b846db4376964bdc9587208068fa80601a38fe172f3bd30d519"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s1\\summary.json",
+      "sha256": "99f643312087d250fd77284c93f27d9ffcf3c06688dd90c3a1ac2acbf7ff11c5"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s1\\policy.pt",
+      "sha256": "6e09d0fbb833795b169862004386b2c782324ac5d3794a5d9dcb37288649dfdf"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s2\\last.pt",
+      "sha256": "b45c013d74486a5f5bebaddd97ac5dae7e035c59c9396594de8a1f6c23d9061a"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s2\\protocol.json",
+      "sha256": "b302a06b03ff9df8b94edf9c368fbeddfc7ae83a024b4730b81df549601ea687"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s2\\summary.json",
+      "sha256": "fcf7682a0cb5ef328c1ca66b5aa345540025026b54143a479bc9a6dee13273ca"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\early_reward\\rl\\candidate\\s2\\policy.pt",
+      "sha256": "d9873d0b074a12821d4a7f1a4b812f42fe7855caa85b882a3b7f2126a4861e7c"
+    }
+  ],
+  "code_hashes": {
+    "module/coherent.py": "cc952df05200ec385278f3bef8f59c1a97e58a81c91f96d826ad279093ce1714",
+    "agent/coherent.py": "7fde124ecaf39b8e5b0b1c07075d497f24d86050eea8cc75b05dc75700779a77",
+    "scripts/csil_experiment.py": "bc4a3cb87f40f3591175f3e97df2745274c2038ceaef95dd4816dbc590ce8179",
+    "module/rot.py": "2ecdd986d2dd18bb9ad6f16f8ee7d75e056c70efeb834ea59a0938fe5be42412",
+    "module/critic.py": "a5812c38552ecd5be9af7f33a80234bf92251e17c9e0a5a391f86d0a325f521c",
+    "module/net.py": "7d05ca636fe3c06f928775bb8d75983f403d22c1abc6c5307a6e4f4af5dbff21",
+    "dataset/bc_dataset.py": "1a0899eee2427bbdb3b349a8b40f4a1c39c74bce5aba1fe1d317ccdd83b34217",
+    "wrappers/fixed_bc_wrapper.py": "84aba3d281c1dd288e99d590aa4aaf0314a24dd83f9a067b142aebfc7465823b",
+    "train_fixed_bc.py": "02e4c09a0400f6ffd13509b24fe1a23c2f28bc073e687cddeba6d8b131e0d848",
+    "conf/fixed_bc.yaml": "5ce4399652a4f56892bd33b48ec7be350fab6e1abc9aa54129ca0cce91671681",
+    "conf/fixed_bc_repaired.yaml": "d8e80217fc268913d12a7fa599e4e9a083379fcd6ee47863ed94bece647fe617",
+    "conf/fixed_csil.yaml": "24f49577a96ccfd5a797f9f24e3ac63fa135e156e7d829eb5bd2a83512721328",
+    "conf/agent/bc.yaml": "ef726b5b9200cb4faf98a594e300c19dc18524f2f41c8164b3fc481584f0133d",
+    "conf/env/hopper.yaml": "260fcc35dcb6dbebe0ff1434ce25a0c5d8f607afb06b19552236f39d3eb28619",
+    "csil_reference/__init__.py": "e912c0ca0eb5ff267f7ab04cef01a5d7f5de0cc8fc4f1c6281fd0c9c32710eaa",
+    "csil_reference/models.py": "7521c5b976089b785c317cb747910b24393e0a75ff1a99970ede4159db4c17ed",
+    "csil_reference/learner.py": "268e94dede90b212f78f72e38308316a0e29e173b7fcb737cdec0e395d8aed69",
+    "csil_reference/experiment.py": "e9986b36ac9a4ebb9b262b9366a5a8a91a69c14aaa5e83b740ddf58876bd5b3c",
+    "csil_reference/suite.py": "39741b3a1f1db06a3129733605ef469b77abacd7baa2f985f37ee757f382a777",
+    "scripts/run_csil_reference.py": "6b61992216c39965cc73f38fecc368161000657d4098c2979319b8a40f01cb14",
+    "scripts/launch/run_csil_reference.sh": "36d330f921aa1dc8c77ed5caf48c3a06566505efbe7e9058e03d0bda8640d3f9",
+    "conf/csil_reference.yaml": "11e90225f9f6779f678a5315eafaa00018f79b11d08adfbe74cf0df0136b3373",
+    "reward_benchmark/__init__.py": "c89806fe85ba77d8407b252367e5f5bf84ec9d22f7434657fdc91f21cd137938",
+    "reward_benchmark/common.py": "ce2231bb012184503b2d16049c69c80f35dca3edb913a3918587bf0596955577",
+    "reward_benchmark/learner.py": "78555e3681dbd6478864dca1042cd3954d0c07acb7c29ae28e487ad8a70eacb9",
+    "reward_benchmark/metrics.py": "fef3ad9ce74f4e24b9a0fe6ed020735a0585aa1166d81f65fe307d21cfc9bde4",
+    "reward_benchmark/pool.py": "6e5ad32d4f3757d0e20bc3de4fcc6195cd38097c2cfe780f79da23c88586175f",
+    "reward_benchmark/report.py": "ed6aad0f38e4a869c004388081540f269a416bc13394c400e4fce1e461759f2e",
+    "reward_benchmark/rl.py": "c230132ee60c3953cea867eaf8f9c471bc9a519b54419d06f191c5c3a9ddc962",
+    "reward_benchmark/scoring.py": "5ca04e7ea3f229e0f428d160b948b800ac48bdad884197f39c83b0b784f87b68",
+    "scripts/run_reward_benchmark.py": "ef73d20ceb3f0083fc86f8f7f05e5f82f00fde123678ab28531e2d55ee6e5eab"
+  },
+  "signature": "64617a6c6d9c635144a24c43b6aa0f0f5fd3d86761c76442f848026a2a4c7e7c"
+}

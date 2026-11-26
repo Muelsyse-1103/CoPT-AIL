@@ -1,0 +1,351 @@
+{
+  "signature": "82a3a8c3f52a9379f361ce8282918abf30b539aef9c039851e0f67d8edfb4fd8",
+  "native": {
+    "format": "copt-csil-reference-study-v1",
+    "config": {
+      "agent": {
+        "name": "bc",
+        "_target_": "agent.bc.BC",
+        "obs_dim": 11,
+        "action_dim": 3,
+        "actor_cfg": {
+          "_target_": "module.actor.DiagGaussianActor",
+          "obs_dim": 11,
+          "action_dim": 3,
+          "hidden_dim": 512,
+          "hidden_depth": 2,
+          "log_std_bounds": [
+            -5,
+            2
+          ]
+        },
+        "actor_lr": 0.0003,
+        "actor_betas": [
+          0.9,
+          0.999
+        ],
+        "actor_update_frequency": 1,
+        "update_per_step": 1,
+        "learn_temp": false,
+        "vdice_actor": false,
+        "bc_pre_mse_coef": 0.1,
+        "bc_feature_dim": 50,
+        "bc_hidden_dim": 1024,
+        "bc_observation_mode": "standardized",
+        "bc_objective": "current",
+        "bc_loss_scale": 1.0,
+        "bc_audit_interval": 0,
+        "action_distribution": "squashed",
+        "std_parameterization": "clamp",
+        "fixed_std": 0.1,
+        "max_grad_norm": null,
+        "log_std_bounds": [
+          -5.0,
+          2.0
+        ]
+      },
+      "diag_gaussian_actor": {
+        "_target_": "module.actor.DiagGaussianActor",
+        "obs_dim": 11,
+        "action_dim": 3,
+        "hidden_dim": 512,
+        "hidden_depth": 2,
+        "log_std_bounds": [
+          -5,
+          2
+        ]
+      },
+      "env": {
+        "id": "Hopper-v5",
+        "kwargs": {},
+        "max_episode_steps": 1000
+      },
+      "stage": "all",
+      "seed": 1,
+      "device": "cpu",
+      "torch_threads": 1,
+      "gamma": 0.99,
+      "train": {
+        "batch": 256
+      },
+      "expert": {
+        "path": "E:\\RL\\RLHF\\CoPT-AIL\\experts\\Hopper-v5.npz",
+        "demos": 1,
+        "seed": 0,
+        "allow_smoke": false
+      },
+      "bc": {
+        "epochs": 100,
+        "objective": "faithful",
+        "updates": 12000,
+        "snapshots": [
+          400,
+          800,
+          1200,
+          1600,
+          2500,
+          4000,
+          8000,
+          12000
+        ],
+        "entropy_floor": null,
+        "entropy_patience": 50,
+        "min_updates": 200,
+        "log_every": 400,
+        "checkpoint_every": 400,
+        "calibrate_from": null,
+        "learning_rate": 0.001,
+        "sampler": "replacement"
+      },
+      "reward": {
+        "per_action_dim": true,
+        "mode": "raw",
+        "offset": 0.0,
+        "constant": null,
+        "scale": 0.01,
+        "prior": "uniform"
+      },
+      "ppo": {
+        "steps": 1000000,
+        "n_envs": 1,
+        "n_steps": 2048,
+        "batch_size": 256,
+        "n_epochs": 10,
+        "learning_rate": 0.0003,
+        "ent_coef": 0.0,
+        "gae_lambda": 0.95,
+        "clip_range": 0.2,
+        "checkpoint_interval": 50000,
+        "log_std_init": -1.2039728043259361
+      },
+      "eval": {
+        "episodes": 8,
+        "interval": 2500,
+        "seed": 73000
+      },
+      "holdout": null,
+      "csil": {
+        "architecture": "hetstat",
+        "hidden_sizes": [
+          256,
+          256
+        ],
+        "bottleneck": 12,
+        "stationary_features": 256,
+        "activation": "triangle",
+        "triangle_version": "csil_f23a89b",
+        "prior_variance": 0.75,
+        "min_variance": 1e-05,
+        "fixed_std": null,
+        "initial_std": 0.1
+      },
+      "rl": {
+        "steps": 20000,
+        "checkpoint_update": 4000,
+        "batch_size": 512,
+        "replay_capacity": 100000,
+        "learn_after": 1024,
+        "updates_per_step": 1,
+        "demo_fraction": 0.5,
+        "warm_start": true,
+        "regularizer": "bc_kl",
+        "beta_ratio": 0.01,
+        "actor_lr": 0.0001,
+        "critic_lr": 0.0003,
+        "reward_lr": 0.001,
+        "tau": 0.005,
+        "double_q": false,
+        "critic_hidden_dim": 256,
+        "critic_layer_norm": false,
+        "critic_pretrain": 5000,
+        "critic_grad_penalty": 1.0,
+        "refine_reward": true,
+        "reward_prior_override": null,
+        "reward_regularizer": 1.0,
+        "max_grad_norm": null,
+        "log_every": 1000,
+        "checkpoint_every": 2500,
+        "freeze_check_every": 1000
+      },
+      "reference": {
+        "density_mode": "acme_tail",
+        "boundary_threshold": 0.999,
+        "critic_kind": "acme_single",
+        "kl_estimator": "sampled",
+        "target_value_bound": true,
+        "reward_optimizer": "sgd",
+        "critic_pretrain_lr": 0.0001,
+        "reset_critic_optimizer": true,
+        "rl_source": "C3"
+      }
+    },
+    "spec": {
+      "env_id": "Hopper-v5",
+      "env_kwargs": {},
+      "max_episode_steps": 1000,
+      "obs_dim": 11,
+      "action_low": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "action_high": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "architecture": {
+      "obs_dim": 11,
+      "action_dim": 3,
+      "architecture": "hetstat",
+      "feature_dim": 50,
+      "hidden_dim": 1024,
+      "hidden_sizes": [
+        256,
+        256
+      ],
+      "bottleneck": 12,
+      "stationary_features": 256,
+      "activation": "triangle",
+      "triangle_version": "csil_f23a89b",
+      "prior_variance": 0.75,
+      "min_variance": 1e-05,
+      "fixed_std": null,
+      "initial_std": 0.1,
+      "log_std_bounds": [
+        -5.0,
+        2.0
+      ],
+      "density_mode": "acme_tail",
+      "boundary_threshold": 0.999
+    },
+    "observation": {
+      "mode": "standardized",
+      "mean": [
+        1.3719422817230225,
+        -0.043942470103502274,
+        -0.20158450305461884,
+        -0.607807993888855,
+        -0.14778757095336914,
+        3.3299612998962402,
+        -0.04156598821282387,
+        0.015161029063165188,
+        -0.1075637936592102,
+        -0.030816709622740746,
+        -0.3025297522544861
+      ],
+      "std": [
+        0.13614247739315033,
+        0.08236675709486008,
+        0.20307299494743347,
+        0.3922519385814667,
+        0.6341989636421204,
+        0.8870853781700134,
+        1.2762017250061035,
+        1.5883973836898804,
+        2.642007827758789,
+        4.869137763977051,
+        6.724503993988037
+      ]
+    },
+    "train": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\experts\\Hopper-v5.npz",
+      "sha256": "984cb054cb78cb986e23122a745ca0b91dd2779978f449366422676de3635ffd",
+      "episode_ids": [
+        987
+      ],
+      "transitions": 1000,
+      "selection_seed": 0,
+      "quality": "minari_expert"
+    },
+    "holdout": null,
+    "sources": {
+      "module/coherent.py": "cc952df05200ec385278f3bef8f59c1a97e58a81c91f96d826ad279093ce1714",
+      "agent/coherent.py": "7fde124ecaf39b8e5b0b1c07075d497f24d86050eea8cc75b05dc75700779a77",
+      "scripts/csil_experiment.py": "bc4a3cb87f40f3591175f3e97df2745274c2038ceaef95dd4816dbc590ce8179",
+      "module/rot.py": "2ecdd986d2dd18bb9ad6f16f8ee7d75e056c70efeb834ea59a0938fe5be42412",
+      "module/critic.py": "a5812c38552ecd5be9af7f33a80234bf92251e17c9e0a5a391f86d0a325f521c",
+      "module/net.py": "7d05ca636fe3c06f928775bb8d75983f403d22c1abc6c5307a6e4f4af5dbff21",
+      "dataset/bc_dataset.py": "1a0899eee2427bbdb3b349a8b40f4a1c39c74bce5aba1fe1d317ccdd83b34217",
+      "wrappers/fixed_bc_wrapper.py": "84aba3d281c1dd288e99d590aa4aaf0314a24dd83f9a067b142aebfc7465823b",
+      "train_fixed_bc.py": "02e4c09a0400f6ffd13509b24fe1a23c2f28bc073e687cddeba6d8b131e0d848",
+      "conf/fixed_bc.yaml": "5ce4399652a4f56892bd33b48ec7be350fab6e1abc9aa54129ca0cce91671681",
+      "conf/fixed_bc_repaired.yaml": "d8e80217fc268913d12a7fa599e4e9a083379fcd6ee47863ed94bece647fe617",
+      "conf/fixed_csil.yaml": "24f49577a96ccfd5a797f9f24e3ac63fa135e156e7d829eb5bd2a83512721328",
+      "conf/agent/bc.yaml": "ef726b5b9200cb4faf98a594e300c19dc18524f2f41c8164b3fc481584f0133d",
+      "conf/env/hopper.yaml": "260fcc35dcb6dbebe0ff1434ce25a0c5d8f607afb06b19552236f39d3eb28619",
+      "csil_reference/__init__.py": "e912c0ca0eb5ff267f7ab04cef01a5d7f5de0cc8fc4f1c6281fd0c9c32710eaa",
+      "csil_reference/models.py": "7521c5b976089b785c317cb747910b24393e0a75ff1a99970ede4159db4c17ed",
+      "csil_reference/learner.py": "268e94dede90b212f78f72e38308316a0e29e173b7fcb737cdec0e395d8aed69",
+      "csil_reference/experiment.py": "e9986b36ac9a4ebb9b262b9366a5a8a91a69c14aaa5e83b740ddf58876bd5b3c",
+      "csil_reference/suite.py": "39741b3a1f1db06a3129733605ef469b77abacd7baa2f985f37ee757f382a777",
+      "scripts/run_csil_reference.py": "6b61992216c39965cc73f38fecc368161000657d4098c2979319b8a40f01cb14",
+      "scripts/launch/run_csil_reference.sh": "36d330f921aa1dc8c77ed5caf48c3a06566505efbe7e9058e03d0bda8640d3f9",
+      "conf/csil_reference.yaml": "11e90225f9f6779f678a5315eafaa00018f79b11d08adfbe74cf0df0136b3373"
+    },
+    "upstream": "https://github.com/google-deepmind/csil/tree/f23a89b67e5a81e5de54da04155870bdb6e87560",
+    "runtime": {
+      "python": "3.10.20",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.6",
+      "gymnasium": "1.2.3",
+      "mujoco": "3.3.7",
+      "device": "cpu",
+      "threads": 1
+    }
+  },
+  "roles": {
+    "reward": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+      "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+    },
+    "initial_actor": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+      "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+    },
+    "kl_reference": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+      "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+    }
+  },
+  "inputs": [
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s0\\protocol.json",
+      "sha256": "9fa310692cf022c948bfe9d11dd07c81ed65712fb4cf016f7476c6e342bba9ba"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_absorbing_ablation.py",
+      "sha256": "e31da2dfecc34c869055a9fb1327002dbf8b101d150ac981cac19bd9eb2856e0"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+      "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\experts\\Hopper-v5.npz",
+      "sha256": "984cb054cb78cb986e23122a745ca0b91dd2779978f449366422676de3635ffd"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_reward_followups.py",
+      "sha256": "e90f0c31b0e8e0dc092d8db61719b29d62591e9ff814aa6804f58e801f1a63ab"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_single_demo_controls.py",
+      "sha256": "a392d8193321f5a337ad377b8c71892f866b41a6e574becd0a85bad85e23f881"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\csil_followup_learner.py",
+      "sha256": "bce4c358f93fbc92905a19f3dec2a820b3e45239434239c5b348245534c69c56"
+    },
+    {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\run_single_demo_bc_ablation.py",
+      "sha256": "99e834fc78e96e9ab76a51e05a5d65f48cd55345fe382cd37304e2b5fbb2d526"
+    }
+  ],
+  "stage": "refine",
+  "arm": "original",
+  "smoke": false,
+  "planned_restart": null,
+  "critic_only_updates": 0
+}

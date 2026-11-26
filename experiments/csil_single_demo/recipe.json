@@ -1,0 +1,177 @@
+{
+  "agent": {
+    "name": "bc",
+    "_target_": "agent.bc.BC",
+    "obs_dim": 11,
+    "action_dim": 3,
+    "actor_cfg": {
+      "_target_": "module.actor.DiagGaussianActor",
+      "obs_dim": 11,
+      "action_dim": 3,
+      "hidden_dim": 512,
+      "hidden_depth": 2,
+      "log_std_bounds": [
+        -5,
+        2
+      ]
+    },
+    "actor_lr": 0.0003,
+    "actor_betas": [
+      0.9,
+      0.999
+    ],
+    "actor_update_frequency": 1,
+    "update_per_step": 1,
+    "learn_temp": false,
+    "vdice_actor": false,
+    "bc_pre_mse_coef": 0.1,
+    "bc_feature_dim": 50,
+    "bc_hidden_dim": 1024,
+    "bc_observation_mode": "standardized",
+    "bc_objective": "current",
+    "bc_loss_scale": 1.0,
+    "bc_audit_interval": 0,
+    "action_distribution": "squashed",
+    "std_parameterization": "clamp",
+    "fixed_std": 0.1,
+    "max_grad_norm": null,
+    "log_std_bounds": [
+      -5.0,
+      2.0
+    ]
+  },
+  "diag_gaussian_actor": {
+    "_target_": "module.actor.DiagGaussianActor",
+    "obs_dim": 11,
+    "action_dim": 3,
+    "hidden_dim": 512,
+    "hidden_depth": 2,
+    "log_std_bounds": [
+      -5,
+      2
+    ]
+  },
+  "env": {
+    "id": "Hopper-v5",
+    "kwargs": {},
+    "max_episode_steps": 1000
+  },
+  "stage": "all",
+  "seed": 0,
+  "device": "cpu",
+  "torch_threads": 1,
+  "gamma": 0.99,
+  "train": {
+    "batch": 256
+  },
+  "expert": {
+    "path": "experiments/csil_single_demo/data/episode_987.npz",
+    "demos": 1,
+    "seed": 0,
+    "allow_smoke": false
+  },
+  "bc": {
+    "epochs": 100,
+    "objective": "faithful",
+    "updates": 12000,
+    "snapshots": [
+      400,
+      800,
+      1200,
+      1600,
+      2500,
+      4000,
+      8000,
+      12000
+    ],
+    "entropy_floor": null,
+    "entropy_patience": 50,
+    "min_updates": 200,
+    "log_every": 400,
+    "checkpoint_every": 400,
+    "calibrate_from": null,
+    "learning_rate": 0.001,
+    "sampler": "replacement"
+  },
+  "reward": {
+    "per_action_dim": true,
+    "mode": "raw",
+    "offset": 0.0,
+    "constant": null,
+    "scale": 0.01,
+    "prior": "uniform"
+  },
+  "ppo": {
+    "steps": 1000000,
+    "n_envs": 1,
+    "n_steps": 2048,
+    "batch_size": 256,
+    "n_epochs": 10,
+    "learning_rate": 0.0003,
+    "ent_coef": 0.0,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "checkpoint_interval": 50000,
+    "log_std_init": -1.2039728043259361
+  },
+  "eval": {
+    "episodes": 8,
+    "interval": 5000,
+    "seed": 73000
+  },
+  "holdout": null,
+  "csil": {
+    "architecture": "hetstat",
+    "hidden_sizes": [
+      256,
+      256
+    ],
+    "bottleneck": 12,
+    "stationary_features": 256,
+    "activation": "triangle",
+    "triangle_version": "csil_f23a89b",
+    "prior_variance": 0.75,
+    "min_variance": 1e-05,
+    "fixed_std": null,
+    "initial_std": 0.1
+  },
+  "rl": {
+    "steps": 60000,
+    "checkpoint_update": 4000,
+    "batch_size": 512,
+    "replay_capacity": 100000,
+    "learn_after": 1024,
+    "updates_per_step": 1,
+    "demo_fraction": 0.5,
+    "warm_start": true,
+    "regularizer": "bc_kl",
+    "beta_ratio": 0.01,
+    "actor_lr": 0.0001,
+    "critic_lr": 0.0003,
+    "reward_lr": 0.001,
+    "tau": 0.005,
+    "double_q": false,
+    "critic_hidden_dim": 256,
+    "critic_layer_norm": false,
+    "critic_pretrain": 5000,
+    "critic_grad_penalty": 1.0,
+    "refine_reward": false,
+    "reward_prior_override": null,
+    "reward_regularizer": 1.0,
+    "max_grad_norm": null,
+    "log_every": 1000,
+    "checkpoint_every": 5000,
+    "freeze_check_every": 1000
+  },
+  "reference": {
+    "density_mode": "acme_tail",
+    "boundary_threshold": 0.999,
+    "critic_kind": "acme_single",
+    "kl_estimator": "sampled",
+    "target_value_bound": true,
+    "reward_optimizer": "sgd",
+    "critic_pretrain_lr": 0.0001,
+    "reset_critic_optimizer": true,
+    "rl_source": "C3"
+  }
+}

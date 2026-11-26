@@ -5,6 +5,8 @@ __pycache__/
 *.pyd
 .Python
 .venv/
+.venv-copt/
+.venv-sqil/
 venv/
 env/
 ENV/
@@ -26,3 +28,23 @@ checkpoints/
 *.pt
 *.pth
 *.ckpt
+
+# The generic env/ rule above must not hide Hydra task configurations.
+!conf/env/
+!conf/env/*.yaml
+experts/*.npz
+experts/*.pkl
+experts/*.npy
+experts/minari_cache/
+experts/hf_cache/
+experts/diagnostics/
+*.replay.pkl
+
+# SwanLab local state and credentials
+swanlog/
+.swanlab/
+.netrc
+
+# Local publication validation and training caches
+*.partial
+artifacts/*/pytest_tmp/

@@ -4,7 +4,9 @@ project:
   name: test
 
 cuda_deterministic: False
-device: ??? # to be specified later
+device: auto
+torch_threads: 8
+torch_interop_threads: 2
 
 gamma: 0.99
 seed: 0
@@ -19,6 +21,7 @@ train:
   soft_update: True
 
 expert:
+  path: null
   demos: 10
   subsample_freq: 1
 
@@ -58,9 +61,15 @@ num_actor_updates: 1
 
 wandb: False
 
-model_folder: /path/to/pretrain
+model_folder: pretrain
+artifact_dir: .
 
 defaults:
+  - _self_
   - method: il
-  - agent: mb_ail
+  - agent: ail
   - env: finger_spin
+
+hydra:
+  job:
+    chdir: true

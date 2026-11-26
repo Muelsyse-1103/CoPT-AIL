@@ -1,0 +1,96 @@
+{
+  "format": "single-demo-bc-ablation-v1",
+  "smoke": false,
+  "episode": 987,
+  "transitions": 1000,
+  "source": {
+    "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\run_single_demo_bc_ablation.py",
+    "sha256": "99e834fc78e96e9ab76a51e05a5d65f48cd55345fe382cd37304e2b5fbb2d526"
+  },
+  "expert": {
+    "path": "E:\\RL\\RLHF\\CoPT-AIL\\experts\\Hopper-v5.npz",
+    "sha256": "984cb054cb78cb986e23122a745ca0b91dd2779978f449366422676de3635ffd"
+  },
+  "holdout": {
+    "path": "E:\\RL\\RLHF\\CoPT-AIL\\experts\\bc_demo_count_20261028\\Hopper-v5_holdout10.npz",
+    "sha256": "d6544d2fe515e9b3b05260ff35ec264ac8b6995ea1eefe0cdcccb916e3bb8c75"
+  },
+  "anchor": {
+    "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+    "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+  },
+  "pool": [
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\reward_benchmark_20261109_validation\\pool\\manifest.json",
+      "sha256": "97acfb19d2d79bdd142204e71fa811b3a200202191b72b35560389bbd6a2e021"
+    },
+    {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\reward_benchmark_20261109_validation\\pool\\trajectories.npz",
+      "sha256": "ff3452f6f716326eade4efbfbcf09578fc60406b050f3db3343737f3a4afd931"
+    }
+  ],
+  "sources": {
+    "module/coherent.py": "cc952df05200ec385278f3bef8f59c1a97e58a81c91f96d826ad279093ce1714",
+    "agent/coherent.py": "7fde124ecaf39b8e5b0b1c07075d497f24d86050eea8cc75b05dc75700779a77",
+    "scripts/csil_experiment.py": "bc4a3cb87f40f3591175f3e97df2745274c2038ceaef95dd4816dbc590ce8179",
+    "module/rot.py": "2ecdd986d2dd18bb9ad6f16f8ee7d75e056c70efeb834ea59a0938fe5be42412",
+    "module/critic.py": "a5812c38552ecd5be9af7f33a80234bf92251e17c9e0a5a391f86d0a325f521c",
+    "module/net.py": "7d05ca636fe3c06f928775bb8d75983f403d22c1abc6c5307a6e4f4af5dbff21",
+    "dataset/bc_dataset.py": "1a0899eee2427bbdb3b349a8b40f4a1c39c74bce5aba1fe1d317ccdd83b34217",
+    "wrappers/fixed_bc_wrapper.py": "84aba3d281c1dd288e99d590aa4aaf0314a24dd83f9a067b142aebfc7465823b",
+    "train_fixed_bc.py": "02e4c09a0400f6ffd13509b24fe1a23c2f28bc073e687cddeba6d8b131e0d848",
+    "conf/fixed_bc.yaml": "5ce4399652a4f56892bd33b48ec7be350fab6e1abc9aa54129ca0cce91671681",
+    "conf/fixed_bc_repaired.yaml": "d8e80217fc268913d12a7fa599e4e9a083379fcd6ee47863ed94bece647fe617",
+    "conf/fixed_csil.yaml": "24f49577a96ccfd5a797f9f24e3ac63fa135e156e7d829eb5bd2a83512721328",
+    "conf/agent/bc.yaml": "ef726b5b9200cb4faf98a594e300c19dc18524f2f41c8164b3fc481584f0133d",
+    "conf/env/hopper.yaml": "260fcc35dcb6dbebe0ff1434ce25a0c5d8f607afb06b19552236f39d3eb28619",
+    "csil_reference/__init__.py": "e912c0ca0eb5ff267f7ab04cef01a5d7f5de0cc8fc4f1c6281fd0c9c32710eaa",
+    "csil_reference/models.py": "7521c5b976089b785c317cb747910b24393e0a75ff1a99970ede4159db4c17ed",
+    "csil_reference/learner.py": "268e94dede90b212f78f72e38308316a0e29e173b7fcb737cdec0e395d8aed69",
+    "csil_reference/experiment.py": "e9986b36ac9a4ebb9b262b9366a5a8a91a69c14aaa5e83b740ddf58876bd5b3c",
+    "csil_reference/suite.py": "39741b3a1f1db06a3129733605ef469b77abacd7baa2f985f37ee757f382a777",
+    "scripts/run_csil_reference.py": "6b61992216c39965cc73f38fecc368161000657d4098c2979319b8a40f01cb14",
+    "scripts/launch/run_csil_reference.sh": "36d330f921aa1dc8c77ed5caf48c3a06566505efbe7e9058e03d0bda8640d3f9",
+    "conf/csil_reference.yaml": "11e90225f9f6779f678a5315eafaa00018f79b11d08adfbe74cf0df0136b3373"
+  },
+  "bc_seeds": [
+    0,
+    1,
+    2
+  ],
+  "arms": {
+    "plain": 0.0,
+    "l2_1e4": 0.0001,
+    "l2_1e3": 0.001
+  },
+  "snapshots": [
+    400,
+    800,
+    1200,
+    1600,
+    2500,
+    4000,
+    8000,
+    12000
+  ],
+  "eval_episodes": 8,
+  "dev_reset": 71000,
+  "confirm_reset": 72000,
+  "std_factors": [
+    0.7,
+    1.0,
+    1.4
+  ],
+  "rl_seeds": [
+    0,
+    1,
+    2
+  ],
+  "rl_steps": 30000,
+  "rl_interval": 5000,
+  "rl_reset": 73000,
+  "rl_confirm_reset": 74000,
+  "l2": "0.5 * lambda * sum of squared matrix weights, excluding covariance and biases",
+  "selection": "BC checkpoint per arm: mean stochastic return, then early fall, then earlier snapshot. Reward finalist: dev equal-length local trajectory preference, retaining near-state action preference and usable stochastic BC.",
+  "signature": "ce852c3edce2587e3e5bff81d14de93d6a340ea393a43c8bd61b00ddf9970940"
+}

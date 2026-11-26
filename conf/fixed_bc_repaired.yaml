@@ -1,0 +1,18 @@
+# Native CoPT repair candidate; the original fixed_bc profile is retained.
+defaults:
+  - fixed_bc
+  - _self_
+
+agent:
+  actor_lr: 0.0003
+  action_distribution: squashed
+  std_parameterization: clamp
+  fixed_std: 0.1  # pre-tanh Gaussian std; not truncated-action std
+  max_grad_norm: 10.0
+bc:
+  epochs: 100  # explicit initial budget; convergence must be evaluated
+reward:
+  scale: 0.01  # positive scale, no offset or nonlinear objective change
+ppo:
+  log_std_init: -1.2039728043259361  # fresh PPO std=.3, explicit exploration choice
+output_dir: runs/native_fixed_bc_repaired/${env.id}/${now:%Y%m%d_%H%M%S}/seed_${seed}

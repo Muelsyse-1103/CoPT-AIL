@@ -1,0 +1,25 @@
+{
+  "revision": "8037b84c57c10383cc7b628a39c4f66b7e16358b",
+  "files": {
+    "num500_script_train.npz": {
+      "url": "https://raw.githubusercontent.com/jhejna/inverse-preference-learning/8037b84c57c10383cc7b628a39c4f66b7e16358b/datasets/preference_transformer/hopper-medium-replay-v2/num500_script_train.npz",
+      "bytes": 6109733,
+      "sha256": "4d321efc4e2ef49f1f0aac35b242a3172af2597e86aa715b4140624885e1649a"
+    },
+    "num500_script_eval.npz": {
+      "url": "https://raw.githubusercontent.com/jhejna/inverse-preference-learning/8037b84c57c10383cc7b628a39c4f66b7e16358b/datasets/preference_transformer/hopper-medium-replay-v2/num500_script_eval.npz",
+      "bytes": 614613,
+      "sha256": "64d701b577837283d482a4a97bec9710fb0c392a969bec813810e12e3028eddf"
+    },
+    "num500_human_train.npz": {
+      "url": "https://raw.githubusercontent.com/jhejna/inverse-preference-learning/8037b84c57c10383cc7b628a39c4f66b7e16358b/datasets/preference_transformer/hopper-medium-replay-v2/num500_human_train.npz",
+      "bytes": 6109806,
+      "sha256": "c6220908e6e4e4520f795aeba7cbbef7e722b8bf62e6ef53ff93b23a60dccda9"
+    },
+    "num500_human_eval.npz": {
+      "url": "https://raw.githubusercontent.com/jhejna/inverse-preference-learning/8037b84c57c10383cc7b628a39c4f66b7e16358b/datasets/preference_transformer/hopper-medium-replay-v2/num500_human_eval.npz",
+      "bytes": 614629,
+      "sha256": "508b2e31e98be59e1222fb18045fe8662ff740de87eb862bb11806655c38a069"
+    }
+  }
+}

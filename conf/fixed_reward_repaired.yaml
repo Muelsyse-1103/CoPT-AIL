@@ -1,0 +1,13 @@
+# Compatibility BC/IQ route using native CoPT ActorStd and DoubleQCritic.
+defaults:
+  - fixed_reward
+  - _self_
+
+model:
+  actor_backend: native
+  bc_distribution: squashed
+  initial_std: 0.1
+  log_std_bounds: [-3.0, 0.0]
+rl:
+  sac:
+    stable_log_prob: true

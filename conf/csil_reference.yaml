@@ -1,0 +1,28 @@
+# Isolated migration reference. Never changes fixed_csil or original fixed BC.
+defaults:
+  - fixed_csil
+  - _self_
+
+output_dir: runs/csil_reference_20261103
+bc:
+  learning_rate: 0.001
+  sampler: replacement
+  entropy_floor: null
+  updates: 25000
+  snapshots: [200, 400, 800, 1600, 4000, 8000, 25000]
+reference:
+  density_mode: acme_tail
+  boundary_threshold: 0.999
+  critic_kind: acme_single
+  kl_estimator: sampled
+  target_value_bound: true
+  reward_optimizer: sgd
+  critic_pretrain_lr: 0.0001  # repository default; paper Table 4 differs (1e-3)
+  reset_critic_optimizer: true
+  rl_source: C3
+rl:
+  checkpoint_update: 25000
+  batch_size: 512  # 256 expert + 256 online
+  double_q: false
+  critic_layer_norm: false  # AcmeSingleCritic defines its own exact placement
+  refine_reward: false

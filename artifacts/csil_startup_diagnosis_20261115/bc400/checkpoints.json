@@ -1,0 +1,50 @@
+[
+  {
+    "step": 1123,
+    "actor_updates": 100,
+    "checkpoint": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\bc400\\actor_updates_100.pt",
+      "sha256": "2ce8b7a95f77be590e1bc044af52dcac903fcc221e7a64c57a86db73c6980952"
+    },
+    "critic_loss": 0.37733039259910583,
+    "bellman_loss": 0.3440728783607483,
+    "critic_action_gradient": 0.03325750678777695,
+    "q_raw": 8.239471435546875,
+    "target_raw": 8.272119522094727,
+    "actor_loss": -8.245148658752441,
+    "beta_actual": 3.3333333333333335e-05,
+    "policy_regularizer": 1.2976845502853394
+  },
+  {
+    "step": 1273,
+    "actor_updates": 250,
+    "checkpoint": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\bc400\\actor_updates_250.pt",
+      "sha256": "1300f0a037d2d6bf33b59af194f55ed6ca7dfe886716d7b206e44f97ad766b89"
+    },
+    "critic_loss": 0.3655427396297455,
+    "bellman_loss": 0.33264780044555664,
+    "critic_action_gradient": 0.032894931733608246,
+    "q_raw": 7.498204708099365,
+    "target_raw": 7.4973931312561035,
+    "actor_loss": -7.547263145446777,
+    "beta_actual": 3.3333333333333335e-05,
+    "policy_regularizer": 1.6881704330444336
+  },
+  {
+    "step": 1523,
+    "actor_updates": 500,
+    "checkpoint": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_startup_diagnosis_20261115\\bc400\\actor_updates_500.pt",
+      "sha256": "15b6e40b471d255c8b4c560c78ee38c198517d067a2cbc8c8a52d4f35554e8d8"
+    },
+    "critic_loss": 0.2471468597650528,
+    "bellman_loss": 0.2185637652873993,
+    "critic_action_gradient": 0.028583088889718056,
+    "q_raw": 8.150367736816406,
+    "target_raw": 8.144047737121582,
+    "actor_loss": -8.15141487121582,
+    "beta_actual": 3.3333333333333335e-05,
+    "policy_regularizer": 2.5434675216674805
+  }
+]

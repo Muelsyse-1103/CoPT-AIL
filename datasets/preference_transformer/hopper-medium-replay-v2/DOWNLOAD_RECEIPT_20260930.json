@@ -1,0 +1,23 @@
+{
+  "upstream_revision": "8037b84c57c10383cc7b628a39c4f66b7e16358b",
+  "downloaded_at_utc": "2026-09-30T03:36:04.682474+00:00",
+  "purpose": "Frozen Hopper BC reward preference evaluation",
+  "files": [
+    {
+      "file": "num500_human_train.npz",
+      "bytes": 6109806,
+      "sha256": "c6220908e6e4e4520f795aeba7cbbef7e722b8bf62e6ef53ff93b23a60dccda9",
+      "pairs": 500,
+      "non_tied_pairs": 309,
+      "source": "https://raw.githubusercontent.com/jhejna/inverse-preference-learning/8037b84c57c10383cc7b628a39c4f66b7e16358b/datasets/preference_transformer/hopper-medium-replay-v2/num500_human_train.npz"
+    },
+    {
+      "file": "num500_human_eval.npz",
+      "bytes": 614629,
+      "sha256": "508b2e31e98be59e1222fb18045fe8662ff740de87eb862bb11806655c38a069",
+      "pairs": 50,
+      "non_tied_pairs": 26,
+      "source": "https://raw.githubusercontent.com/jhejna/inverse-preference-learning/8037b84c57c10383cc7b628a39c4f66b7e16358b/datasets/preference_transformer/hopper-medium-replay-v2/num500_human_eval.npz"
+    }
+  ]
+}

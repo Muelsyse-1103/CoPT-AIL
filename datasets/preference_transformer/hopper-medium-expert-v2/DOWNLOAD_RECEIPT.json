@@ -1,0 +1,36 @@
+{
+  "environment": "hopper-medium-expert-v2",
+  "packaging_revision": "8037b84c57c10383cc7b628a39c4f66b7e16358b",
+  "files": {
+    "num100_human_train.npz": {
+      "url": "https://raw.githubusercontent.com/jhejna/inverse-preference-learning/8037b84c57c10383cc7b628a39c4f66b7e16358b/datasets/preference_transformer/hopper-medium-expert-v2/num100_human_train.npz",
+      "bytes": 1219901,
+      "git_blob": "e8104fff8d0a7c548e0850d07459296ac9b7335b",
+      "sha256": "bc1a5e4d9390f573fd90b4f69a9b03b43976ac13e44cbda7a78fb281680ece65"
+    },
+    "num100_human_eval.npz": {
+      "url": "https://raw.githubusercontent.com/jhejna/inverse-preference-learning/8037b84c57c10383cc7b628a39c4f66b7e16358b/datasets/preference_transformer/hopper-medium-expert-v2/num100_human_eval.npz",
+      "bytes": 124446,
+      "git_blob": "2c5fa18f40db8b3a3b63d2c629f7b50c33b430e1",
+      "sha256": "b0214548fe111fa37b87431316076d745b71145972c17bc2da605fe74cfa649e"
+    },
+    "official/indices_num100": {
+      "url": "https://raw.githubusercontent.com/csmile-1006/PreferenceTransformer/main/human_label/hopper-medium-expert-v2/indices_num100",
+      "bytes": 2151,
+      "git_blob": "4cbba16025646f25d37db378508407b4f47bc82f",
+      "sha256": "a0888be119be8e79d1a4515d7d99d8a08ed3971181bad253a312f556b08ff7a3"
+    },
+    "official/indices_2_num100": {
+      "url": "https://raw.githubusercontent.com/csmile-1006/PreferenceTransformer/main/human_label/hopper-medium-expert-v2/indices_2_num100",
+      "bytes": 2151,
+      "git_blob": "de851ab461518ac106cd5250d5161d7eb3735e13",
+      "sha256": "39a952e36ab38a70f8be5d06cdf4edfbeb1e760d21a2f8bb04ac5e43f141ffca"
+    },
+    "official/label_human": {
+      "url": "https://raw.githubusercontent.com/csmile-1006/PreferenceTransformer/main/human_label/hopper-medium-expert-v2/label_human",
+      "bytes": 300,
+      "git_blob": "9d2d84731202a08d211c909b0c4f14894029e940",
+      "sha256": "9688f554c6220c0d5111735176e051a12f1a4985264ecbd49920c9208f42325e"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "publication directory",
+  "tests": {
+    "passed": 46,
+    "seconds": 36.64,
+    "files": [
+      "tests_native/test_csil_reference.py",
+      "tests_native/test_csil_components.py",
+      "tests_native/test_bc_reward_source_diagnostics.py"
+    ]
+  },
+  "portable_smoke": {
+    "reward": "bc2750",
+    "seed": 0,
+    "online_steps": 10,
+    "critic_updates": 2,
+    "completed": true,
+    "resume_completed": true
+  },
+  "runtime": {
+    "python": "3.10.20",
+    "torch": "2.11.0+cpu",
+    "numpy": "2.2.6",
+    "gymnasium": "1.2.3",
+    "mujoco": "3.3.7"
+  }
+}

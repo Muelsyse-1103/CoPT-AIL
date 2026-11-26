@@ -1,0 +1,79 @@
+{
+  "signature": "8aefb8cac8ff5c0549c43fe8fcc80d37ddffb011fb966a0f76e9e603eff7ac43",
+  "origin": {
+    "last.pt": {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\last.pt",
+      "sha256": "fae05bf1d64c1e06c41a1471506612258e27453709a17471d30e16c34773c527"
+    },
+    "protocol.json": {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\protocol.json",
+      "sha256": "13b899354a66883c757668953bb2629b2a274e8378e23c14084ace47173e7d22"
+    },
+    "summary.json": {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\summary.json",
+      "sha256": "c3d177580f26747786859b7b09d9c7e5d03d66012e69df25d7b37c04df46a73b"
+    },
+    "policy.pt": {
+      "path": "C:\\Users\\14350\\.codex\\visualizations\\2026\\11\\04\\01a1a71b-4378-7fb2-96c9-8045e0267aca\\single_demo_bc_ablation_20261114\\rl\\baseline\\s2\\policy.pt",
+      "sha256": "05ee0e48dbc5c92ce13f0b484e63c61a893909478999d07c461d66ef0d1107d5"
+    }
+  },
+  "historical_plan": "64617a6c6d9c635144a24c43b6aa0f0f5fd3d86761c76442f848026a2a4c7e7c",
+  "historical_protocol": "d84d684eeb306a2f5157cfcee9a232d5cabc94a79840081fea7857ae0bbfd4cb",
+  "script": {
+    "path": "E:\\RL\\RLHF\\CoPT-AIL\\scripts\\run_csil_terminal_continuation.py",
+    "sha256": "c98d00daa9d80483401ca277b4b8f19e8958fe94f9e5790843d56b1f6d10162f"
+  },
+  "backing_data": {
+    "path": "E:\\RL\\RLHF\\CoPT-AIL\\experts\\Hopper-v5.npz",
+    "sha256": "984cb054cb78cb986e23122a745ca0b91dd2779978f449366422676de3635ffd",
+    "episode_ids": [
+      987
+    ],
+    "transitions": 1000,
+    "selection_seed": 0,
+    "quality": "minari_expert"
+  },
+  "spec": {
+    "env_id": "Hopper-v5",
+    "env_kwargs": {},
+    "max_episode_steps": 1000,
+    "obs_dim": 11,
+    "action_low": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "action_high": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "roles": {
+    "reward": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+      "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+    },
+    "initial_actor": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+      "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+    },
+    "kl_reference": {
+      "path": "E:\\RL\\RLHF\\CoPT-AIL\\artifacts\\csil_clean_demo_probe_20261104\\jobs\\clean_d1\\s0\\bc_u4000.pt",
+      "sha256": "1e2f6481b9660ab021354d5e9ea5c7a79dfcee5eaa9812e8fafb9b97618e8361"
+    }
+  },
+  "update_start": 28977,
+  "start": 30000,
+  "target": 50000,
+  "interval": 5000,
+  "arm": "zero",
+  "seed": 2,
+  "first_reset": 330002,
+  "eval_seed": 76000,
+  "eval_count": 12,
+  "gamma": 0.99,
+  "absorbing_reward": 0.0,
+  "smoke": false
+}
